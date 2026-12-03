@@ -1,0 +1,28 @@
+name: Report a data error
+description: A figure looks wrong, out of date or is missing its source
+title: "Data error: "
+labels: ["data error"]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File or dataset
+      description: The CSV file name, or the dataset name from CATALOG.md
+      placeholder: data/tax/sars-income-tax-tables__2026-27-brackets-1-march-2026-to-28-february-2027.csv
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: The row and column, the figure shown and the figure you expected
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: A link to SARS, the SARB, the FSCA, Stats SA, the JSE or another primary source that shows the correct figure
+  - type: markdown
+    attributes:
+      value: "Thank you. Corrections are made on the TradeAnswers page first and reach this repository with the next nightly sync."
