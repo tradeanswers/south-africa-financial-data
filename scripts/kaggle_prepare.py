@@ -38,9 +38,11 @@ for r in sorted(pkg['resources'], key=lambda r: r['path']):
     resources.append({'path': name, 'description': desc[:1000], 'schema': {'fields': fields}})
 
 n_ds = len(datasets)
-description = f'''South African tax, interest rate, inflation, exchange rate, JSE, payments and financial regulation reference tables, compiled by [TradeAnswers]({SITE}) from official sources such as SARS, the South African Reserve Bank, the FSCA, National Treasury, Statistics South Africa and the JSE.
+description = f'''[![DOI](https://zenodo.org/badge/DOI/{DOI}.svg)](https://doi.org/{DOI})
 
-**{n_ds} datasets, {len(resources)} tables.** Each file starts with the name of the TradeAnswers page it comes from (for example `sarb-repo-rate-history__recent-decisions.csv`), and each file description links to that page, which explains the table, names its sources and shows the date its figures were last checked.
+South African tax, interest rate, inflation, exchange rate, JSE, payments and financial regulation reference tables, compiled by [TradeAnswers]({SITE}) from official sources such as SARS, the South African Reserve Bank, the FSCA, National Treasury, Statistics South Africa and the JSE.
+
+**{n_ds} datasets, {len(resources)} tables.** Each file starts with the name of the TradeAnswers page it comes from (for example `sarb-repo-rate-history__recent-decisions.csv`). That page explains the table, names its sources and shows the date its figures were last checked. The full list of tables, each linked to its page, is in the [catalogue]({REPO}/blob/main/CATALOG.md).
 
 ## What is inside
 
