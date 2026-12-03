@@ -1,7 +1,7 @@
 {
  "title": "South African Financial, Tax and Market Reference Data (TradeAnswers)",
  "upload_type": "dataset",
- "description": "Reference tables on South African tax, exchange control, interest rates, the JSE, payments and financial regulation, compiled by TradeAnswers (tradeanswers.co.za) from official sources such as SARS, the South African Reserve Bank, the FSCA, National Treasury, Statistics South Africa and the JSE. Each table links to the TradeAnswers page that explains it, lists its sources and shows the date its figures were last checked. Each table links to its explanatory page at https://www.tradeanswers.co.za/data-reference.html.",
+ "description": "Reference tables on South African tax, exchange control, interest rates, inflation, the rand, the JSE, payments and financial regulation, compiled by TradeAnswers (tradeanswers.co.za) from official sources such as SARS, the South African Reserve Bank, the FSCA, National Treasury, Statistics South Africa and the JSE. 74 datasets and 242 tables as CSV and JSON. Each table links to the TradeAnswers page that explains it, lists its sources and shows the date its figures were last checked. The same data is served by the TradeAnswers Open Data API at https://www.tradeanswers.co.za/open-data-api.html.",
  "creators": [
   {
    "name": "Lavy, Guy",
@@ -10,24 +10,38 @@
  ],
  "license": "cc-by-4.0",
  "access_right": "open",
- "version": "1.0",
+ "version": "1.1",
  "keywords": [
-  "South Africa",
-  "SARS",
-  "tax",
-  "South African Reserve Bank",
-  "repo rate",
-  "JSE",
+  "CSV",
   "FSCA",
+  "JSE",
+  "JSON",
+  "SARS",
+  "South Africa",
+  "South African Reserve Bank",
   "exchange control",
+  "financial regulation",
+  "inflation",
+  "open data",
   "rand",
-  "financial regulation"
+  "repo rate",
+  "tax"
  ],
  "related_identifiers": [
   {
    "identifier": "https://www.tradeanswers.co.za/data-reference.html",
    "relation": "isDocumentedBy",
    "resource_type": "publication-other"
+  },
+  {
+   "identifier": "https://www.tradeanswers.co.za/open-data-api.html",
+   "relation": "isSupplementedBy",
+   "resource_type": "other"
+  },
+  {
+   "identifier": "https://github.com/tradeanswers/south-africa-financial-data",
+   "relation": "isSupplementTo",
+   "resource_type": "other"
   }
  ]
 }
