@@ -1,0 +1,6 @@
+,JIBAR,ZARONIA
+What it is built from,Quoted bids and offers from banks,Actual overnight unsecured deposit transactions
+Tenor,"One, three, six and twelve months",Overnight; Term ZARONIA adds forward-looking terms
+When the rate for a period is known,"At the start, so the payment is known in advance","At the end, when the daily rates are compounded in arrears"
+Includes bank credit risk,"Yes, which is why it sits above overnight rates","Largely no, so a spread is added when a contract switches"
+Status,Ends after 31 May 2027,The successor benchmark
