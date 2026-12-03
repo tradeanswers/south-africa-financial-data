@@ -1,0 +1,126 @@
+{
+ "dataset": "vat-rates-and-registration-thresholds",
+ "title": "VAT Rates and Registration Thresholds",
+ "description": "The VAT rate, the compulsory and voluntary registration thresholds after the 2026 increase, what is zero-rated and what is exempt.",
+ "source_page": "https://www.tradeanswers.co.za/vat-rates-and-registration-thresholds.html",
+ "csv": "https://www.tradeanswers.co.za/data/vat-rates-and-registration-thresholds.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/vat-rates-and-registration-thresholds.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "tax",
+ "tables": [
+  {
+   "title": "Rates and thresholds",
+   "file": "data/tax/vat-rates-and-registration-thresholds__rates-and-thresholds.csv",
+   "columns": [
+    "Item",
+    "2026/27",
+    "2025/26",
+    "Note"
+   ],
+   "rows": [
+    [
+     "Standard rate",
+     "15%",
+     "15%",
+     "Unchanged since April 2018"
+    ],
+    [
+     "Compulsory registration",
+     "R2,300,000",
+     "R1,000,000",
+     "From 1 April 2026"
+    ],
+    [
+     "Voluntary registration",
+     "R120,000",
+     "R50,000",
+     "Minimum turnover to register by choice"
+    ],
+    [
+     "Zero rate",
+     "0%",
+     "0%",
+     "Exports and listed basic foodstuffs"
+    ],
+    [
+     "Filing frequency",
+     "Two-monthly or monthly",
+     "Same",
+     "Monthly above R30 million turnover"
+    ]
+   ]
+  },
+  {
+   "title": "What each category means",
+   "file": "data/tax/vat-rates-and-registration-thresholds__what-each-category-means.csv",
+   "columns": [
+    "Category",
+    "VAT charged",
+    "Input VAT claimable",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Standard rated",
+     "15%",
+     "Yes",
+     "Most goods and services"
+    ],
+    [
+     "Zero rated",
+     "0%",
+     "Yes",
+     "Exports, brown bread, maize meal, milk, fuel"
+    ],
+    [
+     "Exempt",
+     "None",
+     "No",
+     "Financial services, residential rent, public transport"
+    ],
+    [
+     "Out of scope",
+     "None",
+     "No",
+     "Salaries, dividends"
+    ]
+   ]
+  },
+  {
+   "title": "What it means for a trader",
+   "file": "data/tax/vat-rates-and-registration-thresholds__what-it-means-for-a-trader.csv",
+   "columns": [
+    "Activity",
+    "VAT treatment"
+   ],
+   "rows": [
+    [
+     "Trading profit on forex or CFDs",
+     "A financial service, exempt"
+    ],
+    [
+     "Brokerage and platform fees",
+     "Exempt where the supplier is a financial service"
+    ],
+    [
+     "A trading education course sold in South Africa",
+     "Standard rated if the seller is registered"
+    ],
+    [
+     "Software and data subscriptions from abroad",
+     "Imported services, reverse charge may apply"
+    ],
+    [
+     "Selling signals or a course as a business",
+     "Register once turnover passes R2.3 million"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/vat-rates-and-registration-thresholds.json"
+}

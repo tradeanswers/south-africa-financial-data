@@ -1,0 +1,146 @@
+{
+ "dataset": "south-african-government-debt-reference",
+ "title": "South African Government Debt Reference",
+ "description": "Gross debt as a share of GDP, the budget deficit, debt service costs, and how the trajectory has moved over two decades.",
+ "source_page": "https://www.tradeanswers.co.za/south-african-government-debt-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/south-african-government-debt-reference.csv",
+ "figures_current_at": "2026-11-16",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/south-african-government-debt-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "economy-and-rates",
+ "tables": [
+  {
+   "title": "Gross debt and the deficit",
+   "file": "data/economy-and-rates/south-african-government-debt-reference__gross-debt-and-the-deficit.csv",
+   "columns": [
+    "Year",
+    "Gross debt to GDP",
+    "Budget deficit to GDP",
+    "Debt service to revenue"
+   ],
+   "rows": [
+    [
+     "2026/27 (MTBPS projection)",
+     "78.2%",
+     "About 3.7% (main budget)",
+     "About 21%"
+    ],
+    [
+     "2025/26",
+     "78.4%",
+     "About 4.3% (main budget)",
+     "21.3%"
+    ],
+    [
+     "2024/25",
+     "76.9%",
+     "About 4.5%",
+     "About 21%"
+    ],
+    [
+     "2023/24",
+     "74.1%",
+     "About 4.6%",
+     "About 20%"
+    ],
+    [
+     "2020/21",
+     "About 69%",
+     "About 10.0%",
+     "About 18%"
+    ],
+    [
+     "2015/16",
+     "About 47%",
+     "About 3.7%",
+     "About 11%"
+    ],
+    [
+     "2010/11",
+     "About 34%",
+     "About 4.6%",
+     "About 8%"
+    ],
+    [
+     "2008/09",
+     "About 26%",
+     "About 0.5%",
+     "About 7%"
+    ]
+   ]
+  },
+  {
+   "title": "Where the money goes",
+   "file": "data/economy-and-rates/south-african-government-debt-reference__where-the-money-goes.csv",
+   "columns": [
+    "Item",
+    "Approximate share of spending"
+   ],
+   "rows": [
+    [
+     "Debt service costs",
+     "About 21%"
+    ],
+    [
+     "Learning and culture",
+     "About 20%"
+    ],
+    [
+     "Social development",
+     "About 16%"
+    ],
+    [
+     "Health",
+     "About 12%"
+    ],
+    [
+     "Community development",
+     "About 11%"
+    ],
+    [
+     "Peace and security",
+     "About 10%"
+    ],
+    [
+     "Economic development",
+     "About 10%"
+    ]
+   ]
+  },
+  {
+   "title": "Why it matters to a trader",
+   "file": "data/economy-and-rates/south-african-government-debt-reference__why-it-matters-to-a-trader.csv",
+   "columns": [
+    "Channel",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "Bond yields",
+     "A worsening trajectory raises the long end first"
+    ],
+    [
+     "The rand",
+     "Fiscal news moves it faster than growth news"
+    ],
+    [
+     "Ratings",
+     "Debt to GDP is the headline metric agencies cite"
+    ],
+    [
+     "Bank funding",
+     "Banks hold government paper, so their costs follow"
+    ],
+    [
+     "Equities",
+     "Domestic earners suffer, rand hedges benefit"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/south-african-government-debt-reference.json"
+}

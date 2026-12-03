@@ -1,0 +1,116 @@
+{
+ "dataset": "fsca-fsp-licence-categories",
+ "title": "FSCA FSP Licence Categories",
+ "description": "How to verify an FSP licence on the FSCA register, what each licence category allows, and what a licence does and does not protect you against.",
+ "source_page": "https://www.tradeanswers.co.za/fsca-fsp-licence-categories.html",
+ "csv": "https://www.tradeanswers.co.za/data/fsca-fsp-licence-categories.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/fsca-fsp-licence-categories.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "regulation",
+ "tables": [
+  {
+   "title": "The categories",
+   "file": "data/regulation/fsca-fsp-licence-categories__the-categories.csv",
+   "columns": [
+    "Category",
+    "What it permits"
+   ],
+   "rows": [
+    [
+     "Category I",
+     "Advice and intermediary services on financial products"
+    ],
+    [
+     "Category II",
+     "Discretionary management, trading on a client's behalf without asking each time"
+    ],
+    [
+     "Category IIA",
+     "Hedge fund management specifically"
+    ],
+    [
+     "Category III",
+     "Administrative services, platforms and LISPs"
+    ],
+    [
+     "Category IV",
+     "Assistance business administration"
+    ],
+    [
+     "ODP",
+     "Over the counter derivative provider, issuing derivatives as principal"
+    ]
+   ]
+  },
+  {
+   "title": "What a trader should check",
+   "file": "data/regulation/fsca-fsp-licence-categories__what-a-trader-should-check.csv",
+   "columns": [
+    "Check",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Is the licence active",
+     "A lapsed or suspended licence still shows a number"
+    ],
+    [
+     "Which category is held",
+     "Category I alone does not cover issuing CFDs"
+    ],
+    [
+     "Is an ODP licence held",
+     "Required to issue OTC derivatives to South African clients"
+    ],
+    [
+     "Which products are listed",
+     "Each category names the product subcategories it covers"
+    ],
+    [
+     "Are there conditions",
+     "A licence can carry restrictions that limit what may be offered"
+    ]
+   ]
+  },
+  {
+   "title": "Which category covers what a trader meets",
+   "file": "data/regulation/fsca-fsp-licence-categories__which-category-covers-what-a-trader-meets.csv",
+   "columns": [
+    "What is offered to you",
+    "Category required"
+   ],
+   "rows": [
+    [
+     "Advice on a financial product",
+     "Category I"
+    ],
+    [
+     "Placing a trade on your instruction",
+     "Category I"
+    ],
+    [
+     "Issuing a CFD as principal",
+     "ODP"
+    ],
+    [
+     "Managing your account at their discretion",
+     "Category II"
+    ],
+    [
+     "Running a platform holding your investments",
+     "Category III"
+    ],
+    [
+     "Managing a hedge fund",
+     "Category IIA"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/fsca-fsp-licence-categories.json"
+}

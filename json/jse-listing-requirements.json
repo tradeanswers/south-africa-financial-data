@@ -1,0 +1,124 @@
+{
+ "dataset": "jse-listing-requirements",
+ "title": "JSE Listing Requirements",
+ "description": "What a company needs to list on the Main Board or AltX, the ongoing obligations, and what each board means for an investor.",
+ "source_page": "https://www.tradeanswers.co.za/jse-listing-requirements.html",
+ "csv": "https://www.tradeanswers.co.za/data/jse-listing-requirements.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/jse-listing-requirements.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "jse",
+ "tables": [
+  {
+   "title": "Entry requirements",
+   "file": "data/jse/jse-listing-requirements__entry-requirements.csv",
+   "columns": [
+    "Requirement",
+    "Main Board",
+    "AltX"
+   ],
+   "rows": [
+    [
+     "Subscribed capital",
+     "R50 million",
+     "R2 million"
+    ],
+    [
+     "Profit history",
+     "Three years",
+     "None required"
+    ],
+    [
+     "Audited profit",
+     "R15 million before tax",
+     "None required"
+    ],
+    [
+     "Shares in public hands",
+     "20%",
+     "10%"
+    ],
+    [
+     "Number of shareholders",
+     500,
+     100
+    ],
+    [
+     "Designated advisor",
+     "Sponsor",
+     "Designated advisor, ongoing"
+    ]
+   ]
+  },
+  {
+   "title": "Ongoing obligations",
+   "file": "data/jse/jse-listing-requirements__ongoing-obligations.csv",
+   "columns": [
+    "Obligation",
+    "Frequency"
+   ],
+   "rows": [
+    [
+     "Interim results",
+     "Within three months of the half year"
+    ],
+    [
+     "Annual results",
+     "Within three months of year end"
+    ],
+    [
+     "Annual report",
+     "Within four months of year end"
+    ],
+    [
+     "Price sensitive information",
+     "Immediately, through SENS"
+    ],
+    [
+     "Director dealings",
+     "Within 48 hours"
+    ],
+    [
+     "Annual general meeting",
+     "Within fifteen months of the last one"
+    ]
+   ]
+  },
+  {
+   "title": "What each board means for an investor",
+   "file": "data/jse/jse-listing-requirements__what-each-board-means-for-an-investor.csv",
+   "columns": [
+    "Board",
+    "Typical company",
+    "What to watch"
+   ],
+   "rows": [
+    [
+     "Main Board",
+     "Established, profitable",
+     "Liquidity is generally adequate"
+    ],
+    [
+     "AltX",
+     "Smaller and earlier stage",
+     "Thin trading and wide spreads"
+    ],
+    [
+     "Secondary listing",
+     "Foreign primary listing",
+     "Price follows the primary market"
+    ],
+    [
+     "Inward listing",
+     "Foreign company, rand denominated",
+     "Counted as domestic for Regulation 28"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/jse-listing-requirements.json"
+}

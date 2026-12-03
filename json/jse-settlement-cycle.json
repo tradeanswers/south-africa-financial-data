@@ -1,0 +1,106 @@
+{
+ "dataset": "jse-settlement-cycle",
+ "title": "JSE Settlement Cycle",
+ "description": "How long a JSE trade takes to settle, who does the settling, and when the shares and the money actually change hands.",
+ "source_page": "https://www.tradeanswers.co.za/jse-settlement-cycle.html",
+ "csv": "https://www.tradeanswers.co.za/data/jse-settlement-cycle.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/jse-settlement-cycle.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "jse",
+ "tables": [
+  {
+   "title": "The cycle",
+   "file": "data/jse/jse-settlement-cycle__the-cycle.csv",
+   "columns": [
+    "Day",
+    "What happens"
+   ],
+   "rows": [
+    [
+     "T",
+     "Trade executed on the exchange"
+    ],
+    [
+     "T+1",
+     "Confirmation and matching between the parties"
+    ],
+    [
+     "T+2",
+     "Commitment; the obligation is locked in"
+    ],
+    [
+     "T+3",
+     "Settlement; shares and money change hands through Strate"
+    ]
+   ]
+  },
+  {
+   "title": "What the gap affects",
+   "file": "data/jse/jse-settlement-cycle__what-the-gap-affects.csv",
+   "columns": [
+    "Situation",
+    "Consequence"
+   ],
+   "rows": [
+    [
+     "Dividend entitlement",
+     "You must settle before the record date to receive it"
+    ],
+    [
+     "Withdrawing sale proceeds",
+     "Cash is available after settlement, not on the trade date"
+    ],
+    [
+     "Corporate action eligibility",
+     "Determined by the settled position"
+    ],
+    [
+     "Failed settlement",
+     "Penalties apply and the trade may be bought in"
+    ]
+   ]
+  },
+  {
+   "title": "Trade on a Monday, with no holidays",
+   "file": "data/jse/jse-settlement-cycle__trade-on-a-monday-with-no-holidays.csv",
+   "columns": [
+    "Day",
+    "Date",
+    "What happens"
+   ],
+   "rows": [
+    [
+     "T",
+     "Monday",
+     "Trade executed"
+    ],
+    [
+     "T+1",
+     "Tuesday",
+     "Confirmation and matching"
+    ],
+    [
+     "T+2",
+     "Wednesday",
+     "Commitment"
+    ],
+    [
+     "T+3",
+     "Thursday",
+     "Settlement; shares and cash move"
+    ],
+    [
+     "Before a long weekend",
+     "Shifts later",
+     "Business days exclude holidays"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/jse-settlement-cycle.json"
+}

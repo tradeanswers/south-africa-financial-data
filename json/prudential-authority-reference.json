@@ -1,0 +1,131 @@
+{
+ "dataset": "prudential-authority-reference",
+ "title": "Prudential Authority Reference",
+ "description": "What the Prudential Authority regulates, how it differs from the FSCA, and where a bank or insurer sits between the two.",
+ "source_page": "https://www.tradeanswers.co.za/prudential-authority-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/prudential-authority-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/prudential-authority-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "regulation",
+ "tables": [
+  {
+   "title": "Who does what",
+   "file": "data/regulation/prudential-authority-reference__who-does-what.csv",
+   "columns": [
+    "Regulator",
+    "Concern",
+    "Regulates"
+   ],
+   "rows": [
+    [
+     "Prudential Authority",
+     "Safety and soundness",
+     "Banks, insurers, financial conglomerates"
+    ],
+    [
+     "FSCA",
+     "Market conduct",
+     "All financial institutions, including banks"
+    ],
+    [
+     "Reserve Bank",
+     "Financial stability",
+     "The system as a whole"
+    ],
+    [
+     "National Credit Regulator",
+     "Credit provision",
+     "Credit providers"
+    ],
+    [
+     "Financial Intelligence Centre",
+     "Money laundering",
+     "Accountable institutions"
+    ]
+   ]
+  },
+  {
+   "title": "What the Prudential Authority requires",
+   "file": "data/regulation/prudential-authority-reference__what-the-prudential-authority-requires.csv",
+   "columns": [
+    "Requirement",
+    "Applies to",
+    "Purpose"
+   ],
+   "rows": [
+    [
+     "Minimum capital",
+     "Banks and insurers",
+     "Absorb losses"
+    ],
+    [
+     "Liquidity coverage ratio",
+     "Banks",
+     "Survive a thirty-day stress"
+    ],
+    [
+     "Solvency capital requirement",
+     "Insurers",
+     "Meet obligations under stress"
+    ],
+    [
+     "Stress testing",
+     "Large institutions",
+     "Test resilience"
+    ],
+    [
+     "Fit and proper for directors",
+     "All",
+     "Governance"
+    ],
+    [
+     "Recovery and resolution plans",
+     "Systemically important banks",
+     "Orderly failure"
+    ]
+   ]
+  },
+  {
+   "title": "Where a broker sits",
+   "file": "data/regulation/prudential-authority-reference__where-a-broker-sits.csv",
+   "columns": [
+    "Type",
+    "Prudential Authority",
+    "FSCA"
+   ],
+   "rows": [
+    [
+     "A bank offering trading",
+     "Yes",
+     "Yes"
+    ],
+    [
+     "An insurer",
+     "Yes",
+     "Yes"
+    ],
+    [
+     "An FSP that is not a bank",
+     "No",
+     "Yes"
+    ],
+    [
+     "A CFD broker",
+     "No",
+     "Yes"
+    ],
+    [
+     "A collective investment scheme manager",
+     "No",
+     "Yes"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/prudential-authority-reference.json"
+}

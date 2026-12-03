@@ -1,0 +1,132 @@
+{
+ "dataset": "south-african-broker-account-types",
+ "title": "South African Broker Account Types",
+ "description": "Standard, raw spread, Islamic and demo accounts compared on spread, commission, minimum deposit and who each one actually suits.",
+ "source_page": "https://www.tradeanswers.co.za/south-african-broker-account-types.html",
+ "csv": "https://www.tradeanswers.co.za/data/south-african-broker-account-types.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/south-african-broker-account-types.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "regulation",
+ "tables": [
+  {
+   "title": "The main types",
+   "file": "data/regulation/south-african-broker-account-types__the-main-types.csv",
+   "columns": [
+    "Account",
+    "Spread",
+    "Commission",
+    "Typical minimum",
+    "Suits"
+   ],
+   "rows": [
+    [
+     "Standard",
+     "Wider, 1.0 to 1.8 pips",
+     "None",
+     "R1,000 to R5,000",
+     "Lower frequency trading"
+    ],
+    [
+     "Raw or ECN",
+     "0.0 to 0.3 pips",
+     "USD 6 to 7 per lot",
+     "R5,000 to R20,000",
+     "Frequent trading"
+    ],
+    [
+     "Islamic",
+     "As the base account",
+     "Administration fee instead of swap",
+     "As the base",
+     "Swap-free requirement"
+    ],
+    [
+     "Professional",
+     "Raw",
+     "Negotiated",
+     "High",
+     "Large volume"
+    ],
+    [
+     "Demo",
+     "Simulated",
+     "Simulated",
+     "None",
+     "Learning the platform"
+    ]
+   ]
+  },
+  {
+   "title": "What each actually costs on one standard lot",
+   "file": "data/regulation/south-african-broker-account-types__what-each-actually-costs-on-one-standard-lot.csv",
+   "columns": [
+    "Account",
+    "Spread cost",
+    "Commission",
+    "Total per round turn"
+   ],
+   "rows": [
+    [
+     "Standard, 1.4 pips",
+     "USD 14.00",
+     "USD 0.00",
+     "USD 14.00"
+    ],
+    [
+     "Raw, 0.2 pips",
+     "USD 2.00",
+     "USD 7.00",
+     "USD 9.00"
+    ],
+    [
+     "Raw, 0.0 pips",
+     "USD 0.00",
+     "USD 7.00",
+     "USD 7.00"
+    ],
+    [
+     "Standard, 1.8 pips",
+     "USD 18.00",
+     "USD 0.00",
+     "USD 18.00"
+    ]
+   ]
+  },
+  {
+   "title": "What to check before choosing",
+   "file": "data/regulation/south-african-broker-account-types__what-to-check-before-choosing.csv",
+   "columns": [
+    "Item",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Total cost at your volume",
+     "Raw wins above a few lots a month, standard below"
+    ],
+    [
+     "Overnight swap",
+     "Dominates the cost on a position held for weeks"
+    ],
+    [
+     "Base currency",
+     "A rand account avoids conversion on every deposit"
+    ],
+    [
+     "Minimum lot size",
+     "Decides the smallest position you can size properly"
+    ],
+    [
+     "Whether the licence covers your account",
+     "An offshore entity may hold it, not the local FSP"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/south-african-broker-account-types.json"
+}

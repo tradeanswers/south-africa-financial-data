@@ -1,0 +1,124 @@
+{
+ "dataset": "popia-for-financial-services",
+ "title": "POPIA for Financial Services",
+ "description": "What POPIA requires of a broker, what rights you have over your own data, and how it interacts with FICA record keeping.",
+ "source_page": "https://www.tradeanswers.co.za/popia-for-financial-services.html",
+ "csv": "https://www.tradeanswers.co.za/data/popia-for-financial-services.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/popia-for-financial-services.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "regulation",
+ "tables": [
+  {
+   "title": "What POPIA requires",
+   "file": "data/regulation/popia-for-financial-services__what-popia-requires.csv",
+   "columns": [
+    "Condition",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Accountability",
+     "The responsible party must comply, not just intend to"
+    ],
+    [
+     "Processing limitation",
+     "Collect only what is necessary, with a lawful basis"
+    ],
+    [
+     "Purpose specification",
+     "Collect for a stated purpose"
+    ],
+    [
+     "Further processing limitation",
+     "Do not reuse it for something unrelated"
+    ],
+    [
+     "Information quality",
+     "Keep it accurate and current"
+    ],
+    [
+     "Openness",
+     "Tell the person what you hold and why"
+    ],
+    [
+     "Security safeguards",
+     "Protect it, and report breaches"
+    ],
+    [
+     "Data subject participation",
+     "Let the person see and correct it"
+    ]
+   ]
+  },
+  {
+   "title": "Your rights",
+   "file": "data/regulation/popia-for-financial-services__your-rights.csv",
+   "columns": [
+    "Right",
+    "How to use it"
+   ],
+   "rows": [
+    [
+     "Be told what is held",
+     "Request access from the information officer"
+    ],
+    [
+     "Correct or delete",
+     "Request correction of inaccurate data"
+    ],
+    [
+     "Object to processing",
+     "Where the basis is legitimate interest"
+    ],
+    [
+     "Opt out of direct marketing",
+     "At any time, free of charge"
+    ],
+    [
+     "Complain",
+     "To the Information Regulator"
+    ],
+    [
+     "Compensation",
+     "Through a civil claim"
+    ]
+   ]
+  },
+  {
+   "title": "Where FICA and POPIA meet",
+   "file": "data/regulation/popia-for-financial-services__where-fica-and-popia-meet.csv",
+   "columns": [
+    "Situation",
+    "Which applies"
+   ],
+   "rows": [
+    [
+     "A broker must keep your ID for five years",
+     "FICA requires it, POPIA permits it"
+    ],
+    [
+     "A broker wants to market to you",
+     "POPIA, consent required"
+    ],
+    [
+     "You ask for your data to be deleted",
+     "FICA retention overrides during the period"
+    ],
+    [
+     "A breach exposes client records",
+     "POPIA, report to the Regulator and the people affected"
+    ],
+    [
+     "Sharing data with a group company abroad",
+     "POPIA, cross-border transfer rules apply"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/popia-for-financial-services.json"
+}

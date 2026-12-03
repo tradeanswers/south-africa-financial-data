@@ -1,0 +1,130 @@
+{
+ "dataset": "transfer-duty-and-property-taxes",
+ "title": "Transfer Duty and Property Taxes",
+ "description": "Transfer duty brackets, property taxes and the total transfer costs on common purchase prices in South Africa for 2026.",
+ "source_page": "https://www.tradeanswers.co.za/transfer-duty-and-property-taxes.html",
+ "csv": "https://www.tradeanswers.co.za/data/transfer-duty-and-property-taxes.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/transfer-duty-and-property-taxes.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "tax",
+ "tables": [
+  {
+   "title": "Transfer duty, 2026/27",
+   "file": "data/tax/transfer-duty-and-property-taxes__transfer-duty-2026-27.csv",
+   "columns": [
+    "Property value",
+    "Duty"
+   ],
+   "rows": [
+    [
+     "R0 to R1,210,000",
+     "0%"
+    ],
+    [
+     "R1,210,001 to R1,663,800",
+     "3% of the value above R1,210,000"
+    ],
+    [
+     "R1,663,801 to R2,329,300",
+     "R13,614 plus 6% above R1,663,800"
+    ],
+    [
+     "R2,329,301 to R2,994,800",
+     "R53,544 plus 8% above R2,329,300"
+    ],
+    [
+     "R2,994,801 to R13,310,000",
+     "R106,784 plus 11% above R2,994,800"
+    ],
+    [
+     "Above R13,310,000",
+     "R1,241,456 plus 13% above R13,310,000"
+    ]
+   ]
+  },
+  {
+   "title": "Transfer duty or VAT",
+   "file": "data/tax/transfer-duty-and-property-taxes__transfer-duty-or-vat.csv",
+   "columns": [
+    "Seller",
+    "Applies",
+    "Rate",
+    "Who pays"
+   ],
+   "rows": [
+    [
+     "A private seller",
+     "Transfer duty",
+     "Sliding scale",
+     "The buyer"
+    ],
+    [
+     "A VAT-registered developer",
+     "VAT",
+     "15%",
+     "Included in the price"
+    ],
+    [
+     "A company selling a property held as stock",
+     "VAT",
+     "15%",
+     "Included in the price"
+    ],
+    [
+     "Sale of shares in a property company",
+     "Securities transfer tax",
+     "0.25%",
+     "The buyer"
+    ]
+   ]
+  },
+  {
+   "title": "What a purchase actually costs",
+   "file": "data/tax/transfer-duty-and-property-taxes__what-a-purchase-actually-costs.csv",
+   "columns": [
+    "Price",
+    "Transfer duty",
+    "Conveyancing, approximate",
+    "Total, approximate"
+   ],
+   "rows": [
+    [
+     "R1,000,000",
+     "R0",
+     "R25,000",
+     "R25,000"
+    ],
+    [
+     "R1,500,000",
+     "R8,700",
+     "R32,000",
+     "R40,700"
+    ],
+    [
+     "R2,500,000",
+     "R67,200",
+     "R48,000",
+     "R115,200"
+    ],
+    [
+     "R4,000,000",
+     "R217,357",
+     "R68,000",
+     "R285,357"
+    ],
+    [
+     "R8,000,000",
+     "R657,357",
+     "R118,000",
+     "R775,357"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/transfer-duty-and-property-taxes.json"
+}

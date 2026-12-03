@@ -1,0 +1,130 @@
+{
+ "dataset": "forex-transfer-costs-reference",
+ "title": "Forex Transfer Costs Reference",
+ "description": "Bank margins against specialist providers, SWIFT and correspondent fees, and what a transfer to a trading account really costs once the spread is counted.",
+ "source_page": "https://www.tradeanswers.co.za/forex-transfer-costs-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/forex-transfer-costs-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/forex-transfer-costs-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "banking-and-payments",
+ "tables": [
+  {
+   "title": "Where the cost actually sits",
+   "file": "data/banking-and-payments/forex-transfer-costs-reference__where-the-cost-actually-sits.csv",
+   "columns": [
+    "Component",
+    "Typical level",
+    "Visible on the statement"
+   ],
+   "rows": [
+    [
+     "Exchange rate margin, major bank",
+     "1.5% to 3.0%",
+     "No"
+    ],
+    [
+     "Exchange rate margin, specialist provider",
+     "0.3% to 1.0%",
+     "No"
+    ],
+    [
+     "SWIFT transfer fee",
+     "R300 to R600",
+     "Yes"
+    ],
+    [
+     "Correspondent bank fee",
+     "USD 15 to USD 40",
+     "Sometimes, deducted in transit"
+    ],
+    [
+     "Receiving bank fee",
+     "USD 0 to USD 25",
+     "At the far end"
+    ],
+    [
+     "Commission",
+     "0% to 0.5%",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "title": "What R100,000 costs by route",
+   "file": "data/banking-and-payments/forex-transfer-costs-reference__what-r100-000-costs-by-route.csv",
+   "columns": [
+    "Route",
+    "Rate margin",
+    "Fees",
+    "Total cost",
+    "Received at R16.40 mid"
+   ],
+   "rows": [
+    [
+     "Major bank",
+     "2.5%",
+     "R450",
+     "R2,950",
+     "USD 5,918"
+    ],
+    [
+     "Bank, negotiated",
+     "1.2%",
+     "R450",
+     "R1,650",
+     "USD 5,997"
+    ],
+    [
+     "Specialist provider",
+     "0.5%",
+     "R250",
+     "R750",
+     "USD 6,052"
+    ],
+    [
+     "Specialist, larger amount",
+     "0.3%",
+     "R250",
+     "R550",
+     "USD 6,064"
+    ]
+   ]
+  },
+  {
+   "title": "What to ask before you transfer",
+   "file": "data/banking-and-payments/forex-transfer-costs-reference__what-to-ask-before-you-transfer.csv",
+   "columns": [
+    "Question",
+    "Why it matters"
+   ],
+   "rows": [
+    [
+     "What rate am I getting, against the mid-market rate",
+     "The margin is the real cost"
+    ],
+    [
+     "Is the fee deducted here or at the other end",
+     "OUR, SHA or BEN changes who pays"
+    ],
+    [
+     "Which correspondent banks are in the chain",
+     "Each one can deduct a fee"
+    ],
+    [
+     "How long will it take",
+     "Two to five business days is normal"
+    ],
+    [
+     "Does this use my SDA or my FIA",
+     "It decides whether a PIN is needed"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/forex-transfer-costs-reference.json"
+}

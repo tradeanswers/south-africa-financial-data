@@ -1,0 +1,130 @@
+{
+ "dataset": "jse-indices-reference",
+ "title": "JSE Indices Reference",
+ "description": "What each JSE index measures, how constituents are chosen and weighted, and why the Top 40 and the All Share move so closely together.",
+ "source_page": "https://www.tradeanswers.co.za/jse-indices-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/jse-indices-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/jse-indices-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "jse",
+ "tables": [
+  {
+   "title": "The main indices",
+   "file": "data/jse/jse-indices-reference__the-main-indices.csv",
+   "columns": [
+    "Index",
+    "Code",
+    "What it measures"
+   ],
+   "rows": [
+    [
+     "All Share",
+     "ALSI, J203",
+     "Substantially all eligible listed companies by market capitalisation"
+    ],
+    [
+     "Top 40",
+     "J200",
+     "The forty largest by market capitalisation"
+    ],
+    [
+     "SWIX All Share",
+     "J403",
+     "Weighted by shares held on the South African register"
+    ],
+    [
+     "Top 40 SWIX",
+     "J400",
+     "The Top 40 on the same SWIX weighting"
+    ],
+    [
+     "Capped SWIX",
+     "J433",
+     "SWIX with a cap on any single constituent"
+    ],
+    [
+     "Mid Cap",
+     "J201",
+     "The next tier below the Top 40"
+    ],
+    [
+     "Small Cap",
+     "J202",
+     "Below the Mid Cap"
+    ]
+   ]
+  },
+  {
+   "title": "Why the weighting matters",
+   "file": "data/jse/jse-indices-reference__why-the-weighting-matters.csv",
+   "columns": [
+    "Item",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Concentration",
+     "The Top 40 makes up the large majority of All Share value"
+    ],
+    [
+     "Resources",
+     "A heavy weight, so commodity prices move the index"
+    ],
+    [
+     "Dual listings",
+     "Companies listed here and abroad distort a plain market cap weighting"
+    ],
+    [
+     "SWIX correction",
+     "Counts only shares on the South African register"
+    ],
+    [
+     "Capping",
+     "Limits how far one company can dominate"
+    ]
+   ]
+  },
+  {
+   "title": "Which index a fund is likely to track",
+   "file": "data/jse/jse-indices-reference__which-index-a-fund-is-likely-to-track.csv",
+   "columns": [
+    "Fund type",
+    "Usual benchmark",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Broad local equity tracker",
+     "Capped SWIX All Share",
+     "Limits single-name concentration"
+    ],
+    [
+     "Top 40 tracker",
+     "Top 40 SWIX",
+     "Reflects locally held shares"
+    ],
+    [
+     "Actively managed local fund",
+     "Capped SWIX All Share",
+     "The common performance benchmark"
+    ],
+    [
+     "Property fund",
+     "SA Listed Property",
+     "A separate sector index"
+    ],
+    [
+     "Retirement fund reporting",
+     "Capped SWIX",
+     "Concentration limits apply"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/jse-indices-reference.json"
+}

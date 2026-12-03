@@ -1,0 +1,148 @@
+{
+ "dataset": "how-many-cfd-traders-lose-money",
+ "title": "How Many Retail CFD Traders Lose Money? What Brokers Disclose in 2026",
+ "description": "The share of retail CFD accounts that lose money at nine well known brokers, from their own 2026 disclosures, with the average and what the figure means.",
+ "source_page": "https://www.tradeanswers.co.za/how-many-cfd-traders-lose-money.html",
+ "csv": "https://www.tradeanswers.co.za/data/how-many-cfd-traders-lose-money.csv",
+ "figures_current_at": "2026-11-16",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/how-many-cfd-traders-lose-money.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "markets-and-studies",
+ "tables": [
+  {
+   "title": "Retail CFD accounts losing money, by broker, 2026",
+   "file": "data/markets-and-studies/how-many-cfd-traders-lose-money__retail-cfd-accounts-losing-money-by-broker-2026.csv",
+   "columns": [
+    "Broker",
+    "Accounts losing money",
+    "Disclosure date",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Libertex (CySEC entity)",
+     "84%",
+     "Checked 17 November 2026",
+     "Libertex risk warning; some Libertex pages also show 79%"
+    ],
+    [
+     "Capital.com (international site)",
+     "80.96%",
+     "Checked 17 November 2026",
+     "Capital.com risk warning (en-int); the UK entity shows 69%"
+    ],
+    [
+     "FP Markets (EU)",
+     "74.56%",
+     "Checked 17 November 2026",
+     "FP Markets EU risk warning"
+    ],
+    [
+     "Pepperstone (UK)",
+     "72.9%",
+     "Checked 16 November 2026",
+     "Pepperstone UK risk warning"
+    ],
+    [
+     "XTB",
+     "72%",
+     "Checked 16 November 2026",
+     "XTB risk warning (xtb.com/en)"
+    ],
+    [
+     "IG (UK)",
+     "69%",
+     "Checked 16 November 2026",
+     "IG UK risk warning"
+    ],
+    [
+     "CMC Markets (UK)",
+     "69%",
+     "Checked 16 November 2026",
+     "CMC Markets UK risk warning"
+    ],
+    [
+     "Saxo (Saxo Bank A/S)",
+     "66%",
+     "Checked 17 November 2026",
+     "Saxo risk warning; the UK entity shows 60%"
+    ],
+    [
+     "eToro",
+     "51% to 55%",
+     "Checked 16 November 2026 (55% on main site)",
+     "eToro risk warning"
+    ]
+   ]
+  },
+  {
+   "title": "Summary",
+   "file": "data/markets-and-studies/how-many-cfd-traders-lose-money__summary.csv",
+   "columns": [
+    "Measure",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Brokers in the study",
+     9
+    ],
+    [
+     "Lowest figure",
+     "51% (eToro, lower end of its range)"
+    ],
+    [
+     "Highest figure",
+     "84% (Libertex)"
+    ],
+    [
+     "Average (midpoint used for ranges)",
+     "71.3%"
+    ],
+    [
+     "Median",
+     "72%"
+    ],
+    [
+     "Industry range quoted by comparison sites",
+     "About 52% to 86%"
+    ]
+   ]
+  },
+  {
+   "title": "What the disclosure measures",
+   "file": "data/markets-and-studies/how-many-cfd-traders-lose-money__what-the-disclosure-measures.csv",
+   "columns": [
+    "Item",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Who must publish it",
+     "CFD providers regulated in the EU, UK and several other jurisdictions"
+    ],
+    [
+     "Period",
+     "The previous 12 months, usually updated every quarter"
+    ],
+    [
+     "A losing account",
+     "Total realised and unrealised CFD profit over the period is negative, after all costs, fees and commissions"
+    ],
+    [
+     "Which accounts",
+     "Retail client accounts only; professional clients are excluded"
+    ],
+    [
+     "South Africa",
+     "Not required in the same standardised form by FSCA rules"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/how-many-cfd-traders-lose-money.json"
+}

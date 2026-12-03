@@ -1,0 +1,145 @@
+{
+ "dataset": "jse-sectors-reference",
+ "title": "JSE Sectors Reference",
+ "description": "How JSE-listed companies are classified, which sectors carry the most index weight, what drives each one, and which are rand hedges.",
+ "source_page": "https://www.tradeanswers.co.za/jse-sectors-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/jse-sectors-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/jse-sectors-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "jse",
+ "tables": [
+  {
+   "title": "The main industries and what moves them",
+   "file": "data/jse/jse-sectors-reference__the-main-industries-and-what-moves-them.csv",
+   "columns": [
+    "Industry",
+    "Approximate index weight",
+    "Primary driver"
+   ],
+   "rows": [
+    [
+     "Financials",
+     "About 30%",
+     "Interest rates and credit quality"
+    ],
+    [
+     "Basic materials",
+     "About 30%",
+     "Commodity prices, above all gold, and the rand"
+    ],
+    [
+     "Technology",
+     "About 9%",
+     "Naspers and Prosus, through their stake in Tencent"
+    ],
+    [
+     "Consumer staples",
+     "About 9%",
+     "Food inflation and volumes"
+    ],
+    [
+     "Telecommunications",
+     "About 7%",
+     "Regulation and subscriber growth"
+    ],
+    [
+     "Consumer discretionary",
+     "About 5%",
+     "Household income and confidence"
+    ],
+    [
+     "Real estate",
+     "About 5%",
+     "The long bond yield"
+    ],
+    [
+     "Industrials",
+     "About 2%",
+     "Global growth and logistics"
+    ],
+    [
+     "Health care",
+     "About 1%",
+     "Policy, including NHI"
+    ]
+   ]
+  },
+  {
+   "title": "Rand hedges against domestic earners",
+   "file": "data/jse/jse-sectors-reference__rand-hedges-against-domestic-earners.csv",
+   "columns": [
+    "Type",
+    "Earnings mostly from",
+    "A weaker rand"
+   ],
+   "rows": [
+    [
+     "Dual listed industrials",
+     "Offshore",
+     "Helps"
+    ],
+    [
+     "Mining and resources",
+     "Offshore, commodity priced in dollars",
+     "Helps"
+    ],
+    [
+     "Banks",
+     "South Africa",
+     "Neutral to negative"
+    ],
+    [
+     "Retailers",
+     "South Africa",
+     "Hurts, through import costs"
+    ],
+    [
+     "Listed property",
+     "South Africa mostly",
+     "Hurts, through the bond yield"
+    ],
+    [
+     "Telecoms",
+     "Mixed, significant African exposure",
+     "Mixed"
+    ]
+   ]
+  },
+  {
+   "title": "Sector indices published by the JSE",
+   "file": "data/jse/jse-sectors-reference__sector-indices-published-by-the-jse.csv",
+   "columns": [
+    "Index",
+    "Covers"
+   ],
+   "rows": [
+    [
+     "Resources 10",
+     "The ten largest resource counters"
+    ],
+    [
+     "Financial 15",
+     "The fifteen largest financials"
+    ],
+    [
+     "Industrial 25",
+     "The twenty-five largest industrials"
+    ],
+    [
+     "SA Listed Property",
+     "Listed property, formerly SAPY"
+    ],
+    [
+     "Top 40",
+     "The forty largest across all sectors"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/jse-sectors-reference.json"
+}

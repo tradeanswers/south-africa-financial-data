@@ -1,0 +1,120 @@
+{
+ "dataset": "trust-taxation-reference",
+ "title": "Trust Taxation Reference",
+ "description": "The flat trust rate, the conduit principle, the attribution rules and what a trust actually costs compared with holding an investment personally.",
+ "source_page": "https://www.tradeanswers.co.za/trust-taxation-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/trust-taxation-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/trust-taxation-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "tax",
+ "tables": [
+  {
+   "title": "Rates that apply to a trust",
+   "file": "data/tax/trust-taxation-reference__rates-that-apply-to-a-trust.csv",
+   "columns": [
+    "Item",
+    "Trust",
+    "Individual, top bracket",
+    "Company"
+   ],
+   "rows": [
+    [
+     "Income tax rate",
+     "45%",
+     "45%",
+     "27%"
+    ],
+    [
+     "CGT inclusion rate",
+     "80%",
+     "40%",
+     "80%"
+    ],
+    [
+     "Effective CGT rate",
+     "36%",
+     "18%",
+     "21.6%"
+    ],
+    [
+     "Annual CGT exclusion",
+     "None",
+     "R50,000",
+     "None"
+    ],
+    [
+     "Interest exemption",
+     "None",
+     "R23,800",
+     "None"
+    ]
+   ]
+  },
+  {
+   "title": "Where the income is taxed",
+   "file": "data/tax/trust-taxation-reference__where-the-income-is-taxed.csv",
+   "columns": [
+    "Situation",
+    "Taxed in the hands of"
+   ],
+   "rows": [
+    [
+     "Income distributed to a resident beneficiary in the same year",
+     "The beneficiary, at their rate"
+    ],
+    [
+     "Income retained in the trust",
+     "The trust, at 45%"
+    ],
+    [
+     "Income from assets donated by a living donor",
+     "The donor, under attribution"
+    ],
+    [
+     "Income of a special trust for a disabled person",
+     "At individual rates"
+    ],
+    [
+     "Capital gain distributed in the same year",
+     "The beneficiary, at their inclusion rate"
+    ]
+   ]
+  },
+  {
+   "title": "Section 7C, the interest-free loan rule",
+   "file": "data/tax/trust-taxation-reference__section-7c-the-interest-free-loan-rule.csv",
+   "columns": [
+    "Item",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "What it targets",
+     "An interest-free or low-interest loan to a trust"
+    ],
+    [
+     "Deemed donation",
+     "The shortfall against the official rate of interest"
+    ],
+    [
+     "Official rate",
+     "8.25%"
+    ],
+    [
+     "Donations tax",
+     "20% on the deemed donation above the annual exemption"
+    ],
+    [
+     "Annual donations exemption",
+     "R150,000 for a natural person"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/trust-taxation-reference.json"
+}

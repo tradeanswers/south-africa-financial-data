@@ -1,0 +1,201 @@
+{
+ "dataset": "south-african-credit-ratings-history",
+ "title": "South African Credit Ratings History",
+ "description": "How the three main agencies have rated South African debt since 2000, when each downgrade came and what moved on the day. With the history behind it.",
+ "source_page": "https://www.tradeanswers.co.za/south-african-credit-ratings-history.html",
+ "csv": "https://www.tradeanswers.co.za/data/south-african-credit-ratings-history.csv",
+ "figures_current_at": "2026-11-29",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/south-african-credit-ratings-history.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "economy-and-rates",
+ "tables": [
+  {
+   "title": "Foreign currency ratings over time",
+   "file": "data/economy-and-rates/south-african-credit-ratings-history__foreign-currency-ratings-over-time.csv",
+   "columns": [
+    "Year",
+    "S&P",
+    "Moody's",
+    "Fitch",
+    "Event"
+   ],
+   "rows": [
+    [
+     "2026 (to 29 November)",
+     "BB+",
+     "Ba2",
+     "BB",
+     "S&P upgraded to BB+ on 27 November, local currency to BBB- (investment grade), outlook stable; Fitch upgraded to BB in June; Moody's outlook raised to positive in May"
+    ],
+    [
+     2025,
+     "BB",
+     "Ba2",
+     "BB-",
+     "S&P upgraded to BB with a positive outlook in November, its first upgrade in nearly two decades"
+    ],
+    [
+     2024,
+     "BB-",
+     "Ba2",
+     "BB-",
+     "Stable after the election"
+    ],
+    [
+     2023,
+     "BB-",
+     "Ba2",
+     "BB-",
+     "Held through the load shedding crisis"
+    ],
+    [
+     2022,
+     "BB-",
+     "Ba2",
+     "BB-",
+     "Outlook raised to positive"
+    ],
+    [
+     2021,
+     "BB-",
+     "Ba2",
+     "BB-",
+     "Further downgrades"
+    ],
+    [
+     2020,
+     "BB-",
+     "Ba1",
+     "BB",
+     "Moody's cut to junk in March"
+    ],
+    [
+     2019,
+     "BB",
+     "Baa3",
+     "BB+",
+     "Moody's the last at investment grade"
+    ],
+    [
+     2017,
+     "BB+",
+     "Baa3",
+     "BB+",
+     "S&P and Fitch cut to junk"
+    ],
+    [
+     2014,
+     "BBB-",
+     "Baa2",
+     "BBB",
+     "First of the downgrade cycle"
+    ],
+    [
+     2012,
+     "BBB",
+     "Baa1",
+     "BBB",
+     "Marikana and a downgrade"
+    ],
+    [
+     2009,
+     "BBB+",
+     "A3",
+     "BBB+",
+     "Held through the financial crisis"
+    ],
+    [
+     2005,
+     "BBB+",
+     "Baa1",
+     "BBB+",
+     "The upgrade cycle peak"
+    ],
+    [
+     2000,
+     "BBB-",
+     "Baa3",
+     "BBB-",
+     "Investment grade achieved"
+    ]
+   ]
+  },
+  {
+   "title": "What the grades mean",
+   "file": "data/economy-and-rates/south-african-credit-ratings-history__what-the-grades-mean.csv",
+   "columns": [
+    "S&P and Fitch",
+    "Moody's",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "BBB- and above",
+     "Baa3 and above",
+     "Investment grade"
+    ],
+    [
+     "BB+",
+     "Ba1",
+     "One notch below investment grade"
+    ],
+    [
+     "BB",
+     "Ba2",
+     "Two notches below"
+    ],
+    [
+     "BB-",
+     "Ba3",
+     "Three notches below"
+    ],
+    [
+     "B and below",
+     "B and below",
+     "Highly speculative"
+    ]
+   ]
+  },
+  {
+   "title": "What a downgrade does",
+   "file": "data/economy-and-rates/south-african-credit-ratings-history__what-a-downgrade-does.csv",
+   "columns": [
+    "Effect",
+    "Speed",
+    "Note"
+   ],
+   "rows": [
+    [
+     "Bond yields rise",
+     "Immediate",
+     "The cost of government borrowing"
+    ],
+    [
+     "The rand weakens",
+     "Immediate",
+     "Often priced in beforehand"
+    ],
+    [
+     "Index exclusion",
+     "On the next rebalance",
+     "Forced selling by index funds"
+    ],
+    [
+     "Bank funding costs rise",
+     "Weeks",
+     "Banks cannot rate above the sovereign"
+    ],
+    [
+     "Corporate borrowing costs rise",
+     "Months",
+     "The sovereign is the floor"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/south-african-credit-ratings-history.json"
+}

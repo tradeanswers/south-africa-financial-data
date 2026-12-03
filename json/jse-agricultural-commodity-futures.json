@@ -1,0 +1,126 @@
+{
+ "dataset": "jse-agricultural-commodity-futures",
+ "title": "JSE Agricultural Commodity Futures",
+ "description": "The grain and oilseed contracts traded on the JSE, how the price is formed, and why South African maize does not simply follow Chicago. Sourced from the JSE.",
+ "source_page": "https://www.tradeanswers.co.za/jse-agricultural-commodity-futures.html",
+ "csv": "https://www.tradeanswers.co.za/data/jse-agricultural-commodity-futures.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/jse-agricultural-commodity-futures.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "jse",
+ "tables": [
+  {
+   "title": "The main contracts",
+   "file": "data/jse/jse-agricultural-commodity-futures__the-main-contracts.csv",
+   "columns": [
+    "Contract",
+    "Size",
+    "Quotation",
+    "Delivery"
+   ],
+   "rows": [
+    [
+     "White maize",
+     "100 tonnes",
+     "Rand per tonne",
+     "Physical, silo receipt"
+    ],
+    [
+     "Yellow maize",
+     "100 tonnes",
+     "Rand per tonne",
+     "Physical, silo receipt"
+    ],
+    [
+     "Wheat",
+     "100 tonnes",
+     "Rand per tonne",
+     "Physical"
+    ],
+    [
+     "Sunflower seed",
+     "50 tonnes",
+     "Rand per tonne",
+     "Physical"
+    ],
+    [
+     "Soybean",
+     "50 tonnes",
+     "Rand per tonne",
+     "Physical"
+    ],
+    [
+     "Sorghum",
+     "50 tonnes",
+     "Rand per tonne",
+     "Physical"
+    ]
+   ]
+  },
+  {
+   "title": "How the price is formed",
+   "file": "data/jse/jse-agricultural-commodity-futures__how-the-price-is-formed.csv",
+   "columns": [
+    "Situation",
+    "Price anchored to"
+   ],
+   "rows": [
+    [
+     "Surplus crop",
+     "Export parity, the world price less the cost of getting it there"
+    ],
+    [
+     "Deficit crop",
+     "Import parity, the world price plus the cost of bringing it in"
+    ],
+    [
+     "Between the two",
+     "Local supply and demand, a wide band"
+    ],
+    [
+     "White maize",
+     "Largely local, there is no deep world market"
+    ],
+    [
+     "Yellow maize and wheat",
+     "Chicago, adjusted for the rand and freight"
+    ]
+   ]
+  },
+  {
+   "title": "What moves it",
+   "file": "data/jse/jse-agricultural-commodity-futures__what-moves-it.csv",
+   "columns": [
+    "Factor",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "Rainfall in the maize triangle",
+     "The dominant driver, November to February"
+    ],
+    [
+     "The rand",
+     "A weaker rand raises both parity levels"
+    ],
+    [
+     "Chicago prices",
+     "Direct for yellow maize, weaker for white"
+    ],
+    [
+     "Crop estimates",
+     "The CEC releases move the market"
+    ],
+    [
+     "Export demand from the region",
+     "Zimbabwe, Zambia, Mozambique"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/jse-agricultural-commodity-futures.json"
+}

@@ -1,0 +1,118 @@
+{
+ "dataset": "retirement-fund-contribution-limits",
+ "title": "Retirement Fund Contribution Limits",
+ "description": "How much you may deduct for retirement fund contributions in South Africa, the annual rand cap, and what happens to contributions above the limit.",
+ "source_page": "https://www.tradeanswers.co.za/retirement-fund-contribution-limits.html",
+ "csv": "https://www.tradeanswers.co.za/data/retirement-fund-contribution-limits.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/retirement-fund-contribution-limits.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "tax",
+ "tables": [
+  {
+   "title": "The deduction",
+   "file": "data/tax/retirement-fund-contribution-limits__the-deduction.csv",
+   "columns": [
+    "Item",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Percentage limit",
+     "27.5% of the greater of remuneration or taxable income"
+    ],
+    [
+     "Annual rand cap",
+     "R430,000"
+    ],
+    [
+     "Funds covered",
+     "Pension, provident and retirement annuity combined"
+    ],
+    [
+     "Employer contributions",
+     "Treated as a fringe benefit, then deductible under the same limit"
+    ],
+    [
+     "Excess above the limit",
+     "Carried forward to the next year, or set against a lump sum at retirement"
+    ]
+   ]
+  },
+  {
+   "title": "Regulation 28, what a retirement fund may hold",
+   "file": "data/tax/retirement-fund-contribution-limits__regulation-28-what-a-retirement-fund-may-hold.csv",
+   "columns": [
+    "Asset class",
+    "Maximum"
+   ],
+   "rows": [
+    [
+     "Equities",
+     "75%"
+    ],
+    [
+     "Offshore",
+     "45%"
+    ],
+    [
+     "Listed property",
+     "25%"
+    ],
+    [
+     "Hedge funds, private equity and other",
+     "15% combined"
+    ],
+    [
+     "Crypto assets",
+     "0%"
+    ],
+    [
+     "African markets outside South Africa",
+     "10% of the offshore allowance"
+    ]
+   ]
+  },
+  {
+   "title": "The deduction at common income levels",
+   "file": "data/tax/retirement-fund-contribution-limits__the-deduction-at-common-income-levels.csv",
+   "columns": [
+    "Taxable income",
+    "27.5% of income",
+    "Deductible this year"
+   ],
+   "rows": [
+    [
+     "R400,000",
+     "R110,000",
+     "R110,000"
+    ],
+    [
+     "R800,000",
+     "R220,000",
+     "R220,000"
+    ],
+    [
+     "R1,200,000",
+     "R330,000",
+     "R330,000"
+    ],
+    [
+     "R1,600,000",
+     "R440,000",
+     "R430,000, capped"
+    ],
+    [
+     "R2,000,000",
+     "R550,000",
+     "R430,000, capped"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/retirement-fund-contribution-limits.json"
+}

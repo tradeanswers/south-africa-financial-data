@@ -1,0 +1,144 @@
+{
+ "dataset": "leverage-and-margin-limits-reference",
+ "title": "Leverage and Margin Limits Reference",
+ "description": "Typical leverage offered on each instrument class, what margin that implies, and how South African limits compare with other major jurisdictions.",
+ "source_page": "https://www.tradeanswers.co.za/leverage-and-margin-limits-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/leverage-and-margin-limits-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/leverage-and-margin-limits-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "regulation",
+ "tables": [
+  {
+   "title": "Typical leverage by instrument",
+   "file": "data/regulation/leverage-and-margin-limits-reference__typical-leverage-by-instrument.csv",
+   "columns": [
+    "Instrument",
+    "Common leverage",
+    "Margin required",
+    "Position on R10,000 margin"
+   ],
+   "rows": [
+    [
+     "Major forex pairs",
+     "Up to 1:500",
+     "0.2%",
+     "R5,000,000"
+    ],
+    [
+     "Minor and exotic pairs",
+     "1:100 to 1:200",
+     "0.5% to 1%",
+     "R1,000,000 to R2,000,000"
+    ],
+    [
+     "Gold",
+     "Up to 1:200",
+     "0.5%",
+     "R2,000,000"
+    ],
+    [
+     "Indices",
+     "1:100 to 1:200",
+     "0.5% to 1%",
+     "R1,000,000 to R2,000,000"
+    ],
+    [
+     "Single shares",
+     "1:5 to 1:20",
+     "5% to 20%",
+     "R50,000 to R200,000"
+    ],
+    [
+     "Crypto",
+     "1:2 to 1:20",
+     "5% to 50%",
+     "R20,000 to R200,000"
+    ]
+   ]
+  },
+  {
+   "title": "How South Africa compares",
+   "file": "data/regulation/leverage-and-margin-limits-reference__how-south-africa-compares.csv",
+   "columns": [
+    "Jurisdiction",
+    "Retail cap on major pairs",
+    "Negative balance protection"
+   ],
+   "rows": [
+    [
+     "South Africa",
+     "No statutory cap",
+     "Broker discretion"
+    ],
+    [
+     "European Union",
+     "1:30",
+     "Mandatory"
+    ],
+    [
+     "United Kingdom",
+     "1:30",
+     "Mandatory"
+    ],
+    [
+     "Australia",
+     "1:30",
+     "Mandatory"
+    ],
+    [
+     "United States",
+     "1:50",
+     "Not mandated in the same form"
+    ]
+   ]
+  },
+  {
+   "title": "What leverage does to a 1% adverse move",
+   "file": "data/regulation/leverage-and-margin-limits-reference__what-leverage-does-to-a-1-percent-adverse-move.csv",
+   "columns": [
+    "Leverage",
+    "Margin on a R1m position",
+    "Loss on a 1% move",
+    "Percentage of margin"
+   ],
+   "rows": [
+    [
+     "1:10",
+     "R100,000",
+     "R10,000",
+     "10%"
+    ],
+    [
+     "1:30",
+     "R33,333",
+     "R10,000",
+     "30%"
+    ],
+    [
+     "1:100",
+     "R10,000",
+     "R10,000",
+     "100%"
+    ],
+    [
+     "1:200",
+     "R5,000",
+     "R10,000",
+     "200%"
+    ],
+    [
+     "1:500",
+     "R2,000",
+     "R10,000",
+     "500%"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/leverage-and-margin-limits-reference.json"
+}

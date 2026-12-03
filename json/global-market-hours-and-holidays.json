@@ -1,0 +1,132 @@
+{
+ "dataset": "global-market-hours-and-holidays",
+ "title": "Global Market Hours and Holidays",
+ "description": "Global market hours and holidays in South African time, including forex sessions, the JSE and major exchanges through the year.",
+ "source_page": "https://www.tradeanswers.co.za/global-market-hours-and-holidays.html",
+ "csv": "https://www.tradeanswers.co.za/data/global-market-hours-and-holidays.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/global-market-hours-and-holidays.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "markets-and-studies",
+ "tables": [
+  {
+   "title": "Exchange hours in South African time",
+   "file": "data/markets-and-studies/global-market-hours-and-holidays__exchange-hours-in-south-african-time.csv",
+   "columns": [
+    "Exchange",
+    "Opens",
+    "Closes",
+    "Note"
+   ],
+   "rows": [
+    [
+     "JSE",
+     "09:00",
+     "17:00",
+     "Closing auction from 16:50"
+    ],
+    [
+     "London",
+     "10:00 or 09:00",
+     "18:30 or 17:30",
+     "Shifts with British summer time"
+    ],
+    [
+     "Frankfurt",
+     "10:00 or 09:00",
+     "18:30 or 17:30",
+     "Shifts with central European time"
+    ],
+    [
+     "New York",
+     "15:30 or 16:30",
+     "22:00 or 23:00",
+     "Shifts with US daylight time"
+    ],
+    [
+     "Tokyo",
+     "02:00",
+     "08:30",
+     "Lunch break 04:30 to 05:30"
+    ],
+    [
+     "Hong Kong",
+     "03:30",
+     "10:00",
+     "Lunch break 06:00 to 07:00"
+    ],
+    [
+     "Sydney",
+     "02:00 or 01:00",
+     "08:00 or 07:00",
+     "Shifts with Australian daylight time; no break"
+    ]
+   ]
+  },
+  {
+   "title": "Holidays that close the major markets",
+   "file": "data/markets-and-studies/global-market-hours-and-holidays__holidays-that-close-the-major-markets.csv",
+   "columns": [
+    "Market",
+    "Typical closures"
+   ],
+   "rows": [
+    [
+     "JSE",
+     "South African public holidays, about 12 a year"
+    ],
+    [
+     "New York",
+     "New Year, Martin Luther King Day, Presidents Day, Good Friday, Memorial Day, Juneteenth, Independence Day, Labor Day, Thanksgiving, Christmas"
+    ],
+    [
+     "London",
+     "New Year, Good Friday, Easter Monday, early May, spring and summer bank holidays, Christmas, Boxing Day"
+    ],
+    [
+     "Tokyo",
+     "Golden Week in late April and early May, plus several single days"
+    ],
+    [
+     "Forex",
+     "Never closes Monday to Friday, but liquidity thins on major holidays"
+    ]
+   ]
+  },
+  {
+   "title": "What thin liquidity does",
+   "file": "data/markets-and-studies/global-market-hours-and-holidays__what-thin-liquidity-does.csv",
+   "columns": [
+    "Condition",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "A major market on holiday",
+     "Wider spreads, larger slippage"
+    ],
+    [
+     "The week between Christmas and New Year",
+     "Thin all week, moves exaggerated"
+    ],
+    [
+     "Golden Week in Japan",
+     "JPY pairs unpredictable"
+    ],
+    [
+     "US Thanksgiving Friday",
+     "Half day, very thin afternoon"
+    ],
+    [
+     "Any Friday after 20:00",
+     "Liquidity falls away into the close"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/global-market-hours-and-holidays.json"
+}

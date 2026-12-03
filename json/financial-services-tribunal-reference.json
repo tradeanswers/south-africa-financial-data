@@ -1,0 +1,123 @@
+{
+ "dataset": "financial-services-tribunal-reference",
+ "title": "Financial Services Tribunal Reference",
+ "description": "What the Tribunal reviews, who can apply, the time limits, and what it can and cannot change about an FSCA decision.",
+ "source_page": "https://www.tradeanswers.co.za/financial-services-tribunal-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/financial-services-tribunal-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/financial-services-tribunal-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "regulation",
+ "tables": [
+  {
+   "title": "What can be taken there",
+   "file": "data/regulation/financial-services-tribunal-reference__what-can-be-taken-there.csv",
+   "columns": [
+    "Decision",
+    "By",
+    "Reviewable"
+   ],
+   "rows": [
+    [
+     "Administrative penalty",
+     "FSCA",
+     "Yes"
+    ],
+    [
+     "Debarment",
+     "FSCA or an FSP",
+     "Yes"
+    ],
+    [
+     "Licence refusal, suspension or withdrawal",
+     "FSCA",
+     "Yes"
+    ],
+    [
+     "A directive",
+     "FSCA",
+     "Yes"
+    ],
+    [
+     "An ombud determination",
+     "FAIS Ombud and others",
+     "Yes"
+    ],
+    [
+     "Prudential decision",
+     "Prudential Authority",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "title": "How it works",
+   "file": "data/regulation/financial-services-tribunal-reference__how-it-works.csv",
+   "columns": [
+    "Item",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Time limit",
+     "Thirty days from the decision or its reasons"
+    ],
+    [
+     "Standing",
+     "A person aggrieved by the decision"
+    ],
+    [
+     "First step",
+     "Ask the decision maker for reasons"
+    ],
+    [
+     "Suspension",
+     "The decision may be suspended pending reconsideration"
+    ],
+    [
+     "Cost",
+     "No fee to apply"
+    ],
+    [
+     "Representation",
+     "Legal representation allowed, not required"
+    ]
+   ]
+  },
+  {
+   "title": "What it can decide",
+   "file": "data/regulation/financial-services-tribunal-reference__what-it-can-decide.csv",
+   "columns": [
+    "Outcome",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "Uphold the decision",
+     "It stands"
+    ],
+    [
+     "Set it aside",
+     "The decision falls away"
+    ],
+    [
+     "Remit it",
+     "Sent back to the decision maker to redo"
+    ],
+    [
+     "Substitute it",
+     "Only in limited circumstances"
+    ],
+    [
+     "Further appeal",
+     "To the High Court on a question of law"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/financial-services-tribunal-reference.json"
+}

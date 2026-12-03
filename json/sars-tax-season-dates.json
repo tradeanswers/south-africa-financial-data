@@ -1,0 +1,109 @@
+{
+ "dataset": "sars-tax-season-dates",
+ "title": "SARS Tax Season Dates",
+ "description": "SARS tax season dates for individuals and provisional taxpayers, including filing deadlines and provisional tax payment dates.",
+ "source_page": "https://www.tradeanswers.co.za/sars-tax-season-dates.html",
+ "csv": "https://www.tradeanswers.co.za/data/sars-tax-season-dates.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/sars-tax-season-dates.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "tax",
+ "tables": [
+  {
+   "title": "The filing season pattern",
+   "file": "data/tax/sars-tax-season-dates__the-filing-season-pattern.csv",
+   "columns": [
+    "Taxpayer",
+    "Season typically opens",
+    "Deadline"
+   ],
+   "rows": [
+    [
+     "Auto assessed individuals",
+     "Early July",
+     "Accept or edit within the stated window"
+    ],
+    [
+     "Individuals, not provisional",
+     "Mid July",
+     "Late October"
+    ],
+    [
+     "Provisional taxpayers",
+     "Mid July",
+     "Late January the following year"
+    ],
+    [
+     "Trusts",
+     "September",
+     "Late January the following year"
+    ]
+   ]
+  },
+  {
+   "title": "The tax year itself",
+   "file": "data/tax/sars-tax-season-dates__the-tax-year-itself.csv",
+   "columns": [
+    "Item",
+    "Date"
+   ],
+   "rows": [
+    [
+     "Tax year starts",
+     "1 March"
+    ],
+    [
+     "Tax year ends",
+     "28 or 29 February"
+    ],
+    [
+     "First provisional payment",
+     "31 August"
+    ],
+    [
+     "Second provisional payment",
+     "Last business day of February"
+    ]
+   ]
+  },
+  {
+   "title": "The year end to end",
+   "file": "data/tax/sars-tax-season-dates__the-year-end-to-end.csv",
+   "columns": [
+    "Month",
+    "What happens"
+   ],
+   "rows": [
+    [
+     "March",
+     "New tax year begins"
+    ],
+    [
+     "August",
+     "First provisional payment due"
+    ],
+    [
+     "February",
+     "Tax year ends; second provisional payment due"
+    ],
+    [
+     "July",
+     "Filing season opens, auto assessments issued"
+    ],
+    [
+     "October",
+     "Deadline for non-provisional individuals"
+    ],
+    [
+     "January",
+     "Deadline for provisional taxpayers and trusts"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/sars-tax-season-dates.json"
+}

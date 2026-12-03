@@ -1,0 +1,142 @@
+{
+ "dataset": "jse-derivatives-safex-reference",
+ "title": "JSE Derivatives and SAFEX Reference",
+ "description": "The equity derivatives listed on the JSE, contract specifications, margining and how they differ from an over-the-counter CFD.",
+ "source_page": "https://www.tradeanswers.co.za/jse-derivatives-safex-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/jse-derivatives-safex-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/jse-derivatives-safex-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "tax",
+ "tables": [
+  {
+   "title": "The main contracts",
+   "file": "data/tax/jse-derivatives-safex-reference__the-main-contracts.csv",
+   "columns": [
+    "Contract",
+    "Underlying",
+    "Contract size",
+    "Settlement"
+   ],
+   "rows": [
+    [
+     "ALSI future",
+     "FTSE/JSE Top 40 index",
+     "R10 per index point",
+     "Cash"
+    ],
+    [
+     "DTOP future",
+     "FTSE/JSE Top 40 SWIX",
+     "R10 per index point",
+     "Cash"
+    ],
+    [
+     "Single stock future",
+     "One JSE-listed share",
+     "100 shares",
+     "Cash or physical"
+    ],
+    [
+     "Index option",
+     "Top 40 index",
+     "As the future",
+     "Cash"
+    ],
+    [
+     "Can-Do future",
+     "Customised",
+     "Negotiated",
+     "As agreed"
+    ],
+    [
+     "Dividend future",
+     "Index dividends",
+     "Per point",
+     "Cash"
+    ]
+   ]
+  },
+  {
+   "title": "SAFEX against an offshore CFD",
+   "file": "data/tax/jse-derivatives-safex-reference__safex-against-an-offshore-cfd.csv",
+   "columns": [
+    "Feature",
+    "SAFEX",
+    "Offshore CFD"
+   ],
+   "rows": [
+    [
+     "Counterparty",
+     "The clearing house",
+     "The broker"
+    ],
+    [
+     "Regulator",
+     "JSE and FSCA",
+     "The broker's home regulator"
+    ],
+    [
+     "Pricing",
+     "Exchange order book",
+     "The broker's quote"
+    ],
+    [
+     "Margin",
+     "Set by the exchange",
+     "Set by the broker"
+    ],
+    [
+     "Expiry",
+     "Quarterly close-out",
+     "Usually none"
+    ],
+    [
+     "Overnight cost",
+     "None, the price carries it",
+     "Daily financing"
+    ],
+    [
+     "Minimum size",
+     "One contract, usually substantial",
+     "Fractional"
+    ]
+   ]
+  },
+  {
+   "title": "The close-out calendar",
+   "file": "data/tax/jse-derivatives-safex-reference__the-close-out-calendar.csv",
+   "columns": [
+    "Item",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Close-out months",
+     "March, June, September, December"
+    ],
+    [
+     "Close-out date",
+     "The third Thursday of the month"
+    ],
+    [
+     "Close-out period",
+     "Prices sampled over a defined window"
+    ],
+    [
+     "Rolling a position",
+     "Close the near contract, open the next"
+    ],
+    [
+     "Effect on the market",
+     "Volume spikes, and the index can be pinned"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/jse-derivatives-safex-reference.json"
+}

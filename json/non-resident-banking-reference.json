@@ -1,0 +1,119 @@
+{
+ "dataset": "non-resident-banking-reference",
+ "title": "Non-Resident Banking Reference",
+ "description": "What changes to your South African accounts when you cease tax residency, what you may still hold, and how funds leave afterwards.",
+ "source_page": "https://www.tradeanswers.co.za/non-resident-banking-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/non-resident-banking-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/non-resident-banking-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "regulation",
+ "tables": [
+  {
+   "title": "What changes",
+   "file": "data/regulation/non-resident-banking-reference__what-changes.csv",
+   "columns": [
+    "Item",
+    "While resident",
+    "After ceasing residency"
+   ],
+   "rows": [
+    [
+     "Tax on worldwide income",
+     "Yes",
+     "No, South African source only"
+    ],
+    [
+     "Single discretionary allowance",
+     "R2 million a year",
+     "Not available"
+    ],
+    [
+     "Foreign investment allowance",
+     "R10 million a year with AIT",
+     "Not available"
+    ],
+    [
+     "Bank accounts",
+     "Resident accounts",
+     "Converted to non-resident accounts"
+    ],
+    [
+     "Transferring funds out",
+     "Under the allowances",
+     "AIT TCS PIN, case by case"
+    ],
+    [
+     "Exit tax",
+     "Not applicable",
+     "Deemed disposal of worldwide assets"
+    ]
+   ]
+  },
+  {
+   "title": "The exit charge",
+   "file": "data/regulation/non-resident-banking-reference__the-exit-charge.csv",
+   "columns": [
+    "Item",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "What triggers it",
+     "Ceasing to be a South African tax resident"
+    ],
+    [
+     "What it taxes",
+     "A deemed disposal of worldwide assets at market value"
+    ],
+    [
+     "What is excluded",
+     "South African immovable property, and some retirement interests"
+    ],
+    [
+     "Rate",
+     "Capital gains tax at your applicable inclusion rate"
+    ],
+    [
+     "When payable",
+     "In the year residency ceases"
+    ]
+   ]
+  },
+  {
+   "title": "What you keep",
+   "file": "data/regulation/non-resident-banking-reference__what-you-keep.csv",
+   "columns": [
+    "Asset",
+    "May still hold"
+   ],
+   "rows": [
+    [
+     "South African property",
+     "Yes"
+    ],
+    [
+     "A non-resident bank account",
+     "Yes"
+    ],
+    [
+     "JSE shares",
+     "Yes, through a non-resident account"
+    ],
+    [
+     "A retirement annuity",
+     "Yes, with a three-year lock before withdrawal"
+    ],
+    [
+     "A tax-free savings account",
+     "Yes, but contributions usually stop"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/non-resident-banking-reference.json"
+}

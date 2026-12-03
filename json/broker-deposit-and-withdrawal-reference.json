@@ -1,0 +1,126 @@
+{
+ "dataset": "broker-deposit-and-withdrawal-reference",
+ "title": "Broker Deposit and Withdrawal Reference",
+ "description": "Which methods South African brokers accept, how long each one takes, what it costs, and the rules that decide where a withdrawal may be paid out.",
+ "source_page": "https://www.tradeanswers.co.za/broker-deposit-and-withdrawal-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/broker-deposit-and-withdrawal-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/broker-deposit-and-withdrawal-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "regulation",
+ "tables": [
+  {
+   "title": "Methods, speed and cost",
+   "file": "data/regulation/broker-deposit-and-withdrawal-reference__methods-speed-and-cost.csv",
+   "columns": [
+    "Method",
+    "Deposit speed",
+    "Withdrawal speed",
+    "Typical cost"
+   ],
+   "rows": [
+    [
+     "Local EFT to a local broker",
+     "Same day",
+     "1 to 3 business days",
+     "Free to R50"
+    ],
+    [
+     "Instant EFT",
+     "Minutes",
+     "Not used for withdrawals",
+     "Free to the client"
+    ],
+    [
+     "Debit or credit card",
+     "Immediate",
+     "3 to 10 business days",
+     "Free, or 1% to 3%"
+    ],
+    [
+     "International bank transfer",
+     "2 to 5 business days",
+     "3 to 7 business days",
+     "R300 to R600 plus margin"
+    ],
+    [
+     "E-wallet",
+     "Minutes",
+     "1 to 3 business days",
+     "0% to 2%"
+    ],
+    [
+     "Crypto",
+     "Minutes to an hour",
+     "Minutes to an hour",
+     "Network fee"
+    ]
+   ]
+  },
+  {
+   "title": "The rules that catch people out",
+   "file": "data/regulation/broker-deposit-and-withdrawal-reference__the-rules-that-catch-people-out.csv",
+   "columns": [
+    "Rule",
+    "Why it exists"
+   ],
+   "rows": [
+    [
+     "Withdrawals return to the funding method first",
+     "Anti-money-laundering, stops layering"
+    ],
+    [
+     "Payment only to an account in your own name",
+     "FICA, the client must be the beneficiary"
+    ],
+    [
+     "A card refund cannot exceed what was deposited",
+     "Card scheme rules; profit goes by bank transfer"
+    ],
+    [
+     "Verification must be complete before the first withdrawal",
+     "FICA verification obligation"
+    ],
+    [
+     "A source of funds question on a large deposit",
+     "Enhanced due diligence"
+    ]
+   ]
+  },
+  {
+   "title": "What to check before funding",
+   "file": "data/regulation/broker-deposit-and-withdrawal-reference__what-to-check-before-funding.csv",
+   "columns": [
+    "Check",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Which entity will hold the funds",
+     "A local FSP may book you offshore"
+    ],
+    [
+     "Is the account segregated",
+     "It decides what happens if the broker fails"
+    ],
+    [
+     "What the withdrawal fee is",
+     "Some charge per withdrawal, some monthly"
+    ],
+    [
+     "The minimum withdrawal",
+     "Can strand a small balance"
+    ],
+    [
+     "Base currency",
+     "A rand account avoids conversion both ways"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/broker-deposit-and-withdrawal-reference.json"
+}

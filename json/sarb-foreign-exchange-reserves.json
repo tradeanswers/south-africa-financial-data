@@ -1,0 +1,109 @@
+{
+ "dataset": "sarb-foreign-exchange-reserves",
+ "title": "SARB Foreign Exchange Reserves",
+ "description": "Gross reserves, the international liquidity position, the gold holding and why the Reserve Bank does not defend the rand, with the history behind it.",
+ "source_page": "https://www.tradeanswers.co.za/sarb-foreign-exchange-reserves.html",
+ "csv": "https://www.tradeanswers.co.za/data/sarb-foreign-exchange-reserves.csv",
+ "figures_current_at": "2026-11-16 (position at 2026-10-31)",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/sarb-foreign-exchange-reserves.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "economy-and-rates",
+ "tables": [
+  {
+   "title": "The reserve position",
+   "file": "data/economy-and-rates/sarb-foreign-exchange-reserves__the-reserve-position.csv",
+   "columns": [
+    "Measure",
+    "Approximate level",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "Gross reserves",
+     "USD 74.5 billion",
+     "Gold, SDRs and foreign exchange held, at 31 October 2026"
+    ],
+    [
+     "International liquidity position",
+     "USD 71.5 billion",
+     "Gross reserves less foreign currency deposits received, plus the forward position"
+    ],
+    [
+     "Gold holdings",
+     "About 125 tonnes (4.04 million fine ounces), worth USD 16.0 billion",
+     "Valued at the market gold price"
+    ],
+    [
+     "SDR holdings",
+     "USD 6.6 billion",
+     "IMF special drawing rights"
+    ]
+   ]
+  },
+  {
+   "title": "Why the Bank does not intervene",
+   "file": "data/economy-and-rates/sarb-foreign-exchange-reserves__why-the-bank-does-not-intervene.csv",
+   "columns": [
+    "Reason",
+    "Explanation"
+   ],
+   "rows": [
+    [
+     "The rand floats freely",
+     "Since March 2000, with inflation targeting"
+    ],
+    [
+     "Reserves are modest",
+     "Small against daily rand turnover"
+    ],
+    [
+     "Intervention rarely works",
+     "A determined market outlasts a central bank"
+    ],
+    [
+     "The mandate is inflation",
+     "Not a level for the currency"
+    ],
+    [
+     "Reserves are built opportunistically",
+     "Bought when the rand is strong, not to defend it"
+    ]
+   ]
+  },
+  {
+   "title": "What moves the reserves",
+   "file": "data/economy-and-rates/sarb-foreign-exchange-reserves__what-moves-the-reserves.csv",
+   "columns": [
+    "Event",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "A weaker rand",
+     "Raises the rand value of the reserves"
+    ],
+    [
+     "A higher gold price",
+     "Raises the value of the gold holding"
+    ],
+    [
+     "IMF allocations",
+     "Adds to SDR holdings"
+    ],
+    [
+     "Government foreign borrowing",
+     "Adds temporarily"
+    ],
+    [
+     "Opportunistic purchases",
+     "Adds gradually, when conditions allow"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/sarb-foreign-exchange-reserves.json"
+}

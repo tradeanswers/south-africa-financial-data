@@ -1,0 +1,125 @@
+{
+ "dataset": "south-african-fuel-price-levies",
+ "title": "South African Fuel Price and Levies",
+ "description": "What makes up the pump price in South Africa, the general fuel levy and RAF levy for 2026, and how the price is set each month.",
+ "source_page": "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html",
+ "csv": "https://www.tradeanswers.co.za/data/south-african-fuel-price-levies.csv",
+ "figures_current_at": "2026-12-02",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/south-african-fuel-price-levies.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "economy-and-rates",
+ "tables": [
+  {
+   "title": "What the pump price is made of: 95 petrol inland, December 2026",
+   "file": "data/economy-and-rates/south-african-fuel-price-levies__what-the-pump-price-is-made-of-95-petrol-inland.csv",
+   "columns": [
+    "Component",
+    "Per litre",
+    "Approximate share",
+    "Set by"
+   ],
+   "rows": [
+    [
+     "Basic fuel price, margins, transport and other items",
+     "About R19.69",
+     "About 74%",
+     "International product prices, the rand and regulated margins"
+    ],
+    [
+     "Fuel levy including the carbon levy (with the temporary relief)",
+     "R3.29",
+     "About 12%",
+     "National Treasury"
+    ],
+    [
+     "Road Accident Fund levy",
+     "R2.25",
+     "About 8%",
+     "National Treasury"
+    ],
+    [
+     "Slate levy",
+     "R1.49",
+     "About 5.6%",
+     "Department of Mineral and Petroleum Resources"
+    ],
+    [
+     "Pump price",
+     "R26.72",
+     "100%",
+     "Monthly adjustment"
+    ]
+   ]
+  },
+  {
+   "title": "The levies, 2026/27",
+   "file": "data/economy-and-rates/south-african-fuel-price-levies__the-levies-2026-27.csv",
+   "columns": [
+    "Levy",
+    "Petrol",
+    "Diesel"
+   ],
+   "rows": [
+    [
+     "General fuel levy",
+     "R4.10 per litre",
+     "R3.93 per litre"
+    ],
+    [
+     "Road Accident Fund levy",
+     "R2.25 per litre",
+     "R2.25 per litre"
+    ],
+    [
+     "Carbon fuel levy",
+     "19c per litre",
+     "23c per litre"
+    ],
+    [
+     "Total tax component",
+     "About R6.54",
+     "About R6.41"
+    ]
+   ]
+  },
+  {
+   "title": "How the price is set",
+   "file": "data/economy-and-rates/south-african-fuel-price-levies__how-the-price-is-set.csv",
+   "columns": [
+    "Item",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Frequency",
+     "Monthly, effective the first Wednesday"
+    ],
+    [
+     "Basis",
+     "Average international product price over the preceding month"
+    ],
+    [
+     "Currency",
+     "The average rand-dollar rate over the same period"
+    ],
+    [
+     "Petrol",
+     "Price regulated at the pump, inland and coastal differ"
+    ],
+    [
+     "Diesel",
+     "Wholesale price regulated, retail price not"
+    ],
+    [
+     "Slate levy",
+     "Recovers the gap between the regulated and actual price"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/south-african-fuel-price-levies.json"
+}

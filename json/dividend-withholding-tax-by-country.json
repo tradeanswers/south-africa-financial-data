@@ -1,0 +1,193 @@
+{
+ "dataset": "dividend-withholding-tax-by-country",
+ "title": "Dividend Withholding Tax by Country",
+ "description": "The 20% rate on South African dividends, the treaty rates on foreign shares, and what a South African resident can reclaim.",
+ "source_page": "https://www.tradeanswers.co.za/dividend-withholding-tax-by-country.html",
+ "csv": "https://www.tradeanswers.co.za/data/dividend-withholding-tax-by-country.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/dividend-withholding-tax-by-country.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "tax",
+ "tables": [
+  {
+   "title": "South African dividends",
+   "file": "data/tax/dividend-withholding-tax-by-country__south-african-dividends.csv",
+   "columns": [
+    "Recipient",
+    "Rate",
+    "Note"
+   ],
+   "rows": [
+    [
+     "South African individual",
+     "20%",
+     "Withheld at source, no further tax due"
+    ],
+    [
+     "Tax-free savings account",
+     "0%",
+     "Exempt inside the wrapper"
+    ],
+    [
+     "Retirement fund",
+     "0%",
+     "Exempt"
+    ],
+    [
+     "South African company",
+     "0%",
+     "Exempt between resident companies"
+    ],
+    [
+     "REIT distribution",
+     "Taxed as income",
+     "Not subject to DWT for residents"
+    ]
+   ]
+  },
+  {
+   "title": "Treaty rates on foreign dividends paid to a South African resident",
+   "file": "data/tax/dividend-withholding-tax-by-country__treaty-rates-on-foreign-dividends-paid-to-a-south-african-resident.csv",
+   "columns": [
+    "Source country",
+    "Statutory rate",
+    "Treaty rate with South Africa"
+   ],
+   "rows": [
+    [
+     "United States",
+     "30%",
+     "15% with a valid W-8BEN"
+    ],
+    [
+     "United Kingdom",
+     "0%",
+     "0%"
+    ],
+    [
+     "Germany",
+     "26.375%",
+     "15%"
+    ],
+    [
+     "Netherlands",
+     "15%",
+     "5% or 10%, depending on holding"
+    ],
+    [
+     "Australia",
+     "30%",
+     "15%"
+    ],
+    [
+     "China",
+     "10%",
+     "5%"
+    ]
+   ]
+  },
+  {
+   "title": "The South African rate over time",
+   "file": "data/tax/dividend-withholding-tax-by-country__the-south-african-rate-over-time.csv",
+   "columns": [
+    "From",
+    "Rate",
+    "Note"
+   ],
+   "rows": [
+    [
+     "22 February 2017",
+     "20%",
+     "The current rate"
+    ],
+    [
+     "1 April 2012",
+     "15%",
+     "Dividends tax replaced secondary tax on companies"
+    ],
+    [
+     "Before April 2012",
+     "10% STC",
+     "Levied on the company, not the shareholder"
+    ]
+   ]
+  },
+  {
+   "title": "What reaches you from a R10,000 gross dividend",
+   "file": "data/tax/dividend-withholding-tax-by-country__what-reaches-you-from-a-r10-000-gross-dividend.csv",
+   "columns": [
+    "Source",
+    "Withheld",
+    "Net to you"
+   ],
+   "rows": [
+    [
+     "South African company",
+     "R2,000",
+     "R8,000"
+    ],
+    [
+     "South African company, inside a TFSA",
+     "R0",
+     "R10,000"
+    ],
+    [
+     "United States, with W-8BEN",
+     "R1,500",
+     "R8,500"
+    ],
+    [
+     "United States, without it",
+     "R3,000",
+     "R7,000"
+    ],
+    [
+     "United Kingdom",
+     "R0",
+     "R10,000 before SA tax"
+    ]
+   ]
+  },
+  {
+   "title": "The South African rate and the regime before it",
+   "file": "data/tax/dividend-withholding-tax-by-country__the-south-african-rate-and-the-regime-before-it.csv",
+   "columns": [
+    "From",
+    "Mechanism",
+    "Rate",
+    "Who paid it"
+   ],
+   "rows": [
+    [
+     "22 February 2017",
+     "Dividends tax",
+     "20%",
+     "The shareholder, withheld at source"
+    ],
+    [
+     "1 April 2012",
+     "Dividends tax",
+     "15%",
+     "The shareholder, withheld at source"
+    ],
+    [
+     "1 October 2007",
+     "Secondary tax on companies",
+     "10%",
+     "The company, on net dividends"
+    ],
+    [
+     "Before October 2007",
+     "Secondary tax on companies",
+     "12.5%",
+     "The company"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/dividend-withholding-tax-by-country.json"
+}

@@ -1,0 +1,243 @@
+{
+ "dataset": "rand-exchange-rate-history",
+ "title": "Rand Exchange Rate History",
+ "description": "USD/ZAR, EUR/ZAR and GBP/ZAR at each year end since 2000, with what moved the rand in each period and what a move costs on an offshore transfer.",
+ "source_page": "https://www.tradeanswers.co.za/rand-exchange-rate-history.html",
+ "csv": "https://www.tradeanswers.co.za/data/rand-exchange-rate-history.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/rand-exchange-rate-history.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "economy-and-rates",
+ "tables": [
+  {
+   "title": "Year-end rates",
+   "file": "data/economy-and-rates/rand-exchange-rate-history__year-end-rates.csv",
+   "columns": [
+    "Year",
+    "USD/ZAR",
+    "EUR/ZAR",
+    "GBP/ZAR",
+    "What moved it"
+   ],
+   "rows": [
+    [
+     "2026 (17 November, not year-end)",
+     16.93,
+     18.61,
+     22.39,
+     "Gold strength and carry supported the rand"
+    ],
+    [
+     2025,
+     16.57,
+     18.3,
+     21.4,
+     "Disinflation and a softer dollar"
+    ],
+    [
+     2024,
+     18.9,
+     19.6,
+     23.7,
+     "Post-election coalition relief"
+    ],
+    [
+     2023,
+     18.3,
+     20.2,
+     23.3,
+     "Load shedding and grey listing"
+    ],
+    [
+     2022,
+     17.0,
+     18.2,
+     20.5,
+     "Global tightening cycle"
+    ],
+    [
+     2021,
+     15.95,
+     18.1,
+     21.5,
+     "Commodity strength offset by unrest"
+    ],
+    [
+     2020,
+     14.65,
+     18.0,
+     20.0,
+     "Pandemic shock then recovery"
+    ],
+    [
+     2019,
+     14.0,
+     15.7,
+     18.4,
+     "Eskom and growth concerns"
+    ],
+    [
+     2018,
+     14.35,
+     16.4,
+     18.3,
+     "Emerging market selloff"
+    ],
+    [
+     2017,
+     12.35,
+     14.8,
+     16.7,
+     "Political change rally"
+    ],
+    [
+     2016,
+     13.7,
+     14.4,
+     16.9,
+     "Recovery after Nenegate"
+    ],
+    [
+     2015,
+     15.5,
+     16.9,
+     22.9,
+     "Nenegate in December"
+    ],
+    [
+     2014,
+     11.6,
+     14.0,
+     18.0,
+     "Commodity price decline"
+    ],
+    [
+     2012,
+     8.47,
+     11.2,
+     13.7,
+     "Marikana and downgrades"
+    ],
+    [
+     2010,
+     6.62,
+     8.85,
+     10.3,
+     "Post-crisis commodity boom"
+    ],
+    [
+     2008,
+     9.3,
+     13.1,
+     13.5,
+     "Global financial crisis"
+    ],
+    [
+     2005,
+     6.33,
+     7.5,
+     10.9,
+     "Commodity cycle strength"
+    ],
+    [
+     2002,
+     8.64,
+     9.05,
+     13.9,
+     "Recovery after the 2001 collapse"
+    ],
+    [
+     2001,
+     12.13,
+     10.7,
+     17.6,
+     "Currency crisis"
+    ],
+    [
+     2000,
+     7.57,
+     7.05,
+     11.3,
+     "Before the collapse"
+    ]
+   ]
+  },
+  {
+   "title": "What drives the rand",
+   "file": "data/economy-and-rates/rand-exchange-rate-history__what-drives-the-rand.csv",
+   "columns": [
+    "Factor",
+    "Direction",
+    "Speed"
+   ],
+   "rows": [
+    [
+     "Repo rate relative to the dollar",
+     "Higher local rates support the rand",
+     "Immediate"
+    ],
+    [
+     "Commodity prices",
+     "Higher supports the rand",
+     "Days to weeks"
+    ],
+    [
+     "Global risk appetite",
+     "Risk-on supports the rand",
+     "Immediate"
+    ],
+    [
+     "Current account balance",
+     "A smaller deficit supports the rand",
+     "Quarters"
+    ],
+    [
+     "Political events",
+     "Uncertainty weakens the rand",
+     "Immediate and lasting"
+    ]
+   ]
+  },
+  {
+   "title": "What a move costs on an offshore transfer",
+   "file": "data/economy-and-rates/rand-exchange-rate-history__what-a-move-costs-on-an-offshore-transfer.csv",
+   "columns": [
+    "Amount",
+    "At R16.40",
+    "At R17.50",
+    "Difference"
+   ],
+   "rows": [
+    [
+     "R100,000",
+     "USD 6,098",
+     "USD 5,714",
+     "USD 384"
+    ],
+    [
+     "R500,000",
+     "USD 30,488",
+     "USD 28,571",
+     "USD 1,917"
+    ],
+    [
+     "R1,000,000",
+     "USD 60,976",
+     "USD 57,143",
+     "USD 3,833"
+    ],
+    [
+     "R2,000,000",
+     "USD 121,951",
+     "USD 114,286",
+     "USD 7,665"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/rand-exchange-rate-history.json"
+}

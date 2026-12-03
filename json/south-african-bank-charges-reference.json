@@ -1,0 +1,130 @@
+{
+ "dataset": "south-african-bank-charges-reference",
+ "title": "South African Bank Charges Reference",
+ "description": "Typical monthly fees, transaction charges and international transfer costs at the major South African banks, and what drives the difference.",
+ "source_page": "https://www.tradeanswers.co.za/south-african-bank-charges-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/south-african-bank-charges-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/south-african-bank-charges-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "banking-and-payments",
+ "tables": [
+  {
+   "title": "Typical charges by account type",
+   "file": "data/banking-and-payments/south-african-bank-charges-reference__typical-charges-by-account-type.csv",
+   "columns": [
+    "Account type",
+    "Monthly fee",
+    "EFT",
+    "Cash deposit",
+    "Suits"
+   ],
+   "rows": [
+    [
+     "Entry level, bundled",
+     "R0 to R70",
+     "Included or R1",
+     "1% to 2%",
+     "Low volume, low balance"
+    ],
+    [
+     "Mid-tier bundled",
+     "R100 to R220",
+     "Included",
+     "Included to a limit",
+     "Regular use"
+    ],
+    [
+     "Premium bundled",
+     "R350 to R700",
+     "Included",
+     "Included",
+     "High balance, travel benefits"
+    ],
+    [
+     "Pay as you transact",
+     "R0 to R60",
+     "R1 to R15 each",
+     "1% to 2%",
+     "Very low volume"
+    ],
+    [
+     "Business account",
+     "R100 to R500",
+     "R2 to R20 each",
+     "Negotiated",
+     "A trading company"
+    ]
+   ]
+  },
+  {
+   "title": "What costs extra almost everywhere",
+   "file": "data/banking-and-payments/south-african-bank-charges-reference__what-costs-extra-almost-everywhere.csv",
+   "columns": [
+    "Item",
+    "Typical charge"
+   ],
+   "rows": [
+    [
+     "International transfer out",
+     "R300 to R600"
+    ],
+    [
+     "International transfer in",
+     "R100 to R250"
+    ],
+    [
+     "Cash deposit at a branch",
+     "1% to 2% of the amount"
+    ],
+    [
+     "Immediate payment, RTC",
+     "R40 to R60"
+    ],
+    [
+     "Unpaid debit order",
+     "R100 to R180"
+    ],
+    [
+     "Provisional statement or letter",
+     "R30 to R100"
+    ],
+    [
+     "Replacement card",
+     "R100 to R200"
+    ]
+   ]
+  },
+  {
+   "title": "Where the money goes on a R20,000 monthly turnover",
+   "file": "data/banking-and-payments/south-african-bank-charges-reference__where-the-money-goes-on-a-r20-000-monthly-turnover.csv",
+   "columns": [
+    "Pattern",
+    "Approximate monthly cost"
+   ],
+   "rows": [
+    [
+     "Bundled account, electronic only",
+     "R100 to R180"
+    ],
+    [
+     "Pay as you transact, 20 transactions",
+     "R80 to R200"
+    ],
+    [
+     "Bundled account with branch cash deposits",
+     "R300 to R500"
+    ],
+    [
+     "One international transfer a month",
+     "Add R300 to R600"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/south-african-bank-charges-reference.json"
+}

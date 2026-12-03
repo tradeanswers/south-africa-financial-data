@@ -1,0 +1,114 @@
+{
+ "dataset": "south-african-ombudsman-schemes",
+ "title": "South African Ombudsman Schemes",
+ "description": "South Africa’s financial ombudsman schemes, what each covers and its limits, with the FAIS Ombud complaint process step by step.",
+ "source_page": "https://www.tradeanswers.co.za/south-african-ombudsman-schemes.html",
+ "csv": "https://www.tradeanswers.co.za/data/south-african-ombudsman-schemes.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/south-african-ombudsman-schemes.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "regulation",
+ "tables": [
+  {
+   "title": "Who handles what",
+   "file": "data/regulation/south-african-ombudsman-schemes__who-handles-what.csv",
+   "columns": [
+    "Scheme",
+    "Covers",
+    "Maximum award"
+   ],
+   "rows": [
+    [
+     "FAIS Ombud",
+     "Advice and intermediary services by an FSP",
+     "R3.5 million (from 1 July 2024)"
+    ],
+    [
+     "National Financial Ombud",
+     "Banking, life insurance, non-life insurance, credit",
+     "R5 million for banking, credit and most non-life cover; R10 million for buildings insurance; no cap for life insurance"
+    ],
+    [
+     "Pension Funds Adjudicator",
+     "Retirement fund complaints",
+     "No fixed cap"
+    ],
+    [
+     "Tax Ombud",
+     "SARS service and administrative complaints",
+     "Not monetary"
+    ],
+    [
+     "Credit Ombud",
+     "Now part of the National Financial Ombud",
+     "Varies"
+    ]
+   ]
+  },
+  {
+   "title": "What each requires before it will act",
+   "file": "data/regulation/south-african-ombudsman-schemes__what-each-requires-before-it-will-act.csv",
+   "columns": [
+    "Step",
+    "Requirement"
+   ],
+   "rows": [
+    [
+     "Complain to the firm first",
+     "Give it a reasonable chance to resolve the matter"
+    ],
+    [
+     "Wait period",
+     "Usually six weeks from the firm's receipt"
+    ],
+    [
+     "Time limit",
+     "Within three years of becoming aware of the cause"
+    ],
+    [
+     "Form",
+     "In writing, with supporting documents"
+    ],
+    [
+     "Cost",
+     "Free to the complainant"
+    ]
+   ]
+  },
+  {
+   "title": "What it cannot do for you",
+   "file": "data/regulation/south-african-ombudsman-schemes__what-it-cannot-do-for-you.csv",
+   "columns": [
+    "Situation",
+    "Why not"
+   ],
+   "rows": [
+    [
+     "The broker is unlicensed",
+     "Outside the scheme's jurisdiction"
+    ],
+    [
+     "The broker is offshore",
+     "No jurisdiction over a foreign entity"
+    ],
+    [
+     "You lost money on a trade that went against you",
+     "Loss is not the same as misconduct"
+    ],
+    [
+     "The complaint is about a product's performance",
+     "Not a service or advice failure"
+    ],
+    [
+     "The matter is already in court",
+     "The ombud will not run a parallel process"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/south-african-ombudsman-schemes.json"
+}

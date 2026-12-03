@@ -1,0 +1,125 @@
+{
+ "dataset": "fsca-enforcement-and-penalties",
+ "title": "FSCA Enforcement and Penalties",
+ "description": "FSCA enforcement in South Africa: penalties, fines, investigations and the debarment register, and how to check whether a person is debarred.",
+ "source_page": "https://www.tradeanswers.co.za/fsca-enforcement-and-penalties.html",
+ "csv": "https://www.tradeanswers.co.za/data/fsca-enforcement-and-penalties.csv",
+ "figures_current_at": "2026-11-17",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/fsca-enforcement-and-penalties.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "regulation",
+ "tables": [
+  {
+   "title": "What the FSCA can do",
+   "file": "data/regulation/fsca-enforcement-and-penalties__what-the-fsca-can-do.csv",
+   "columns": [
+    "Action",
+    "Effect",
+    "Appealable"
+   ],
+   "rows": [
+    [
+     "Administrative penalty",
+     "A fine, with no cap set in the act",
+     "To the Financial Services Tribunal"
+    ],
+    [
+     "Debarment",
+     "Bars a person from financial services",
+     "To the Tribunal"
+    ],
+    [
+     "Licence suspension",
+     "Business must stop pending resolution",
+     "To the Tribunal"
+    ],
+    [
+     "Licence withdrawal",
+     "The licence is cancelled",
+     "To the Tribunal"
+    ],
+    [
+     "Directive",
+     "An order to do or stop doing something",
+     "To the Tribunal"
+    ],
+    [
+     "Public warning",
+     "A notice that a firm is unlicensed",
+     "Not a sanction as such"
+    ]
+   ]
+  },
+  {
+   "title": "Scale of recent enforcement",
+   "file": "data/regulation/fsca-enforcement-and-penalties__scale-of-recent-enforcement.csv",
+   "columns": [
+    "Period",
+    "Penalties imposed",
+    "Note"
+   ],
+   "rows": [
+    [
+     "2025/26",
+     "R2.89 billion",
+     "A record, driven by a R2 billion penalty on Banxso and two individuals, the Medbond matter and a R358.75 million market abuse penalty"
+    ],
+    [
+     "2024/25",
+     "R119.8 million",
+     "51 penalties"
+    ],
+    [
+     "2023/24",
+     "About R943 million",
+     "Dominated by Steinhoff-related penalties, including R475 million on Markus Jooste"
+    ],
+    [
+     "2022/23",
+     "About R100 million",
+     "Closer to the earlier norm"
+    ],
+    [
+     "Typical individual case",
+     "R50,000 to R5 million",
+     "Most published actions sit here"
+    ]
+   ]
+  },
+  {
+   "title": "What a trader should check",
+   "file": "data/regulation/fsca-enforcement-and-penalties__what-a-trader-should-check.csv",
+   "columns": [
+    "Check",
+    "Where"
+   ],
+   "rows": [
+    [
+     "Is the firm licensed",
+     "FSCA FAIS register"
+    ],
+    [
+     "Has it been warned about",
+     "FSCA public warnings list"
+    ],
+    [
+     "Is a representative debarred",
+     "FSCA debarment register"
+    ],
+    [
+     "Has an action been taken",
+     "FSCA enforcement matters page"
+    ],
+    [
+     "Was it appealed",
+     "Financial Services Tribunal decisions"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/fsca-enforcement-and-penalties.json"
+}

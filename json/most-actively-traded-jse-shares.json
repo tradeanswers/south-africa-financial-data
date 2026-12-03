@@ -1,0 +1,119 @@
+{
+ "dataset": "most-actively-traded-jse-shares",
+ "title": "Most Actively Traded JSE Shares",
+ "description": "Which JSE shares trade the most, what liquidity does to the spread you actually pay, and how to read volume before taking a position.",
+ "source_page": "https://www.tradeanswers.co.za/most-actively-traded-jse-shares.html",
+ "csv": "https://www.tradeanswers.co.za/data/most-actively-traded-jse-shares.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/most-actively-traded-jse-shares.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "jse",
+ "tables": [
+  {
+   "title": "Where the volume sits",
+   "file": "data/jse/most-actively-traded-jse-shares__where-the-volume-sits.csv",
+   "columns": [
+    "Group",
+    "Typical characteristics"
+   ],
+   "rows": [
+    [
+     "Large resource counters",
+     "Highest turnover, narrow spreads, move with commodity prices"
+    ],
+    [
+     "Big four banks",
+     "Deep and consistent, sensitive to rate decisions"
+    ],
+    [
+     "Dual listed industrials",
+     "High turnover, price set partly offshore"
+    ],
+    [
+     "Large retailers",
+     "Good liquidity, driven by domestic consumer data"
+    ],
+    [
+     "Listed property",
+     "Moderate, sensitive to the long bond yield"
+    ],
+    [
+     "Small caps",
+     "Thin, wide spreads, hard to exit in size"
+    ]
+   ]
+  },
+  {
+   "title": "What liquidity costs you",
+   "file": "data/jse/most-actively-traded-jse-shares__what-liquidity-costs-you.csv",
+   "columns": [
+    "Liquidity",
+    "Typical spread",
+    "Practical effect"
+   ],
+   "rows": [
+    [
+     "Top 40 constituent",
+     "A few basis points",
+     "Fills close to the screen price"
+    ],
+    [
+     "Mid cap",
+     "Wider",
+     "Some slippage on size"
+    ],
+    [
+     "Small cap",
+     "Materially wider",
+     "The spread can exceed a day's move"
+    ],
+    [
+     "Illiquid counter",
+     "Very wide",
+     "Exiting may take days or move the price"
+    ]
+   ]
+  },
+  {
+   "title": "What a spread costs on a R100,000 round trip",
+   "file": "data/jse/most-actively-traded-jse-shares__what-a-spread-costs-on-a-r100-000-round-trip.csv",
+   "columns": [
+    "Spread",
+    "Typical share",
+    "Round trip cost"
+   ],
+   "rows": [
+    [
+     "0.05%",
+     "Large Top 40 constituent",
+     "about R50"
+    ],
+    [
+     "0.20%",
+     "Smaller Top 40 name",
+     "about R200"
+    ],
+    [
+     "0.50%",
+     "Mid cap",
+     "about R500"
+    ],
+    [
+     "2.00%",
+     "Small cap",
+     "about R2,000"
+    ],
+    [
+     "5.00%",
+     "Illiquid counter",
+     "about R5,000"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/most-actively-traded-jse-shares.json"
+}

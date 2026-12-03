@@ -1,0 +1,189 @@
+{
+ "dataset": "sarb-mpc-meeting-calendar",
+ "title": "SARB MPC Meeting Dates and Calendar",
+ "description": "SARB MPC announcement dates for 2026 and 2027, every 2026 rate decision, when the statement is released and how to read the vote split and forecasts.",
+ "source_page": "https://www.tradeanswers.co.za/sarb-mpc-meeting-calendar.html",
+ "csv": "https://www.tradeanswers.co.za/data/sarb-mpc-meeting-calendar.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/sarb-mpc-meeting-calendar.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "economy-and-rates",
+ "tables": [
+  {
+   "title": "2026 announcements and decisions",
+   "file": "data/economy-and-rates/sarb-mpc-meeting-calendar__2026-announcements-and-decisions.csv",
+   "columns": [
+    "Date",
+    "Decision",
+    "Repo rate after"
+   ],
+   "rows": [
+    [
+     "Thursday 29 January 2026",
+     "Hold",
+     "6.75%"
+    ],
+    [
+     "Thursday 26 March 2026",
+     "Hold",
+     "6.75%"
+    ],
+    [
+     "Thursday 28 May 2026",
+     "Raised by 25 basis points",
+     "7.00%"
+    ],
+    [
+     "Thursday 23 July 2026",
+     "Hold",
+     "7.00%"
+    ],
+    [
+     "Wednesday 23 September 2026",
+     "Raised by 25 basis points, effective 25 September",
+     "7.25%"
+    ],
+    [
+     "Thursday 19 November 2026",
+     "Hold: four members for a hold, three for a 25 basis point increase",
+     "7.25%"
+    ]
+   ]
+  },
+  {
+   "title": "2027 announcement dates",
+   "file": "data/economy-and-rates/sarb-mpc-meeting-calendar__2027-announcement-dates.csv",
+   "columns": [
+    "Date",
+    "Day"
+   ],
+   "rows": [
+    [
+     "28 January 2027",
+     "Thursday"
+    ],
+    [
+     "18 March 2027",
+     "Thursday"
+    ],
+    [
+     "27 May 2027",
+     "Thursday"
+    ],
+    [
+     "22 July 2027",
+     "Thursday"
+    ],
+    [
+     "29 September 2027",
+     "Wednesday"
+    ],
+    [
+     "25 November 2027",
+     "Thursday"
+    ]
+   ]
+  },
+  {
+   "title": "The meeting pattern",
+   "file": "data/economy-and-rates/sarb-mpc-meeting-calendar__the-meeting-pattern.csv",
+   "columns": [
+    "Item",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Meetings per year",
+     "Six"
+    ],
+    [
+     "Typical months",
+     "January, March, May, July, September, November"
+    ],
+    [
+     "Length",
+     "Three days, Tuesday to Thursday"
+    ],
+    [
+     "Announcement",
+     "Usually Thursday afternoon, around 15:00 South African time; the September 2026 and 2027 announcements fall on a Wednesday"
+    ],
+    [
+     "Published with it",
+     "The statement, the vote split and the Bank's forecast"
+    ]
+   ]
+  },
+  {
+   "title": "What the announcement contains",
+   "file": "data/economy-and-rates/sarb-mpc-meeting-calendar__what-the-announcement-contains.csv",
+   "columns": [
+    "Element",
+    "Why it matters"
+   ],
+   "rows": [
+    [
+     "The rate decision",
+     "The headline, already partly priced in"
+    ],
+    [
+     "The vote split",
+     "Shows how close the next move is"
+    ],
+    [
+     "The inflation forecast",
+     "Drives expectations more than the decision itself"
+    ],
+    [
+     "The growth forecast",
+     "Sets the tone for how much room there is to cut"
+    ],
+    [
+     "The Governor's remarks",
+     "Where the guidance actually sits"
+    ]
+   ]
+  },
+  {
+   "title": "How to read the announcement",
+   "file": "data/economy-and-rates/sarb-mpc-meeting-calendar__how-to-read-the-announcement.csv",
+   "columns": [
+    "Signal",
+    "Hawkish reading",
+    "Dovish reading"
+   ],
+   "rows": [
+    [
+     "Vote split",
+     "Unanimous to hold or raise",
+     "Narrow, with dissent to cut"
+    ],
+    [
+     "Inflation forecast",
+     "Revised up",
+     "Revised down"
+    ],
+    [
+     "Growth forecast",
+     "Unchanged or up",
+     "Revised down"
+    ],
+    [
+     "Guidance language",
+     "Risks to the upside",
+     "Risks balanced or to the downside"
+    ],
+    [
+     "Likely rand reaction",
+     "Firmer",
+     "Weaker"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/sarb-mpc-meeting-calendar.json"
+}

@@ -1,0 +1,242 @@
+{
+ "dataset": "capital-gains-tax-rates-and-exclusions",
+ "title": "Capital Gains Tax Rates and Exclusions",
+ "description": "Capital gains tax in South Africa: inclusion rates, the annual exclusion and other exclusions, with the tax on common gains worked out for 2026/27.",
+ "source_page": "https://www.tradeanswers.co.za/capital-gains-tax-rates-and-exclusions.html",
+ "csv": "https://www.tradeanswers.co.za/data/capital-gains-tax-rates-and-exclusions.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/capital-gains-tax-rates-and-exclusions.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "tax",
+ "tables": [
+  {
+   "title": "Inclusion rates and the effective maximum",
+   "file": "data/tax/capital-gains-tax-rates-and-exclusions__inclusion-rates-and-the-effective-maximum.csv",
+   "columns": [
+    "Taxpayer",
+    "Inclusion rate",
+    "Highest marginal rate",
+    "Effective CGT rate"
+   ],
+   "rows": [
+    [
+     "Individual",
+     "40%",
+     "45%",
+     "18%"
+    ],
+    [
+     "Special trust",
+     "40%",
+     "45%",
+     "18%"
+    ],
+    [
+     "Company",
+     "80%",
+     "27%",
+     "21.6%"
+    ],
+    [
+     "Other trust",
+     "80%",
+     "45%",
+     "36%"
+    ]
+   ]
+  },
+  {
+   "title": "Exclusions",
+   "file": "data/tax/capital-gains-tax-rates-and-exclusions__exclusions.csv",
+   "columns": [
+    "Exclusion",
+    "Amount",
+    "Applies to"
+   ],
+   "rows": [
+    [
+     "Annual exclusion",
+     "R50,000",
+     "Individuals and special trusts, each year"
+    ],
+    [
+     "Exclusion in the year of death",
+     "R440,000",
+     "Replaces the annual exclusion"
+    ],
+    [
+     "Primary residence",
+     "R3,000,000 of the gain",
+     "One residence, mainly used as a home"
+    ],
+    [
+     "Small business assets",
+     "R2,700,000 lifetime",
+     "Owner aged 55 or older, or on ill health"
+    ],
+    [
+     "Personal use assets",
+     "Full gain",
+     "Assets not held for investment"
+    ]
+   ]
+  },
+  {
+   "title": "Tax on a gain, individual, after the annual exclusion",
+   "file": "data/tax/capital-gains-tax-rates-and-exclusions__tax-on-a-gain-individual-after-the-annual-exclusion.csv",
+   "columns": [
+    "Gain",
+    "Included in income",
+    "At 26% marginal",
+    "At 36% marginal",
+    "At 45% marginal"
+   ],
+   "rows": [
+    [
+     "R100,000",
+     "R24,000",
+     "R6,240",
+     "R8,640",
+     "R10,800"
+    ],
+    [
+     "R250,000",
+     "R84,000",
+     "R21,840",
+     "R30,240",
+     "R37,800"
+    ],
+    [
+     "R500,000",
+     "R184,000",
+     "R47,840",
+     "R66,240",
+     "R82,800"
+    ],
+    [
+     "R1,000,000",
+     "R384,000",
+     "R99,840",
+     "R138,240",
+     "R172,800"
+    ]
+   ]
+  },
+  {
+   "title": "Inclusion rates and exclusions across recent years",
+   "file": "data/tax/capital-gains-tax-rates-and-exclusions__inclusion-rates-and-exclusions-across-recent-years.csv",
+   "columns": [
+    "Year",
+    "Individual inclusion",
+    "Company inclusion",
+    "Annual exclusion",
+    "Maximum effective, individual"
+   ],
+   "rows": [
+    [
+     "2026/27",
+     "40%",
+     "80%",
+     "R50,000",
+     "18.0%"
+    ],
+    [
+     "2025/26",
+     "40%",
+     "80%",
+     "R40,000",
+     "18.0%"
+    ],
+    [
+     "2024/25",
+     "40%",
+     "80%",
+     "R40,000",
+     "18.0%"
+    ],
+    [
+     "2023/24",
+     "40%",
+     "80%",
+     "R40,000",
+     "18.0%"
+    ],
+    [
+     "2022/23",
+     "40%",
+     "80%",
+     "R40,000",
+     "18.0%"
+    ],
+    [
+     "2021/22",
+     "40%",
+     "80%",
+     "R40,000",
+     "18.0%"
+    ],
+    [
+     "2020/21",
+     "40%",
+     "80%",
+     "R40,000",
+     "18.0%"
+    ],
+    [
+     "2019/20",
+     "40%",
+     "80%",
+     "R40,000",
+     "18.0%"
+    ],
+    [
+     "2018/19",
+     "40%",
+     "80%",
+     "R40,000",
+     "18.0%"
+    ],
+    [
+     "2017/18",
+     "40%",
+     "80%",
+     "R40,000",
+     "18.0%"
+    ],
+    [
+     "2016/17",
+     "40%",
+     "80%",
+     "R40,000",
+     "16.4%"
+    ],
+    [
+     "2015/16",
+     "33.3%",
+     "66.6%",
+     "R30,000",
+     "13.7%"
+    ],
+    [
+     "2012/13",
+     "33.3%",
+     "66.6%",
+     "R30,000",
+     "13.3%"
+    ],
+    [
+     "2011/12",
+     "25%",
+     "50%",
+     "R20,000",
+     "10.0%"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/capital-gains-tax-rates-and-exclusions.json"
+}

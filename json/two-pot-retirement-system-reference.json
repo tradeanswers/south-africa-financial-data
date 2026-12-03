@@ -1,0 +1,116 @@
+{
+ "dataset": "two-pot-retirement-system-reference",
+ "title": "Two-Pot Retirement System Reference",
+ "description": "How the savings, retirement and vested components work, what may be withdrawn each year, and how a withdrawal is taxed.",
+ "source_page": "https://www.tradeanswers.co.za/two-pot-retirement-system-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/two-pot-retirement-system-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/two-pot-retirement-system-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "tax",
+ "tables": [
+  {
+   "title": "The three components",
+   "file": "data/tax/two-pot-retirement-system-reference__the-three-components.csv",
+   "columns": [
+    "Component",
+    "Where contributions go",
+    "Access before retirement"
+   ],
+   "rows": [
+    [
+     "Savings",
+     "One third of new contributions",
+     "One withdrawal per tax year"
+    ],
+    [
+     "Retirement",
+     "Two thirds of new contributions",
+     "None, must be annuitised at retirement"
+    ],
+    [
+     "Vested",
+     "Everything accrued before 1 September 2024",
+     "Under the old rules"
+    ]
+   ]
+  },
+  {
+   "title": "Withdrawing from the savings component",
+   "file": "data/tax/two-pot-retirement-system-reference__withdrawing-from-the-savings-component.csv",
+   "columns": [
+    "Item",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Frequency",
+     "Once per tax year"
+    ],
+    [
+     "Minimum withdrawal",
+     "R2,000"
+    ],
+    [
+     "Maximum",
+     "The full savings component balance"
+    ],
+    [
+     "Tax",
+     "At your marginal rate, as ordinary income"
+    ],
+    [
+     "Fee",
+     "The fund may charge an administration fee per withdrawal"
+    ]
+   ]
+  },
+  {
+   "title": "What a withdrawal costs at different incomes",
+   "file": "data/tax/two-pot-retirement-system-reference__what-a-withdrawal-costs-at-different-incomes.csv",
+   "columns": [
+    "Taxable income",
+    "Marginal rate",
+    "Tax on a R30,000 withdrawal",
+    "Net received"
+   ],
+   "rows": [
+    [
+     "R250,000",
+     "26%",
+     "R7,800",
+     "R22,200"
+    ],
+    [
+     "R450,000",
+     "31%",
+     "R9,300",
+     "R20,700"
+    ],
+    [
+     "R650,000",
+     "36%",
+     "R10,800",
+     "R19,200"
+    ],
+    [
+     "R900,000",
+     "41%",
+     "R12,300",
+     "R17,700"
+    ],
+    [
+     "R2,000,000",
+     "45%",
+     "R13,500",
+     "R16,500"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/two-pot-retirement-system-reference.json"
+}

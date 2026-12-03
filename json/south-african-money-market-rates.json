@@ -1,0 +1,211 @@
+{
+ "dataset": "south-african-money-market-rates",
+ "title": "South African Money Market Rates",
+ "description": "South African money market rates: the benchmarks lending is priced off, and the JIBAR to ZARONIA switch with its timeline, spread and a worked example.",
+ "source_page": "https://www.tradeanswers.co.za/south-african-money-market-rates.html",
+ "csv": "https://www.tradeanswers.co.za/data/south-african-money-market-rates.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/south-african-money-market-rates.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "economy-and-rates",
+ "tables": [
+  {
+   "title": "The benchmarks",
+   "file": "data/economy-and-rates/south-african-money-market-rates__the-benchmarks.csv",
+   "columns": [
+    "Rate",
+    "What it measures",
+    "Status",
+    "Typical use"
+   ],
+   "rows": [
+    [
+     "ZARONIA",
+     "Overnight unsecured deposits, actual transactions",
+     "The successor benchmark",
+     "New floating-rate contracts"
+    ],
+    [
+     "JIBAR",
+     "Interbank rates from quoted bids and offers",
+     "Being phased out",
+     "Legacy loans and derivatives"
+    ],
+    [
+     "SABOR",
+     "Overnight interbank funding, volume weighted",
+     "Published daily",
+     "A reference measure"
+    ],
+    [
+     "Repo rate",
+     "The Reserve Bank's policy rate",
+     "Set by the MPC",
+     "Policy, and the base for prime"
+    ],
+    [
+     "Prime",
+     "Repo plus 3.5 percentage points",
+     "Bank convention",
+     "Retail lending"
+    ]
+   ]
+  },
+  {
+   "title": "Where each sits",
+   "file": "data/economy-and-rates/south-african-money-market-rates__where-each-sits.csv",
+   "columns": [
+    "Rate",
+    "Approximate level",
+    "Relationship to repo"
+   ],
+   "rows": [
+    [
+     "Repo",
+     "7.25%",
+     "The policy rate itself"
+    ],
+    [
+     "ZARONIA",
+     "About 7.20%",
+     "Just below repo"
+    ],
+    [
+     "3-month JIBAR",
+     "About 7.60%",
+     "Repo plus a term premium"
+    ],
+    [
+     "Prime",
+     "10.75%",
+     "Repo plus 3.50"
+    ],
+    [
+     "Bond rate, typical home loan",
+     "Prime minus 0.50 to prime plus 1.00",
+     "Priced off prime"
+    ]
+   ]
+  },
+  {
+   "title": "The JIBAR transition",
+   "file": "data/economy-and-rates/south-african-money-market-rates__the-jibar-transition.csv",
+   "columns": [
+    "Milestone",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "ZARONIA published",
+     "From November 2022, as an observed rate"
+    ],
+    [
+     "Designated successor",
+     "The Market Practitioners Group recommendation"
+    ],
+    [
+     "No new JIBAR",
+     "From 2026, new contracts reference ZARONIA rather than JIBAR"
+    ],
+    [
+     "Term ZARONIA",
+     "Forward-looking term rate, in production since 3 November 2026"
+    ],
+    [
+     "JIBAR cessation",
+     "31 May 2027, moved from 31 December 2026 on 3 November 2026; all tenors stop being published after that date"
+    ],
+    [
+     "Legacy contracts",
+     "Require fallback language or conversion"
+    ],
+    [
+     "Key difference",
+     "ZARONIA is overnight and backward looking; JIBAR is term and forward looking"
+    ]
+   ]
+  },
+  {
+   "title": "JIBAR to ZARONIA, key dates",
+   "file": "data/economy-and-rates/south-african-money-market-rates__jibar-to-zaronia-key-dates.csv",
+   "columns": [
+    "Date",
+    "Milestone",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "November 2022",
+     "ZARONIA published for observation",
+     "The Reserve Bank began publishing ZARONIA every business day so the market could study it before using it"
+    ],
+    [
+     2023,
+     "ZARONIA endorsed for use",
+     "After a year of observation, ZARONIA was endorsed and designated as the successor to JIBAR"
+    ],
+    [
+     "3 December 2025",
+     "Cessation date announced",
+     "JIBAR was set to end after 31 December 2026, and the credit adjustment spreads were fixed"
+    ],
+    [
+     "1 May 2026",
+     "No new JIBAR",
+     "New contracts must reference ZARONIA or another alternative; the milestone was moved from the end of March 2026"
+    ],
+    [
+     "3 November 2026",
+     "Cessation moved; Term ZARONIA live",
+     "The end date moved to 31 May 2027, and a forward-looking Term ZARONIA went into production"
+    ],
+    [
+     "31 May 2027",
+     "JIBAR cessation",
+     "The last JIBAR publication; all tenors stop after this date"
+    ]
+   ]
+  },
+  {
+   "title": "JIBAR and ZARONIA compared",
+   "file": "data/economy-and-rates/south-african-money-market-rates__jibar-and-zaronia-compared.csv",
+   "columns": [
+    "",
+    "JIBAR",
+    "ZARONIA"
+   ],
+   "rows": [
+    [
+     "What it is built from",
+     "Quoted bids and offers from banks",
+     "Actual overnight unsecured deposit transactions"
+    ],
+    [
+     "Tenor",
+     "One, three, six and twelve months",
+     "Overnight; Term ZARONIA adds forward-looking terms"
+    ],
+    [
+     "When the rate for a period is known",
+     "At the start, so the payment is known in advance",
+     "At the end, when the daily rates are compounded in arrears"
+    ],
+    [
+     "Includes bank credit risk",
+     "Yes, which is why it sits above overnight rates",
+     "Largely no, so a spread is added when a contract switches"
+    ],
+    [
+     "Status",
+     "Ends after 31 May 2027",
+     "The successor benchmark"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/south-african-money-market-rates.json"
+}

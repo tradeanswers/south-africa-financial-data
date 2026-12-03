@@ -1,0 +1,322 @@
+{
+ "dataset": "sars-income-tax-tables",
+ "title": "SARS Income Tax Tables",
+ "description": "The personal income tax brackets, rebates and thresholds SARS applies for the 2026/27 year of assessment, with the two years before it for comparison.",
+ "source_page": "https://www.tradeanswers.co.za/sars-income-tax-tables.html",
+ "csv": "https://www.tradeanswers.co.za/data/sars-income-tax-tables.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/sars-income-tax-tables.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "tax",
+ "tables": [
+  {
+   "title": "2026/27 brackets, 1 March 2026 to 28 February 2027",
+   "file": "data/tax/sars-income-tax-tables__2026-27-brackets-1-march-2026-to-28-february-2027.csv",
+   "columns": [
+    "Taxable income",
+    "Rate"
+   ],
+   "rows": [
+    [
+     "R0 – R245,100",
+     "18% of taxable income"
+    ],
+    [
+     "R245,101 – R383,100",
+     "R44,118 + 26% of the amount above R245,100"
+    ],
+    [
+     "R383,101 – R530,200",
+     "R79,998 + 31% of the amount above R383,100"
+    ],
+    [
+     "R530,201 – R695,800",
+     "R125,599 + 36% of the amount above R530,200"
+    ],
+    [
+     "R695,801 – R887,000",
+     "R185,215 + 39% of the amount above R695,800"
+    ],
+    [
+     "R887,001 – R1,878,600",
+     "R259,783 + 41% of the amount above R887,000"
+    ],
+    [
+     "R1,878,601 and above",
+     "R666,339 + 45% of the amount above R1,878,600"
+    ]
+   ]
+  },
+  {
+   "title": "Rebates",
+   "file": "data/tax/sars-income-tax-tables__rebates.csv",
+   "columns": [
+    "Rebate",
+    "Who it applies to",
+    "Amount"
+   ],
+   "rows": [
+    [
+     "Primary",
+     "Everyone",
+     "R17,820"
+    ],
+    [
+     "Secondary",
+     "65 and older",
+     "R9,765 on top of the primary"
+    ],
+    [
+     "Tertiary",
+     "75 and older",
+     "R3,249 on top of both"
+    ]
+   ]
+  },
+  {
+   "title": "Tax thresholds, the income below which no tax is due",
+   "file": "data/tax/sars-income-tax-tables__tax-thresholds-the-income-below-which-no-tax-is-due.csv",
+   "columns": [
+    "Age",
+    "Threshold"
+   ],
+   "rows": [
+    [
+     "Under 65",
+     "R99,000"
+    ],
+    [
+     "65 to 74",
+     "R153,250"
+    ],
+    [
+     "75 and older",
+     "R171,300"
+    ]
+   ]
+  },
+  {
+   "title": "The same brackets in the two preceding years",
+   "file": "data/tax/sars-income-tax-tables__the-same-brackets-in-the-two-preceding-years.csv",
+   "columns": [
+    "Year of assessment",
+    "First bracket",
+    "Top bracket starts",
+    "Primary rebate",
+    "Threshold under 65"
+   ],
+   "rows": [
+    [
+     "2026/27",
+     "R0 – R245,100 at 18%",
+     "R1,878,601",
+     "R17,820",
+     "R99,000"
+    ],
+    [
+     "2025/26",
+     "R0 – R237,100 at 18%",
+     "R1,817,001",
+     "R17,235",
+     "R95,750"
+    ],
+    [
+     "2024/25",
+     "R0 – R237,100 at 18%",
+     "R1,817,001",
+     "R17,235",
+     "R95,750"
+    ]
+   ]
+  },
+  {
+   "title": "Tax payable at common income levels, 2026/27, under 65",
+   "file": "data/tax/sars-income-tax-tables__tax-payable-at-common-income-levels-2026-27-under-65.csv",
+   "columns": [
+    "Taxable income",
+    "Tax before rebate",
+    "Tax payable",
+    "Effective rate"
+   ],
+   "rows": [
+    [
+     "R200,000",
+     "R36,000",
+     "R18,180",
+     "9.1%"
+    ],
+    [
+     "R300,000",
+     "R58,392",
+     "R40,572",
+     "13.5%"
+    ],
+    [
+     "R400,000",
+     "R85,237",
+     "R67,417",
+     "16.9%"
+    ],
+    [
+     "R500,000",
+     "R116,237",
+     "R98,417",
+     "19.7%"
+    ],
+    [
+     "R750,000",
+     "R206,353",
+     "R188,533",
+     "25.1%"
+    ],
+    [
+     "R1,000,000",
+     "R306,113",
+     "R288,293",
+     "28.8%"
+    ]
+   ]
+  },
+  {
+   "title": "Brackets, rebates and thresholds across recent years",
+   "file": "data/tax/sars-income-tax-tables__brackets-rebates-and-thresholds-across-recent-years.csv",
+   "columns": [
+    "Year of assessment",
+    "First bracket ends",
+    "Top bracket starts",
+    "Primary rebate",
+    "Threshold under 65",
+    "Top rate"
+   ],
+   "rows": [
+    [
+     "2026/27",
+     "R245,100",
+     "R1,878,601",
+     "R17,820",
+     "R99,000",
+     "45%"
+    ],
+    [
+     "2025/26",
+     "R237,100",
+     "R1,817,001",
+     "R17,235",
+     "R95,750",
+     "45%"
+    ],
+    [
+     "2024/25",
+     "R237,100",
+     "R1,817,001",
+     "R17,235",
+     "R95,750",
+     "45%"
+    ],
+    [
+     "2023/24",
+     "R237,100",
+     "R1,817,001",
+     "R17,235",
+     "R95,750",
+     "45%"
+    ],
+    [
+     "2022/23",
+     "R226,000",
+     "R1,731,601",
+     "R16,425",
+     "R91,250",
+     "45%"
+    ],
+    [
+     "2021/22",
+     "R216,200",
+     "R1,656,601",
+     "R15,714",
+     "R87,300",
+     "45%"
+    ],
+    [
+     "2020/21",
+     "R205,900",
+     "R1,577,301",
+     "R14,958",
+     "R83,100",
+     "45%"
+    ],
+    [
+     "2019/20",
+     "R195,850",
+     "R1,500,001",
+     "R14,220",
+     "R79,000",
+     "45%"
+    ],
+    [
+     "2018/19",
+     "R195,850",
+     "R1,500,001",
+     "R14,067",
+     "R78,150",
+     "45%"
+    ],
+    [
+     "2017/18",
+     "R189,880",
+     "R1,500,001",
+     "R13,635",
+     "R75,750",
+     "45%"
+    ],
+    [
+     "2016/17",
+     "R188,000",
+     "R701,301",
+     "R13,500",
+     "R75,000",
+     "41%"
+    ],
+    [
+     "2015/16",
+     "R181,900",
+     "R701,301",
+     "R13,257",
+     "R73,650",
+     "41%"
+    ]
+   ]
+  },
+  {
+   "title": "Medical scheme fees tax credit",
+   "file": "data/tax/sars-income-tax-tables__medical-scheme-fees-tax-credit.csv",
+   "columns": [
+    "Who",
+    "2026/27, a month",
+    "2025/26, a month"
+   ],
+   "rows": [
+    [
+     "Main member",
+     "R376",
+     "R364"
+    ],
+    [
+     "First dependant",
+     "R376",
+     "R364"
+    ],
+    [
+     "Each additional dependant",
+     "R254",
+     "R246"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/sars-income-tax-tables.json"
+}

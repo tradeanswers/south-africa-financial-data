@@ -1,0 +1,108 @@
+{
+ "dataset": "swift-and-correspondent-banking",
+ "title": "SWIFT and Correspondent Banking",
+ "description": "What SWIFT is and is not, how a correspondent chain works, why money can arrive short, and what OUR, SHA and BEN mean on a transfer instruction.",
+ "source_page": "https://www.tradeanswers.co.za/swift-and-correspondent-banking.html",
+ "csv": "https://www.tradeanswers.co.za/data/swift-and-correspondent-banking.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/swift-and-correspondent-banking.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "banking-and-payments",
+ "tables": [
+  {
+   "title": "How the chain works",
+   "file": "data/banking-and-payments/swift-and-correspondent-banking__how-the-chain-works.csv",
+   "columns": [
+    "Step",
+    "What happens"
+   ],
+   "rows": [
+    [
+     "Your bank debits your account",
+     "In rand, at the rate it quoted you"
+    ],
+    [
+     "It sends a SWIFT message",
+     "An instruction, not the funds"
+    ],
+    [
+     "Correspondent bank receives it",
+     "A bank holding accounts in the target currency"
+    ],
+    [
+     "It may deduct a fee",
+     "USD 15 to USD 40, in transit"
+    ],
+    [
+     "Further correspondents may follow",
+     "Each may deduct"
+    ],
+    [
+     "The beneficiary bank credits the account",
+     "Possibly less its own fee"
+    ]
+   ]
+  },
+  {
+   "title": "Who pays which charges",
+   "file": "data/banking-and-payments/swift-and-correspondent-banking__who-pays-which-charges.csv",
+   "columns": [
+    "Code",
+    "Meaning",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "OUR",
+     "The sender pays all charges",
+     "The recipient gets the full amount, you pay more"
+    ],
+    [
+     "SHA",
+     "Shared",
+     "You pay your bank, intermediaries deduct from the amount"
+    ],
+    [
+     "BEN",
+     "The beneficiary pays",
+     "Everything is deducted from the amount sent"
+    ]
+   ]
+  },
+  {
+   "title": "What can go wrong",
+   "file": "data/banking-and-payments/swift-and-correspondent-banking__what-can-go-wrong.csv",
+   "columns": [
+    "Problem",
+    "Usual cause"
+   ],
+   "rows": [
+    [
+     "The amount arrived short",
+     "An intermediary deducted a fee under SHA or BEN"
+    ],
+    [
+     "The transfer is delayed",
+     "Compliance screening at a correspondent"
+    ],
+    [
+     "It was returned",
+     "A detail mismatched the beneficiary account"
+    ],
+    [
+     "It cannot be traced",
+     "Ask for the SWIFT message reference, a UETR"
+    ],
+    [
+     "Weekend or holiday delay",
+     "Correspondent banks keep their own calendars"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/swift-and-correspondent-banking.json"
+}

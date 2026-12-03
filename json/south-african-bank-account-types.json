@@ -1,0 +1,132 @@
+{
+ "dataset": "south-african-bank-account-types",
+ "title": "South African Bank Account Types",
+ "description": "Transactional, savings, foreign currency, non-resident and business accounts compared on what each may hold and who may open one.",
+ "source_page": "https://www.tradeanswers.co.za/south-african-bank-account-types.html",
+ "csv": "https://www.tradeanswers.co.za/data/south-african-bank-account-types.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/south-african-bank-account-types.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "banking-and-payments",
+ "tables": [
+  {
+   "title": "The account types",
+   "file": "data/banking-and-payments/south-african-bank-account-types__the-account-types.csv",
+   "columns": [
+    "Account",
+    "Holds",
+    "Who may open it",
+    "Main use"
+   ],
+   "rows": [
+    [
+     "Transactional",
+     "Rand",
+     "Residents and non-residents",
+     "Day to day"
+    ],
+    [
+     "Savings or notice",
+     "Rand",
+     "Residents and non-residents",
+     "Interest, limited access"
+    ],
+    [
+     "Customer foreign currency",
+     "Foreign currency",
+     "Residents, with conditions",
+     "Holding dollars without converting"
+    ],
+    [
+     "Non-resident",
+     "Rand",
+     "Non-residents",
+     "Freely transferable abroad"
+    ],
+    [
+     "Blocked",
+     "Rand",
+     "Former residents, historic",
+     "Largely replaced by the AIT process"
+    ],
+    [
+     "Business",
+     "Rand or foreign currency",
+     "Registered entities",
+     "A trading company"
+    ]
+   ]
+  },
+  {
+   "title": "The customer foreign currency account",
+   "file": "data/banking-and-payments/south-african-bank-account-types__the-customer-foreign-currency-account.csv",
+   "columns": [
+    "Item",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "What it is",
+     "A rand-bank account denominated in a foreign currency"
+    ],
+    [
+     "Who may hold one",
+     "Residents, subject to the conditions in the Currency and Exchanges Manual"
+    ],
+    [
+     "What it avoids",
+     "Converting back to rand and out again on every round trip"
+    ],
+    [
+     "When it helps",
+     "Regular offshore income or regular trading in dollars"
+    ],
+    [
+     "Limits",
+     "Funds must have a permitted source, and the account is reported"
+    ]
+   ]
+  },
+  {
+   "title": "Opening requirements",
+   "file": "data/banking-and-payments/south-african-bank-account-types__opening-requirements.csv",
+   "columns": [
+    "Requirement",
+    "Resident",
+    "Non-resident"
+   ],
+   "rows": [
+    [
+     "Identity",
+     "SA ID or passport",
+     "Passport"
+    ],
+    [
+     "Proof of address",
+     "Three months",
+     "Local or foreign, bank dependent"
+    ],
+    [
+     "Tax number",
+     "Required",
+     "Not always"
+    ],
+    [
+     "Proof of income or source",
+     "For higher risk",
+     "Usually required"
+    ],
+    [
+     "Visa or permit",
+     "Not applicable",
+     "Usually required"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/south-african-bank-account-types.json"
+}

@@ -1,0 +1,120 @@
+{
+ "dataset": "fica-requirements-reference",
+ "title": "FICA Requirements Reference",
+ "description": "What documents a broker must collect under FICA, how long verification takes, and what triggers a suspicious transaction report.",
+ "source_page": "https://www.tradeanswers.co.za/fica-requirements-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/fica-requirements-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/fica-requirements-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "regulation",
+ "tables": [
+  {
+   "title": "What a broker must collect",
+   "file": "data/regulation/fica-requirements-reference__what-a-broker-must-collect.csv",
+   "columns": [
+    "Document",
+    "Accepted",
+    "Age limit"
+   ],
+   "rows": [
+    [
+     "Identity",
+     "South African ID, smart card or passport",
+     "Current"
+    ],
+    [
+     "Proof of address",
+     "Utility bill, bank statement, lease, municipal account",
+     "Three months"
+    ],
+    [
+     "Tax number",
+     "SARS notice or eFiling confirmation",
+     "Current"
+    ],
+    [
+     "Bank account proof",
+     "Stamped statement or bank confirmation letter",
+     "Three months"
+    ],
+    [
+     "Source of funds",
+     "Payslip, statements, sale agreement",
+     "Risk dependent"
+    ],
+    [
+     "For a company",
+     "CIPC documents, directors' IDs, shareholding",
+     "Current"
+    ]
+   ]
+  },
+  {
+   "title": "Risk-based due diligence",
+   "file": "data/regulation/fica-requirements-reference__risk-based-due-diligence.csv",
+   "columns": [
+    "Client risk",
+    "What is required"
+   ],
+   "rows": [
+    [
+     "Standard",
+     "Identity and address verification"
+    ],
+    [
+     "Higher risk",
+     "Source of funds and enhanced monitoring"
+    ],
+    [
+     "Politically exposed person",
+     "Senior management approval and source of wealth"
+    ],
+    [
+     "Foreign client",
+     "Additional verification of residence and source"
+    ],
+    [
+     "Ongoing",
+     "Records refreshed periodically, not once at onboarding"
+    ]
+   ]
+  },
+  {
+   "title": "What the institution must report",
+   "file": "data/regulation/fica-requirements-reference__what-the-institution-must-report.csv",
+   "columns": [
+    "Report",
+    "Trigger",
+    "To"
+   ],
+   "rows": [
+    [
+     "Cash threshold report",
+     "Cash of R49,999.99 or more",
+     "Financial Intelligence Centre"
+    ],
+    [
+     "Suspicious transaction report",
+     "Any suspicion, no threshold",
+     "Financial Intelligence Centre"
+    ],
+    [
+     "Terrorist property report",
+     "Property linked to a listed person",
+     "Financial Intelligence Centre"
+    ],
+    [
+     "International funds transfer report",
+     "Cross-border transfers above the threshold",
+     "Financial Intelligence Centre"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/fica-requirements-reference.json"
+}

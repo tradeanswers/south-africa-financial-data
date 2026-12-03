@@ -1,0 +1,196 @@
+{
+ "dataset": "annual-cost-of-trading-south-africa",
+ "title": "The Annual Cost of Trading in South Africa: 2026 Study",
+ "description": "What a year of trading really costs six typical South Africans: spreads, financing, JSE brokerage and transfer fees, in rand and as a share of the account.",
+ "source_page": "https://www.tradeanswers.co.za/annual-cost-of-trading-south-africa.html",
+ "csv": "https://www.tradeanswers.co.za/data/annual-cost-of-trading-south-africa.csv",
+ "figures_current_at": "2026-11-02",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/annual-cost-of-trading-south-africa.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "markets-and-studies",
+ "tables": [
+  {
+   "title": "Annual cost by trader profile, 2026",
+   "file": "data/markets-and-studies/annual-cost-of-trading-south-africa__annual-cost-by-trader-profile-2026.csv",
+   "columns": [
+    "Profile",
+    "What they do",
+    "Account or amount",
+    "Annual cost",
+    "Share of account",
+    "Where the cost comes from"
+   ],
+   "rows": [
+    [
+     "Weekend learner",
+     "R10,000 CFD account, EUR/USD, 0.05 lot, 3 round trips a week",
+     "R10,000",
+     "R1,238",
+     "12.4%",
+     "Spread of 1.0 pip on every round trip"
+    ],
+    [
+     "Active USD/ZAR day trader",
+     "R50,000 CFD account, USD/ZAR, 0.1 lot, 1 round trip each trading day",
+     "R50,000",
+     "R24,000",
+     "48.0%",
+     "Spread of 100 points (R0.01) on every round trip"
+    ],
+    [
+     "Gold swing trader",
+     "R30,000 CFD account, gold, 0.02 lot, 2 trades a week held 4 nights",
+     "R30,000",
+     "R10,320",
+     "34.4%",
+     "Spread $0.30 an ounce (R990) plus overnight financing at 6% a year (R9,330)"
+    ],
+    [
+     "Monthly JSE share buyer",
+     "R2,000 of JSE shares bought every month on a 0.5% brokerage, R70 minimum",
+     "R24,000",
+     "R1,176",
+     "4.9%",
+     "R98 per purchase: minimum brokerage, STT, Strate and VAT"
+    ],
+    [
+     "Offshore investor, major bank",
+     "R100,000 sent offshore once a year through a major bank",
+     "R100,000",
+     "R2,950",
+     "2.9%",
+     "2.5% rate margin plus R450 in fees"
+    ],
+    [
+     "Offshore investor, specialist",
+     "The same R100,000 through a specialist provider",
+     "R100,000",
+     "R750",
+     "0.8%",
+     "0.5% rate margin plus R250 in fees"
+    ]
+   ]
+  },
+  {
+   "title": "USD/ZAR day trader: annual spread cost on R50,000 at 0.1 lot",
+   "file": "data/markets-and-studies/annual-cost-of-trading-south-africa__usd-zar-day-trader-annual-spread-cost-on-r50-000-at-0-1-lot.csv",
+   "columns": [
+    "Spread (points)",
+    "Round trips a day",
+    "Annual cost",
+    "Share of account"
+   ],
+   "rows": [
+    [
+     50,
+     1,
+     "R12,000",
+     "24%"
+    ],
+    [
+     50,
+     2,
+     "R24,000",
+     "48%"
+    ],
+    [
+     100,
+     1,
+     "R24,000",
+     "48%"
+    ],
+    [
+     100,
+     2,
+     "R48,000",
+     "96%"
+    ],
+    [
+     150,
+     1,
+     "R36,000",
+     "72%"
+    ],
+    [
+     150,
+     2,
+     "R72,000",
+     "144%"
+    ],
+    [
+     200,
+     1,
+     "R48,000",
+     "96%"
+    ],
+    [
+     200,
+     2,
+     "R96,000",
+     "192%"
+    ]
+   ]
+  },
+  {
+   "title": "Assumptions used in this study",
+   "file": "data/markets-and-studies/annual-cost-of-trading-south-africa__assumptions-used-in-this-study.csv",
+   "columns": [
+    "Item",
+    "Value used",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Exchange rate",
+     "R16.50 to the dollar",
+     "Close to late-October 2026 levels"
+    ],
+    [
+     "Gold price",
+     "$4,300 an ounce",
+     "Close to late-September 2026 levels"
+    ],
+    [
+     "Trading year",
+     "240 trading days, 50 weeks",
+     "Allows for holidays and time off"
+    ],
+    [
+     "EUR/USD spread",
+     "1.0 pip",
+     "A typical standard-account spread"
+    ],
+    [
+     "USD/ZAR spread",
+     "100 points (R0.01)",
+     "A typical retail spread outside the busiest hours; see the sensitivity table"
+    ],
+    [
+     "Gold spread",
+     "$0.30 an ounce",
+     "A typical retail spread"
+    ],
+    [
+     "Overnight financing on gold",
+     "6% a year of position value",
+     "Roughly the US rate plus a broker mark-up"
+    ],
+    [
+     "JSE purchase cost",
+     "R98 on R2,000",
+     "From the JSE Trading Cost Schedule on this site"
+    ],
+    [
+     "Offshore transfer",
+     "2.5% margin plus R450 (bank), 0.5% plus R250 (specialist)",
+     "From the Forex Transfer Costs Reference on this site"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/annual-cost-of-trading-south-africa.json"
+}

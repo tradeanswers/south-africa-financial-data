@@ -1,0 +1,153 @@
+{
+ "dataset": "interest-and-dividend-exemptions",
+ "title": "Interest and Dividend Exemptions",
+ "description": "The annual interest exemption by age, how foreign dividends are partly exempt, and what is left taxable after each.",
+ "source_page": "https://www.tradeanswers.co.za/interest-and-dividend-exemptions.html",
+ "csv": "https://www.tradeanswers.co.za/data/interest-and-dividend-exemptions.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/interest-and-dividend-exemptions.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "tax",
+ "tables": [
+  {
+   "title": "The exemptions",
+   "file": "data/tax/interest-and-dividend-exemptions__the-exemptions.csv",
+   "columns": [
+    "Item",
+    "2026/27",
+    "2025/26",
+    "Applies to"
+   ],
+   "rows": [
+    [
+     "Interest exemption, under 65",
+     "R23,800",
+     "R23,800",
+     "South African source interest"
+    ],
+    [
+     "Interest exemption, 65 and over",
+     "R34,500",
+     "R34,500",
+     "South African source interest"
+    ],
+    [
+     "South African dividends",
+     "Fully exempt from income tax",
+     "Same",
+     "20% dividends tax withheld instead"
+    ],
+    [
+     "Foreign dividends",
+     "Partial, formula based",
+     "Same",
+     "Effective maximum rate of 20%"
+    ],
+    [
+     "Tax-free savings account",
+     "All of the above exempt",
+     "Same",
+     "Within the contribution limits"
+    ]
+   ]
+  },
+  {
+   "title": "What the interest exemption is worth",
+   "file": "data/tax/interest-and-dividend-exemptions__what-the-interest-exemption-is-worth.csv",
+   "columns": [
+    "Marginal rate",
+    "Exemption under 65",
+    "Tax saved",
+    "Exemption 65 and over",
+    "Tax saved"
+   ],
+   "rows": [
+    [
+     "18%",
+     "R23,800",
+     "R4,284",
+     "R34,500",
+     "R6,210"
+    ],
+    [
+     "26%",
+     "R23,800",
+     "R6,188",
+     "R34,500",
+     "R8,970"
+    ],
+    [
+     "31%",
+     "R23,800",
+     "R7,378",
+     "R34,500",
+     "R10,695"
+    ],
+    [
+     "36%",
+     "R23,800",
+     "R8,568",
+     "R34,500",
+     "R12,420"
+    ],
+    [
+     "41%",
+     "R23,800",
+     "R9,758",
+     "R34,500",
+     "R14,145"
+    ],
+    [
+     "45%",
+     "R23,800",
+     "R10,710",
+     "R34,500",
+     "R15,525"
+    ]
+   ]
+  },
+  {
+   "title": "Withholding on payments to non-residents",
+   "file": "data/tax/interest-and-dividend-exemptions__withholding-on-payments-to-non-residents.csv",
+   "columns": [
+    "Payment",
+    "Rate"
+   ],
+   "rows": [
+    [
+     "Dividends",
+     "20%"
+    ],
+    [
+     "Interest",
+     "15%"
+    ],
+    [
+     "Royalties",
+     "15%"
+    ],
+    [
+     "Visiting entertainers and sports people",
+     "15%"
+    ],
+    [
+     "Sale of South African property, natural person",
+     "7.5%"
+    ],
+    [
+     "Sale of South African property, company",
+     "10%"
+    ],
+    [
+     "Sale of South African property, trust",
+     "15%"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/interest-and-dividend-exemptions.json"
+}

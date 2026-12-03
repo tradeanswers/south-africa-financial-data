@@ -1,0 +1,148 @@
+{
+ "dataset": "jse-trading-hours-and-holidays",
+ "title": "JSE Trading Hours and Holidays",
+ "description": "When the JSE opens, closes and runs its auctions in South African time, and the public holidays on which the exchange does not trade.",
+ "source_page": "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html",
+ "csv": "https://www.tradeanswers.co.za/data/jse-trading-hours-and-holidays.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "jse",
+ "tables": [
+  {
+   "title": "The trading day, South African time",
+   "file": "data/jse/jse-trading-hours-and-holidays__the-trading-day-south-african-time.csv",
+   "columns": [
+    "Session",
+    "Time"
+   ],
+   "rows": [
+    [
+     "Opening auction call",
+     "08:30 to 09:00"
+    ],
+    [
+     "Continuous trading",
+     "09:00 to 16:50"
+    ],
+    [
+     "Closing auction call",
+     "16:50 to 17:00"
+    ],
+    [
+     "Closing price published",
+     "Shortly after 17:00"
+    ],
+    [
+     "Post close trading",
+     "17:05 to 17:15"
+    ]
+   ]
+  },
+  {
+   "title": "South African public holidays",
+   "file": "data/jse/jse-trading-hours-and-holidays__south-african-public-holidays.csv",
+   "columns": [
+    "Holiday",
+    "Date"
+   ],
+   "rows": [
+    [
+     "New Year's Day",
+     "1 January"
+    ],
+    [
+     "Human Rights Day",
+     "21 March"
+    ],
+    [
+     "Good Friday",
+     "Moves each year"
+    ],
+    [
+     "Family Day",
+     "Moves each year"
+    ],
+    [
+     "Freedom Day",
+     "27 April"
+    ],
+    [
+     "Workers' Day",
+     "1 May"
+    ],
+    [
+     "Youth Day",
+     "16 June"
+    ],
+    [
+     "National Women's Day",
+     "9 August"
+    ],
+    [
+     "Heritage Day",
+     "24 September"
+    ],
+    [
+     "Day of Reconciliation",
+     "16 December"
+    ],
+    [
+     "Christmas Day",
+     "25 December"
+    ],
+    [
+     "Day of Goodwill",
+     "26 December"
+    ]
+   ]
+  },
+  {
+   "title": "The JSE against the other sessions, South African time",
+   "file": "data/jse/jse-trading-hours-and-holidays__the-jse-against-the-other-sessions-south-african-time.csv",
+   "columns": [
+    "Market",
+    "Opens",
+    "Closes",
+    "Overlaps the JSE"
+   ],
+   "rows": [
+    [
+     "JSE",
+     "09:00",
+     "17:00",
+     "—"
+    ],
+    [
+     "London",
+     "09:00 or 10:00",
+     "17:30 or 18:30",
+     "Most of the day"
+    ],
+    [
+     "New York",
+     "15:30 or 16:30",
+     "22:00 or 23:00",
+     "The final 30 minutes, or 90 while the US is on summer time"
+    ],
+    [
+     "Tokyo",
+     "02:00",
+     "08:30",
+     "Just before the open"
+    ],
+    [
+     "Sydney",
+     "01:00 or 02:00",
+     "07:00 or 08:00",
+     "No"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/jse-trading-hours-and-holidays.json"
+}

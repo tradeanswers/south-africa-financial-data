@@ -1,0 +1,329 @@
+{
+ "dataset": "paye-on-common-salaries",
+ "title": "PAYE on Common Salaries 2026/27",
+ "description": "Tax on a R10,000, R25,000, R50,000 or R100,000 salary in South Africa: monthly PAYE, UIF and net pay for 25 common salaries under the 2026/27 tables.",
+ "source_page": "https://www.tradeanswers.co.za/paye-on-common-salaries.html",
+ "csv": "https://www.tradeanswers.co.za/data/paye-on-common-salaries.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": "Monthly PAYE, UIF and net pay, taxpayer under 65, no retirement contribution, no medical credits: SARS: Rates of tax for individuals, 2026/27, checked 2026-10-13; Effect of a retirement fund contribution on monthly PAYE (deducted before tax): SARS: Rates of tax for individuals, 2026/27, checked 2026-10-13; Effect of the age rebates on monthly PAYE: SARS: Rates of tax for individuals, 2026/27, checked 2026-10-13",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/paye-on-common-salaries.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "tax",
+ "tables": [
+  {
+   "title": "Monthly PAYE, UIF and net pay, taxpayer under 65, no retirement contribution, no medical credits",
+   "file": "data/tax/paye-on-common-salaries__monthly-paye-uif-and-net-pay-taxpayer-under-65-no-retirement-contribution-no-medical-credits.csv",
+   "columns": [
+    "Gross per month",
+    "PAYE per month",
+    "UIF (1%, capped)",
+    "Net pay",
+    "Effective rate",
+    "Annual tax"
+   ],
+   "rows": [
+    [
+     "R5,000",
+     "R0.00",
+     "R50.00",
+     "R4,950.00",
+     "0.0%",
+     "R0"
+    ],
+    [
+     "R7,500",
+     "R0.00",
+     "R75.00",
+     "R7,425.00",
+     "0.0%",
+     "R0"
+    ],
+    [
+     "R10,000",
+     "R315.00",
+     "R100.00",
+     "R9,585.00",
+     "3.1%",
+     "R3,780"
+    ],
+    [
+     "R12,500",
+     "R765.00",
+     "R125.00",
+     "R11,610.00",
+     "6.1%",
+     "R9,180"
+    ],
+    [
+     "R15,000",
+     "R1,215.00",
+     "R150.00",
+     "R13,635.00",
+     "8.1%",
+     "R14,580"
+    ],
+    [
+     "R17,500",
+     "R1,665.00",
+     "R175.00",
+     "R15,660.00",
+     "9.5%",
+     "R19,980"
+    ],
+    [
+     "R20,000",
+     "R2,115.00",
+     "R177.12",
+     "R17,707.88",
+     "10.6%",
+     "R25,380"
+    ],
+    [
+     "R22,500",
+     "R2,731.00",
+     "R177.12",
+     "R19,591.88",
+     "12.1%",
+     "R32,772"
+    ],
+    [
+     "R25,000",
+     "R3,381.00",
+     "R177.12",
+     "R21,441.88",
+     "13.5%",
+     "R40,572"
+    ],
+    [
+     "R27,500",
+     "R4,031.00",
+     "R177.12",
+     "R23,291.88",
+     "14.7%",
+     "R48,372"
+    ],
+    [
+     "R30,000",
+     "R4,681.00",
+     "R177.12",
+     "R25,141.88",
+     "15.6%",
+     "R56,172"
+    ],
+    [
+     "R35,000",
+     "R6,134.75",
+     "R177.12",
+     "R28,688.13",
+     "17.5%",
+     "R73,617"
+    ],
+    [
+     "R40,000",
+     "R7,684.75",
+     "R177.12",
+     "R32,138.13",
+     "19.2%",
+     "R92,217"
+    ],
+    [
+     "R45,000",
+     "R9,275.58",
+     "R177.12",
+     "R35,547.30",
+     "20.6%",
+     "R111,307"
+    ],
+    [
+     "R50,000",
+     "R11,075.58",
+     "R177.12",
+     "R38,747.30",
+     "22.2%",
+     "R132,907"
+    ],
+    [
+     "R55,000",
+     "R12,875.58",
+     "R177.12",
+     "R41,947.30",
+     "23.4%",
+     "R154,507"
+    ],
+    [
+     "R60,000",
+     "R14,736.08",
+     "R177.12",
+     "R45,086.80",
+     "24.6%",
+     "R176,833"
+    ],
+    [
+     "R70,000",
+     "R18,636.08",
+     "R177.12",
+     "R51,186.80",
+     "26.6%",
+     "R223,633"
+    ],
+    [
+     "R80,000",
+     "R22,657.75",
+     "R177.12",
+     "R57,165.13",
+     "28.3%",
+     "R271,893"
+    ],
+    [
+     "R90,000",
+     "R26,757.75",
+     "R177.12",
+     "R63,065.13",
+     "29.7%",
+     "R321,093"
+    ],
+    [
+     "R100,000",
+     "R30,857.75",
+     "R177.12",
+     "R68,965.13",
+     "30.9%",
+     "R370,293"
+    ],
+    [
+     "R120,000",
+     "R39,057.75",
+     "R177.12",
+     "R80,765.13",
+     "32.5%",
+     "R468,693"
+    ],
+    [
+     "R150,000",
+     "R51,357.75",
+     "R177.12",
+     "R98,465.13",
+     "34.2%",
+     "R616,293"
+    ],
+    [
+     "R200,000",
+     "R73,595.75",
+     "R177.12",
+     "R126,227.13",
+     "36.8%",
+     "R883,149"
+    ],
+    [
+     "R250,000",
+     "R96,095.75",
+     "R177.12",
+     "R153,727.13",
+     "38.4%",
+     "R1,153,149"
+    ]
+   ]
+  },
+  {
+   "title": "Effect of a retirement fund contribution on monthly PAYE (deducted before tax)",
+   "file": "data/tax/paye-on-common-salaries__effect-of-a-retirement-fund-contribution-on-monthly-paye-deducted-before-tax.csv",
+   "columns": [
+    "Gross per month",
+    "No contribution",
+    "7.5% contribution",
+    "15% contribution",
+    "Saving at 15%"
+   ],
+   "rows": [
+    [
+     "R15,000",
+     "R1,215.00",
+     "R1,012.50",
+     "R810.00",
+     "R405.00"
+    ],
+    [
+     "R25,000",
+     "R3,381.00",
+     "R2,893.50",
+     "R2,406.00",
+     "R975.00"
+    ],
+    [
+     "R35,000",
+     "R6,134.75",
+     "R5,321.00",
+     "R4,616.00",
+     "R1,518.75"
+    ],
+    [
+     "R50,000",
+     "R11,075.58",
+     "R9,725.58",
+     "R8,459.75",
+     "R2,615.83"
+    ],
+    [
+     "R75,000",
+     "R20,607.75",
+     "R18,392.33",
+     "R16,198.58",
+     "R4,409.17"
+    ],
+    [
+     "R100,000",
+     "R30,857.75",
+     "R27,782.75",
+     "R24,707.75",
+     "R6,150.00"
+    ]
+   ]
+  },
+  {
+   "title": "Effect of the age rebates on monthly PAYE",
+   "file": "data/tax/paye-on-common-salaries__effect-of-the-age-rebates-on-monthly-paye.csv",
+   "columns": [
+    "Gross per month",
+    "Under 65",
+    "65 to 74",
+    "75 and over"
+   ],
+   "rows": [
+    [
+     "R15,000",
+     "R1,215.00",
+     "R401.25",
+     "R130.50"
+    ],
+    [
+     "R25,000",
+     "R3,381.00",
+     "R2,567.25",
+     "R2,296.50"
+    ],
+    [
+     "R35,000",
+     "R6,134.75",
+     "R5,321.00",
+     "R5,050.25"
+    ],
+    [
+     "R50,000",
+     "R11,075.58",
+     "R10,261.83",
+     "R9,991.08"
+    ],
+    [
+     "R75,000",
+     "R20,607.75",
+     "R19,794.00",
+     "R19,523.25"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/paye-on-common-salaries.json"
+}

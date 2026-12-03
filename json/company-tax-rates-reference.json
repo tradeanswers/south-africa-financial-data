@@ -1,0 +1,126 @@
+{
+ "dataset": "company-tax-rates-reference",
+ "title": "Company Tax Rates Reference",
+ "description": "The corporate rate, the small business corporation sliding scale, turnover tax, and what each means for a trading company.",
+ "source_page": "https://www.tradeanswers.co.za/company-tax-rates-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/company-tax-rates-reference.csv",
+ "figures_current_at": "2026-11-15",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/company-tax-rates-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "tax",
+ "tables": [
+  {
+   "title": "The main rates",
+   "file": "data/tax/company-tax-rates-reference__the-main-rates.csv",
+   "columns": [
+    "Entity",
+    "Rate",
+    "Note"
+   ],
+   "rows": [
+    [
+     "Company",
+     "27%",
+     "Flat, on taxable income"
+    ],
+    [
+     "Small business corporation",
+     "0% to 27%",
+     "Sliding scale, conditions apply"
+    ],
+    [
+     "Micro business, turnover tax",
+     "0% to 3%",
+     "On turnover, not profit"
+    ],
+    [
+     "Trust",
+     "45%",
+     "Flat, unless income is distributed"
+    ],
+    [
+     "Personal service provider",
+     "27%",
+     "Company rate, limited deductions"
+    ],
+    [
+     "Dividends paid out",
+     "20%",
+     "Withheld from the shareholder"
+    ]
+   ]
+  },
+  {
+   "title": "Small business corporation sliding scale",
+   "file": "data/tax/company-tax-rates-reference__small-business-corporation-sliding-scale.csv",
+   "columns": [
+    "Taxable income",
+    "Rate"
+   ],
+   "rows": [
+    [
+     "R0 to R99,000",
+     "0%"
+    ],
+    [
+     "R99,001 to R365,000",
+     "7% of the amount above R99,000"
+    ],
+    [
+     "R365,001 to R550,000",
+     "R18,620 plus 21% above R365,000"
+    ],
+    [
+     "Above R550,000",
+     "R57,470 plus 27% above R550,000"
+    ]
+   ]
+  },
+  {
+   "title": "What a trading company actually pays",
+   "file": "data/tax/company-tax-rates-reference__what-a-trading-company-actually-pays.csv",
+   "columns": [
+    "Profit",
+    "Company at 27%",
+    "Then dividends tax at 20%",
+    "Total",
+    "Effective rate"
+   ],
+   "rows": [
+    [
+     "R200,000",
+     "R54,000",
+     "R29,200",
+     "R83,200",
+     "41.6%"
+    ],
+    [
+     "R500,000",
+     "R135,000",
+     "R73,000",
+     "R208,000",
+     "41.6%"
+    ],
+    [
+     "R1,000,000",
+     "R270,000",
+     "R146,000",
+     "R416,000",
+     "41.6%"
+    ],
+    [
+     "R2,000,000",
+     "R540,000",
+     "R292,000",
+     "R832,000",
+     "41.6%"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/company-tax-rates-reference.json"
+}

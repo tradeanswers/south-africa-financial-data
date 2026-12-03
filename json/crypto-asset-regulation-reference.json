@@ -1,0 +1,112 @@
+{
+ "dataset": "crypto-asset-regulation-reference",
+ "title": "Crypto Asset Regulation Reference",
+ "description": "How crypto assets are licensed and taxed in South Africa, which regulator covers what, and what a platform must hold to operate here legally.",
+ "source_page": "https://www.tradeanswers.co.za/crypto-asset-regulation-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/crypto-asset-regulation-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/crypto-asset-regulation-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "regulation",
+ "tables": [
+  {
+   "title": "Who regulates what",
+   "file": "data/regulation/crypto-asset-regulation-reference__who-regulates-what.csv",
+   "columns": [
+    "Body",
+    "Covers"
+   ],
+   "rows": [
+    [
+     "FSCA",
+     "Licensing of crypto asset service providers under FAIS"
+    ],
+    [
+     "Financial Intelligence Centre",
+     "Identity verification and suspicious transaction reporting"
+    ],
+    [
+     "SARS",
+     "Tax on disposals, mining and staking rewards"
+    ],
+    [
+     "SARB",
+     "Cross-border movement of value and exchange control"
+    ],
+    [
+     "Prudential Authority",
+     "Where a bank is involved"
+    ]
+   ]
+  },
+  {
+   "title": "The licence",
+   "file": "data/regulation/crypto-asset-regulation-reference__the-licence.csv",
+   "columns": [
+    "Item",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Declared a financial product",
+     "October 2022"
+    ],
+    [
+     "Licence required",
+     "Category I FSP, crypto asset subcategory"
+    ],
+    [
+     "Deadline for applications",
+     "November 2023"
+    ],
+    [
+     "Who needs it",
+     "Anyone advising on or intermediating crypto assets to South Africans"
+    ],
+    [
+     "Who does not",
+     "A person buying and holding for their own account"
+    ]
+   ]
+  },
+  {
+   "title": "How SARS treats it",
+   "file": "data/regulation/crypto-asset-regulation-reference__how-sars-treats-it.csv",
+   "columns": [
+    "Activity",
+    "Treatment"
+   ],
+   "rows": [
+    [
+     "Buying and holding, then selling",
+     "Capital or revenue, on the usual intention test"
+    ],
+    [
+     "Frequent trading",
+     "Revenue, taxed at your marginal rate"
+    ],
+    [
+     "Mining rewards",
+     "Revenue when received"
+    ],
+    [
+     "Staking rewards",
+     "Revenue when received"
+    ],
+    [
+     "Crypto to crypto swap",
+     "A disposal, taxable, even with no rand involved"
+    ],
+    [
+     "Paying for goods",
+     "A disposal of the crypto"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/crypto-asset-regulation-reference.json"
+}

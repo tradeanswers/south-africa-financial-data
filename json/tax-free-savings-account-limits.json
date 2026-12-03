@@ -1,0 +1,124 @@
+{
+ "dataset": "tax-free-savings-account-limits",
+ "title": "Tax-Free Savings Account Limits",
+ "description": "The annual and lifetime contribution limits on a South African tax-free savings account, what the 40% penalty applies to, and what may be held inside one.",
+ "source_page": "https://www.tradeanswers.co.za/tax-free-savings-account-limits.html",
+ "csv": "https://www.tradeanswers.co.za/data/tax-free-savings-account-limits.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/tax-free-savings-account-limits.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "tax",
+ "tables": [
+  {
+   "title": "The limits",
+   "file": "data/tax/tax-free-savings-account-limits__the-limits.csv",
+   "columns": [
+    "Limit",
+    "Amount",
+    "Applies to"
+   ],
+   "rows": [
+    [
+     "Annual contribution",
+     "R46,000",
+     "Each tax year, 1 March to end February"
+    ],
+    [
+     "Lifetime contribution",
+     "R500,000",
+     "Across all accounts, for life"
+    ],
+    [
+     "Penalty on excess",
+     "40%",
+     "Of the amount contributed above either limit"
+    ],
+    [
+     "Number of accounts",
+     "No limit",
+     "But the limits apply across all of them combined"
+    ],
+    [
+     "Minimum age",
+     "None",
+     "A parent may open one for a minor, against the child's limits"
+    ]
+   ]
+  },
+  {
+   "title": "What is exempt inside the wrapper",
+   "file": "data/tax/tax-free-savings-account-limits__what-is-exempt-inside-the-wrapper.csv",
+   "columns": [
+    "Tax",
+    "Outside a TFSA",
+    "Inside"
+   ],
+   "rows": [
+    [
+     "Interest",
+     "Taxed at your marginal rate above the exemption",
+     "Exempt"
+    ],
+    [
+     "South African dividends",
+     "20% withheld",
+     "Exempt"
+    ],
+    [
+     "Capital gains",
+     "40% included at your marginal rate",
+     "Exempt"
+    ],
+    [
+     "Foreign dividends",
+     "Taxed with a partial exemption",
+     "Foreign withholding still applies"
+    ],
+    [
+     "REIT distributions",
+     "Taxed as income",
+     "Exempt"
+    ]
+   ]
+  },
+  {
+   "title": "What may be held",
+   "file": "data/tax/tax-free-savings-account-limits__what-may-be-held.csv",
+   "columns": [
+    "Instrument",
+    "Allowed"
+   ],
+   "rows": [
+    [
+     "JSE-listed ETFs",
+     "Yes, if the fund is approved for TFSA use"
+    ],
+    [
+     "Unit trusts",
+     "Yes, most"
+    ],
+    [
+     "Fixed deposits and bank products",
+     "Yes"
+    ],
+    [
+     "Retail savings bonds",
+     "Yes"
+    ],
+    [
+     "Individual JSE shares",
+     "No"
+    ],
+    [
+     "Derivatives and CFDs",
+     "No"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/tax-free-savings-account-limits.json"
+}

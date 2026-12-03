@@ -1,0 +1,128 @@
+{
+ "dataset": "jse-bond-market-reference",
+ "title": "JSE Bond Market Reference",
+ "description": "The JSE bond market and South African government bond yields: how bonds trade, benchmark yields and what moves them.",
+ "source_page": "https://www.tradeanswers.co.za/jse-bond-market-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/jse-bond-market-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/jse-bond-market-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "jse",
+ "tables": [
+  {
+   "title": "How the market is structured",
+   "file": "data/jse/jse-bond-market-reference__how-the-market-is-structured.csv",
+   "columns": [
+    "Item",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Instruments listed",
+     "Government, state-owned enterprise, corporate and municipal"
+    ],
+    [
+     "Trading",
+     "Mostly over the counter, reported to the JSE"
+    ],
+    [
+     "Settlement",
+     "T+3"
+    ],
+    [
+     "Quotation",
+     "By yield, not price"
+    ],
+    [
+     "Minimum size",
+     "Institutional, typically R1 million nominal"
+    ],
+    [
+     "Market makers",
+     "Primary dealers appointed by National Treasury"
+    ]
+   ]
+  },
+  {
+   "title": "How a retail investor gets exposure",
+   "file": "data/jse/jse-bond-market-reference__how-a-retail-investor-gets-exposure.csv",
+   "columns": [
+    "Route",
+    "Minimum",
+    "Liquidity",
+    "Note"
+   ],
+   "rows": [
+    [
+     "RSA Retail Savings Bonds",
+     "R1,000",
+     "Restricted",
+     "Bought direct from Treasury, fixed or inflation linked"
+    ],
+    [
+     "Bond ETF",
+     "One share",
+     "Daily",
+     "Tracks an index, full price risk"
+    ],
+    [
+     "Bond unit trust",
+     "Varies",
+     "Daily",
+     "Actively managed, higher fees"
+    ],
+    [
+     "Money market fund",
+     "Varies",
+     "Daily",
+     "Short duration, low price risk"
+    ],
+    [
+     "Direct purchase",
+     "About R1 million",
+     "Poor",
+     "Through a broker, rarely practical"
+    ]
+   ]
+  },
+  {
+   "title": "The conventions",
+   "file": "data/jse/jse-bond-market-reference__the-conventions.csv",
+   "columns": [
+    "Term",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Clean price",
+     "Price excluding accrued interest"
+    ],
+    [
+     "Dirty price",
+     "Clean price plus accrued interest, what you pay"
+    ],
+    [
+     "Coupon",
+     "The fixed annual rate, paid semi-annually"
+    ],
+    [
+     "Yield to maturity",
+     "The return if held to maturity at that price"
+    ],
+    [
+     "Modified duration",
+     "How much the price moves for a 1% yield change"
+    ],
+    [
+     "Books closed",
+     "The period before a coupon when the register is fixed"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/jse-bond-market-reference.json"
+}

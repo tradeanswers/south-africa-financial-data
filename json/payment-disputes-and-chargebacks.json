@@ -1,0 +1,130 @@
+{
+ "dataset": "payment-disputes-and-chargebacks",
+ "title": "Payment Disputes and Chargebacks",
+ "description": "When a card payment can be reversed, the time limits, what a disputed EFT can and cannot do, and where to complain when a payment goes wrong.",
+ "source_page": "https://www.tradeanswers.co.za/payment-disputes-and-chargebacks.html",
+ "csv": "https://www.tradeanswers.co.za/data/payment-disputes-and-chargebacks.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/payment-disputes-and-chargebacks.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "banking-and-payments",
+ "tables": [
+  {
+   "title": "What each method protects",
+   "file": "data/banking-and-payments/payment-disputes-and-chargebacks__what-each-method-protects.csv",
+   "columns": [
+    "Method",
+    "Reversible",
+    "Time limit",
+    "Decided by"
+   ],
+   "rows": [
+    [
+     "Credit card",
+     "Yes, by chargeback",
+     "Usually 120 days",
+     "The card scheme"
+    ],
+    [
+     "Debit card",
+     "Sometimes",
+     "Usually 120 days",
+     "The card scheme"
+    ],
+    [
+     "EFT",
+     "No",
+     "None",
+     "Nobody, it is a push payment"
+    ],
+    [
+     "Debit order",
+     "Yes, by dispute",
+     "40 days, or 1 day for DebiCheck",
+     "Your bank"
+    ],
+    [
+     "PayShap or RTC",
+     "No",
+     "None",
+     "Nobody"
+    ],
+    [
+     "Crypto",
+     "No",
+     "None",
+     "Nobody"
+    ]
+   ]
+  },
+  {
+   "title": "Valid chargeback grounds",
+   "file": "data/banking-and-payments/payment-disputes-and-chargebacks__valid-chargeback-grounds.csv",
+   "columns": [
+    "Ground",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Goods or services not received",
+     "Paid and nothing was delivered"
+    ],
+    [
+     "Not as described",
+     "Materially different from what was offered"
+    ],
+    [
+     "Unauthorised transaction",
+     "The card was used without your consent"
+    ],
+    [
+     "Duplicate charge",
+     "Charged twice for one purchase"
+    ],
+    [
+     "Cancelled recurring payment",
+     "Charged after cancellation"
+    ],
+    [
+     "Credit not processed",
+     "A refund was agreed and never paid"
+    ]
+   ]
+  },
+  {
+   "title": "Where to take a complaint",
+   "file": "data/banking-and-payments/payment-disputes-and-chargebacks__where-to-take-a-complaint.csv",
+   "columns": [
+    "Issue",
+    "Go to"
+   ],
+   "rows": [
+    [
+     "A bank's handling of a dispute",
+     "National Financial Ombud"
+    ],
+    [
+     "A licensed broker's conduct",
+     "FAIS Ombud"
+    ],
+    [
+     "An unlicensed operator",
+     "FSCA, and the police"
+    ],
+    [
+     "A card transaction",
+     "Your bank first, then the ombud"
+    ],
+    [
+     "A credit agreement",
+     "National Credit Regulator"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/payment-disputes-and-chargebacks.json"
+}

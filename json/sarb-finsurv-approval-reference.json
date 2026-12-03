@@ -1,0 +1,112 @@
+{
+ "dataset": "sarb-finsurv-approval-reference",
+ "title": "SARB FinSurv Approval Reference",
+ "description": "What the Financial Surveillance Department approves, the thresholds that trigger it, how long it takes and what an authorised dealer can do without it.",
+ "source_page": "https://www.tradeanswers.co.za/sarb-finsurv-approval-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/sarb-finsurv-approval-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/sarb-finsurv-approval-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "regulation",
+ "tables": [
+  {
+   "title": "Who approves what",
+   "file": "data/regulation/sarb-finsurv-approval-reference__who-approves-what.csv",
+   "columns": [
+    "Transaction",
+    "Approved by"
+   ],
+   "rows": [
+    [
+     "Up to R2 million, single discretionary allowance",
+     "The bank, no approval needed"
+    ],
+    [
+     "R2 million to R12 million, foreign investment",
+     "The bank, with a SARS AIT PIN"
+    ],
+    [
+     "Above R12 million",
+     "FinSurv, on application"
+    ],
+    [
+     "Loans to or from a non-resident",
+     "FinSurv"
+    ],
+    [
+     "Offshore structures and intellectual property transfers",
+     "FinSurv"
+    ],
+    [
+     "Routine trade payments",
+     "The bank, under delegated authority"
+    ]
+   ]
+  },
+  {
+   "title": "What an authorised dealer is",
+   "file": "data/regulation/sarb-finsurv-approval-reference__what-an-authorised-dealer-is.csv",
+   "columns": [
+    "Item",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Who they are",
+     "Banks licensed to deal in foreign exchange"
+    ],
+    [
+     "Delegated authority",
+     "They approve what the Currency and Exchanges Manual permits"
+    ],
+    [
+     "Reporting",
+     "Every cross-border transaction is reported under BOPCUS"
+    ],
+    [
+     "Documentation",
+     "They must hold proof of the purpose of each payment"
+    ],
+    [
+     "Limited dealers",
+     "Some non-banks hold a restricted licence"
+    ]
+   ]
+  },
+  {
+   "title": "Applying to FinSurv",
+   "file": "data/regulation/sarb-finsurv-approval-reference__applying-to-finsurv.csv",
+   "columns": [
+    "Step",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Route",
+     "Through your authorised dealer, not directly"
+    ],
+    [
+     "Information required",
+     "Purpose, amount, parties, supporting agreements"
+    ],
+    [
+     "Typical time",
+     "Several weeks, longer for complex structures"
+    ],
+    [
+     "Outcome",
+     "Approval, conditional approval or refusal"
+    ],
+    [
+     "Validity",
+     "Approvals are usually time limited"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/sarb-finsurv-approval-reference.json"
+}

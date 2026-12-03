@@ -1,0 +1,120 @@
+{
+ "dataset": "card-and-cross-border-payment-fees",
+ "title": "Card and Cross-Border Payment Fees",
+ "description": "What a South African card costs on a foreign transaction, how dynamic currency conversion works against you, and when a card beats a transfer.",
+ "source_page": "https://www.tradeanswers.co.za/card-and-cross-border-payment-fees.html",
+ "csv": "https://www.tradeanswers.co.za/data/card-and-cross-border-payment-fees.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/card-and-cross-border-payment-fees.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "banking-and-payments",
+ "tables": [
+  {
+   "title": "What a foreign card transaction costs",
+   "file": "data/banking-and-payments/card-and-cross-border-payment-fees__what-a-foreign-card-transaction-costs.csv",
+   "columns": [
+    "Component",
+    "Typical level",
+    "Charged by"
+   ],
+   "rows": [
+    [
+     "Scheme conversion",
+     "Mid-market plus 0% to 1%",
+     "Visa or Mastercard"
+    ],
+    [
+     "International transaction fee",
+     "2% to 3%",
+     "Your bank"
+    ],
+    [
+     "Dynamic currency conversion",
+     "3% to 7% on top",
+     "The merchant's acquirer, if you accept"
+    ],
+    [
+     "Cash withdrawal abroad",
+     "2% to 3% plus a flat fee",
+     "Your bank"
+    ],
+    [
+     "Premium card waiver",
+     "0% international fee",
+     "Some premium accounts"
+    ]
+   ]
+  },
+  {
+   "title": "Dynamic currency conversion",
+   "file": "data/banking-and-payments/card-and-cross-border-payment-fees__dynamic-currency-conversion.csv",
+   "columns": [
+    "Item",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "What it is",
+     "The terminal offers to charge you in rand instead of the local currency"
+    ],
+    [
+     "What it costs",
+     "A margin of 3% to 7% over the scheme rate"
+    ],
+    [
+     "Why it is offered",
+     "The margin is shared with the merchant"
+    ],
+    [
+     "What to do",
+     "Always choose the local currency"
+    ],
+    [
+     "Where it appears",
+     "Card terminals, ATMs and some websites"
+    ]
+   ]
+  },
+  {
+   "title": "Card against transfer, on a R20,000 payment",
+   "file": "data/banking-and-payments/card-and-cross-border-payment-fees__card-against-transfer-on-a-r20-000-payment.csv",
+   "columns": [
+    "Route",
+    "Approximate cost",
+    "Speed"
+   ],
+   "rows": [
+    [
+     "Card, local currency chosen",
+     "R440 to R640",
+     "Immediate"
+    ],
+    [
+     "Card, dynamic conversion accepted",
+     "R1,040 to R2,040",
+     "Immediate"
+    ],
+    [
+     "Bank transfer",
+     "R750 to R950",
+     "2 to 5 days"
+    ],
+    [
+     "Specialist provider",
+     "R350 to R450",
+     "1 to 2 days"
+    ],
+    [
+     "Premium card, fee waived",
+     "R0 to R200",
+     "Immediate"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/card-and-cross-border-payment-fees.json"
+}

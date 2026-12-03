@@ -1,0 +1,118 @@
+{
+ "dataset": "estate-duty-and-donations-tax",
+ "title": "Estate Duty and Donations Tax",
+ "description": "The estate duty abatement and rates, the donations tax exemption after its 2026 increase, and how the two interact.",
+ "source_page": "https://www.tradeanswers.co.za/estate-duty-and-donations-tax.html",
+ "csv": "https://www.tradeanswers.co.za/data/estate-duty-and-donations-tax.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/estate-duty-and-donations-tax.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "tax",
+ "tables": [
+  {
+   "title": "The rates",
+   "file": "data/tax/estate-duty-and-donations-tax__the-rates.csv",
+   "columns": [
+    "Tax",
+    "First R30 million",
+    "Above R30 million",
+    "Threshold"
+   ],
+   "rows": [
+    [
+     "Estate duty",
+     "20%",
+     "25%",
+     "R3,500,000 abatement"
+    ],
+    [
+     "Donations tax",
+     "20%",
+     "25%",
+     "R150,000 a year, natural person"
+    ],
+    [
+     "Donations tax, juristic person",
+     "20%",
+     "25%",
+     "R20,000 a year, casual gifts"
+    ]
+   ]
+  },
+  {
+   "title": "What changed in 2026",
+   "file": "data/tax/estate-duty-and-donations-tax__what-changed-in-2026.csv",
+   "columns": [
+    "Item",
+    "2026/27",
+    "2025/26"
+   ],
+   "rows": [
+    [
+     "Donations exemption, natural person",
+     "R150,000",
+     "R100,000"
+    ],
+    [
+     "Donations exemption, juristic person",
+     "R20,000",
+     "R10,000"
+    ],
+    [
+     "Estate duty abatement",
+     "R3,500,000",
+     "R3,500,000"
+    ],
+    [
+     "Estate duty rates",
+     "20% and 25%",
+     "20% and 25%"
+    ],
+    [
+     "Spousal donations",
+     "Exempt if the recipient is a resident",
+     "Exempt"
+    ]
+   ]
+  },
+  {
+   "title": "What is deductible from an estate",
+   "file": "data/tax/estate-duty-and-donations-tax__what-is-deductible-from-an-estate.csv",
+   "columns": [
+    "Deduction",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "Section 4(q), bequest to a surviving spouse",
+     "Fully deductible, no limit"
+    ],
+    [
+     "Portable abatement",
+     "An unused abatement passes to the surviving spouse"
+    ],
+    [
+     "Funeral and deathbed expenses",
+     "Deductible"
+    ],
+    [
+     "Debts due at death",
+     "Deductible"
+    ],
+    [
+     "Bequest to an approved public benefit organisation",
+     "Deductible"
+    ],
+    [
+     "Administration and executor fees",
+     "Deductible"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/estate-duty-and-donations-tax.json"
+}

@@ -1,0 +1,133 @@
+{
+ "dataset": "sars-interest-rates-reference",
+ "title": "SARS Interest Rates Reference",
+ "description": "The rates SARS charges on late tax and pays on overpayments, the official rate of interest for fringe benefits, and where each one applies here.",
+ "source_page": "https://www.tradeanswers.co.za/sars-interest-rates-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/sars-interest-rates-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/sars-interest-rates-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "tax",
+ "tables": [
+  {
+   "title": "The rates",
+   "file": "data/tax/sars-interest-rates-reference__the-rates.csv",
+   "columns": [
+    "Rate",
+    "Current",
+    "Where it applies"
+   ],
+   "rows": [
+    [
+     "Interest on underpayment",
+     "10.50% since 1 September 2026",
+     "Tax paid late, including provisional shortfalls"
+    ],
+    [
+     "Interest on overpayment",
+     "6.50% since 1 September 2026",
+     "Overpaid provisional tax and certain delayed refunds"
+    ],
+    [
+     "Official rate of interest",
+     "8.25% since 1 October 2026",
+     "Fringe benefit on a low-interest employee loan"
+    ],
+    [
+     "Prescribed rate, general",
+     "10.75% (repo plus 3.5 points)",
+     "Judgment debts under the Prescribed Rate of Interest Act"
+    ]
+   ]
+  },
+  {
+   "title": "How the rates have moved",
+   "file": "data/tax/sars-interest-rates-reference__how-the-rates-have-moved.csv",
+   "columns": [
+    "From",
+    "Underpayment",
+    "Overpayment",
+    "Official rate"
+   ],
+   "rows": [
+    [
+     "1 October 2026",
+     "10.50%",
+     "6.50%",
+     "8.25%"
+    ],
+    [
+     "1 September 2026",
+     "10.50%",
+     "6.50%",
+     "8.00%"
+    ],
+    [
+     "1 June 2026",
+     "10.25%",
+     "6.25%",
+     "8.00%"
+    ],
+    [
+     "1 March 2026",
+     "10.25%",
+     "6.25%",
+     "7.75%"
+    ],
+    [
+     "1 December 2025",
+     "10.50%",
+     "6.50%",
+     "7.75%"
+    ],
+    [
+     "1 November 2025",
+     "10.50%",
+     "6.50%",
+     "8.00%"
+    ]
+   ]
+  },
+  {
+   "title": "What late payment actually costs",
+   "file": "data/tax/sars-interest-rates-reference__what-late-payment-actually-costs.csv",
+   "columns": [
+    "Amount owed",
+    "One month late",
+    "Six months late",
+    "Twelve months late"
+   ],
+   "rows": [
+    [
+     "R10,000",
+     "R88",
+     "R525",
+     "R1,050"
+    ],
+    [
+     "R50,000",
+     "R438",
+     "R2,625",
+     "R5,250"
+    ],
+    [
+     "R100,000",
+     "R875",
+     "R5,250",
+     "R10,500"
+    ],
+    [
+     "R250,000",
+     "R2,188",
+     "R13,125",
+     "R26,250"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/sars-interest-rates-reference.json"
+}

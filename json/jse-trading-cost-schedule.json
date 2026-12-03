@@ -1,0 +1,133 @@
+{
+ "dataset": "jse-trading-cost-schedule",
+ "title": "JSE Trading Cost Schedule",
+ "description": "Every cost on a JSE share trade, which side pays it, and how far a round trip has to move before it breaks even after brokerage, STT and fees.",
+ "source_page": "https://www.tradeanswers.co.za/jse-trading-cost-schedule.html",
+ "csv": "https://www.tradeanswers.co.za/data/jse-trading-cost-schedule.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/jse-trading-cost-schedule.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "jse",
+ "tables": [
+  {
+   "title": "What a trade costs",
+   "file": "data/jse/jse-trading-cost-schedule__what-a-trade-costs.csv",
+   "columns": [
+    "Charge",
+    "Rate",
+    "Paid on"
+   ],
+   "rows": [
+    [
+     "Securities transfer tax",
+     "0.25% of the value",
+     "Purchases only"
+    ],
+    [
+     "Brokerage",
+     "Set by the broker, with a minimum",
+     "Both sides"
+    ],
+    [
+     "Strate settlement",
+     "Per transaction, usually with a minimum and a cap",
+     "Both sides"
+    ],
+    [
+     "Investor protection levy",
+     "0.0002% of the value",
+     "Both sides"
+    ],
+    [
+     "VAT",
+     "15% on brokerage and Strate, not on STT",
+     "Both sides"
+    ]
+   ]
+  },
+  {
+   "title": "Why trade size dominates",
+   "file": "data/jse/jse-trading-cost-schedule__why-trade-size-dominates.csv",
+   "columns": [
+    "Trade value",
+    "Typical total cost",
+    "Round trip breakeven"
+   ],
+   "rows": [
+    [
+     "R2,000",
+     "Around 4% to 5%",
+     "Roughly 9%"
+    ],
+    [
+     "R10,000",
+     "Around 1.2%",
+     "Roughly 2.4%"
+    ],
+    [
+     "R50,000",
+     "Around 0.85%",
+     "Roughly 1.7%"
+    ],
+    [
+     "R250,000",
+     "Around 0.8%",
+     "Roughly 1.6%"
+    ]
+   ]
+  },
+  {
+   "title": "A round trip, with a 0.5% brokerage rate and an R70 minimum",
+   "file": "data/jse/jse-trading-cost-schedule__a-round-trip-with-a-0-5-percent-brokerage-rate-and-an-r70-minimum.csv",
+   "columns": [
+    "Trade value",
+    "Buy cost",
+    "Sell cost",
+    "Round trip",
+    "Move needed"
+   ],
+   "rows": [
+    [
+     "R2,000",
+     "R98",
+     "R85",
+     "R183",
+     "9.2%"
+    ],
+    [
+     "R5,000",
+     "R110",
+     "R92",
+     "R202",
+     "4.0%"
+    ],
+    [
+     "R10,000",
+     "R145",
+     "R110",
+     "R255",
+     "2.6%"
+    ],
+    [
+     "R50,000",
+     "R429",
+     "R304",
+     "R733",
+     "1.5%"
+    ],
+    [
+     "R250,000",
+     "R2,000",
+     "R1,380",
+     "R3,380",
+     "1.4%"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/jse-trading-cost-schedule.json"
+}

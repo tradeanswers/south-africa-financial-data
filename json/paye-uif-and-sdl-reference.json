@@ -1,0 +1,126 @@
+{
+ "dataset": "paye-uif-and-sdl-reference",
+ "title": "PAYE, UIF and SDL Reference",
+ "description": "What an employer withholds and contributes in South Africa: PAYE, the UIF ceiling, the skills development levy and every filing deadline involved.",
+ "source_page": "https://www.tradeanswers.co.za/paye-uif-and-sdl-reference.html",
+ "csv": "https://www.tradeanswers.co.za/data/paye-uif-and-sdl-reference.csv",
+ "figures_current_at": "2026-11-19",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/paye-uif-and-sdl-reference.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "tax",
+ "tables": [
+  {
+   "title": "The three deductions",
+   "file": "data/tax/paye-uif-and-sdl-reference__the-three-deductions.csv",
+   "columns": [
+    "Item",
+    "Employee pays",
+    "Employer pays",
+    "Ceiling"
+   ],
+   "rows": [
+    [
+     "PAYE",
+     "At the individual tax tables",
+     "Nothing",
+     "None"
+    ],
+    [
+     "UIF",
+     "1% of remuneration",
+     "1% of remuneration",
+     "R17,712 a month"
+    ],
+    [
+     "SDL",
+     "Nothing",
+     "1% of total payroll",
+     "None, but exempt below R500,000 a year"
+    ],
+    [
+     "ETI",
+     "Nothing",
+     "A credit against PAYE",
+     "Qualifying employees only"
+    ]
+   ]
+  },
+  {
+   "title": "What UIF actually costs",
+   "file": "data/tax/paye-uif-and-sdl-reference__what-uif-actually-costs.csv",
+   "columns": [
+    "Monthly salary",
+    "Employee 1%",
+    "Employer 1%",
+    "Total"
+   ],
+   "rows": [
+    [
+     "R10,000",
+     "R100.00",
+     "R100.00",
+     "R200.00"
+    ],
+    [
+     "R17,712",
+     "R177.12",
+     "R177.12",
+     "R354.24"
+    ],
+    [
+     "R25,000",
+     "R177.12",
+     "R177.12",
+     "R354.24"
+    ],
+    [
+     "R50,000",
+     "R177.12",
+     "R177.12",
+     "R354.24"
+    ]
+   ]
+  },
+  {
+   "title": "Deadlines",
+   "file": "data/tax/paye-uif-and-sdl-reference__deadlines.csv",
+   "columns": [
+    "Return",
+    "Covers",
+    "Due"
+   ],
+   "rows": [
+    [
+     "EMP201",
+     "Monthly PAYE, UIF and SDL",
+     "7th of the following month"
+    ],
+    [
+     "EMP501, interim",
+     "March to August",
+     "End of October"
+    ],
+    [
+     "EMP501, annual",
+     "March to February",
+     "End of May"
+    ],
+    [
+     "IRP5 to employees",
+     "The tax year",
+     "With the annual reconciliation"
+    ],
+    [
+     "UI-19",
+     "Employee changes",
+     "7th of the following month"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/paye-uif-and-sdl-reference.json"
+}

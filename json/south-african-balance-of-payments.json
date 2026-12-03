@@ -1,0 +1,145 @@
+{
+ "dataset": "south-african-balance-of-payments",
+ "title": "South African Balance of Payments",
+ "description": "The current account balance since 2008, what each component contributes, and why how a deficit is funded matters more to the rand than its size.",
+ "source_page": "https://www.tradeanswers.co.za/south-african-balance-of-payments.html",
+ "csv": "https://www.tradeanswers.co.za/data/south-african-balance-of-payments.csv",
+ "figures_current_at": "2026-11-15",
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/south-african-balance-of-payments.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "economy-and-rates",
+ "tables": [
+  {
+   "title": "The current account, as a share of GDP",
+   "file": "data/economy-and-rates/south-african-balance-of-payments__the-current-account-as-a-share-of-gdp.csv",
+   "columns": [
+    "Year",
+    "Current account",
+    "Trade balance",
+    "Context"
+   ],
+   "rows": [
+    [
+     "2026 (to date)",
+     "About -1.5%",
+     "Surplus",
+     "Commodity prices supportive"
+    ],
+    [
+     2025,
+     "About -0.5%",
+     "Surplus",
+     "Improved terms of trade"
+    ],
+    [
+     2024,
+     "About -0.7%",
+     "Surplus",
+     "Moderate deficit"
+    ],
+    [
+     2022,
+     "About -0.5%",
+     "Large surplus",
+     "Commodity boom"
+    ],
+    [
+     2021,
+     "About +3.7%",
+     "Record surplus",
+     "Commodity prices and weak imports"
+    ],
+    [
+     2020,
+     "About +2.0%",
+     "Surplus",
+     "Imports collapsed in the pandemic"
+    ],
+    [
+     2019,
+     "About -2.6%",
+     "Small surplus",
+     "Typical of the decade"
+    ],
+    [
+     2013,
+     "About -5.8%",
+     "Deficit",
+     "The widest of the modern era"
+    ],
+    [
+     2008,
+     "About -5.5%",
+     "Deficit",
+     "Before the crisis"
+    ]
+   ]
+  },
+  {
+   "title": "What makes up the current account",
+   "file": "data/economy-and-rates/south-african-balance-of-payments__what-makes-up-the-current-account.csv",
+   "columns": [
+    "Component",
+    "Typical position",
+    "Driver"
+   ],
+   "rows": [
+    [
+     "Trade in goods",
+     "Surplus",
+     "Mining exports against oil and machinery imports"
+    ],
+    [
+     "Services",
+     "Deficit",
+     "Transport and travel"
+    ],
+    [
+     "Primary income",
+     "Large deficit",
+     "Dividends paid to foreign shareholders"
+    ],
+    [
+     "Secondary income",
+     "Deficit",
+     "SACU transfers to neighbouring states"
+    ]
+   ]
+  },
+  {
+   "title": "Why it matters to the rand",
+   "file": "data/economy-and-rates/south-african-balance-of-payments__why-it-matters-to-the-rand.csv",
+   "columns": [
+    "Situation",
+    "Effect on the rand"
+   ],
+   "rows": [
+    [
+     "Deficit funded by direct investment",
+     "Stable, that capital is sticky"
+    ],
+    [
+     "Deficit funded by portfolio flows",
+     "Fragile, that capital leaves quickly"
+    ],
+    [
+     "Surplus",
+     "Supportive"
+    ],
+    [
+     "Terms of trade improving",
+     "Supportive"
+    ],
+    [
+     "Deficit widening with weak funding",
+     "The classic emerging market vulnerability"
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/south-african-balance-of-payments.json"
+}
