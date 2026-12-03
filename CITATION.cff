@@ -9,7 +9,7 @@ authors:
     given-names: "Guy"
 abstract: "Reference tables on South African tax, exchange control, interest rates, inflation, the rand, the JSE, payments and financial regulation, compiled by TradeAnswers from official sources such as SARS, the South African Reserve Bank, the FSCA, National Treasury, Statistics South Africa and the JSE. CSV and JSON, rebuilt nightly from the TradeAnswers Open Data API."
 license: CC-BY-4.0
-doi: "10.5281/zenodo.24361562"
+doi: "10.5281/zenodo.24361561"
 url: "https://www.tradeanswers.co.za/data-reference.html"
 repository-code: "https://github.com/tradeanswers/south-africa-financial-data"
 version: "1.1"
