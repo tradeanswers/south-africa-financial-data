@@ -1,0 +1,17 @@
+# Changelog
+
+Data updates, newest first. Each line names the dataset and the page that explains the change. From version 1.1 this file is written automatically by the nightly sync.
+
+## 2026-12-03 (version 1.1)
+
+- The repository is now rebuilt every night from the [TradeAnswers Open Data API](https://www.tradeanswers.co.za/open-data-api.html), so it carries the same figures as the site.
+- Added a JSON copy of every dataset in `json/`, a catalogue of every table (`CATALOG.md`) and a "Report a data error" issue form.
+- Added 3 datasets: [Home Loan Repayments by Amount](https://www.tradeanswers.co.za/home-loan-repayments-by-amount.html), [Tax on a Bonus by Amount](https://www.tradeanswers.co.za/tax-on-a-bonus-by-amount.html) and [Two-Pot Withdrawal Tax by Amount](https://www.tradeanswers.co.za/two-pot-withdrawal-tax-by-amount.html). The collection now holds 74 datasets and 242 tables.
+- Updated: [SARB Repo Rate History](https://www.tradeanswers.co.za/sarb-repo-rate-history.html) (hold at 7.25% on 19 November 2026), [SARB MPC Meeting Calendar](https://www.tradeanswers.co.za/sarb-mpc-meeting-calendar.html) (2027 dates), [South African Credit Ratings History](https://www.tradeanswers.co.za/south-african-credit-ratings-history.html) (S&P upgrade of 27 November 2026), [South African Inflation (CPI) History](https://www.tradeanswers.co.za/south-african-inflation-cpi-history.html) (October 2026), [South African Fuel Price and Levies](https://www.tradeanswers.co.za/south-african-fuel-price-levies.html) (December 2026 adjustment), [South African GDP Growth History](https://www.tradeanswers.co.za/south-african-gdp-growth-history.html) (rebased series and the third quarter of 2026), [South African Money Market Rates](https://www.tradeanswers.co.za/south-african-money-market-rates.html) (JIBAR to ZARONIA tables) and other pages checked since 19 November.
+- Fixed 9 tables whose title contained a comma (for example the fuel price breakdown and the retirement lump sum tables). In version 1.0 those titles were read as an extra header row, so the real column names ended up in the first data row. The rand year-end table had the same problem in one row.
+- Renamed 12 files whose names had been cut short, for example `…inland-november-202.csv` is now `…what-the-pump-price-is-made-of-95-petrol-inland.csv`. The month is in the dataset's "figures checked" date, not in the file name, so file names no longer change when figures are updated. Kaggle now receives the same files, with a description for every file and column.
+- Removed references to 6 files that no longer existed, and two empty tables.
+
+## 2026-11-19 (version 1.0)
+
+- First release: 233 tables from 74 reference pages.
