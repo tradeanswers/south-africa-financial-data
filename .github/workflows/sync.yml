@@ -73,7 +73,7 @@ jobs:
       - name: Publish a new Kaggle version
         if: steps.decide.outputs.publish == 'yes'
         run: |
-          pip install --quiet kaggle
+          pip install --quiet kaggle six
           kaggle datasets version -p kaggle_upload -m "Data update $(date -u +%Y-%m-%d), see https://github.com/tradeanswers/south-africa-financial-data/blob/main/CHANGELOG.md" -r skip
           echo "${{ steps.prep.outputs.hash }}" > scripts/kaggle_state.txt
           git config user.name "tradeanswers-data-bot"
