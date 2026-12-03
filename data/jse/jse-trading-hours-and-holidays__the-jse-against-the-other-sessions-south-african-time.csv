@@ -1,0 +1,6 @@
+Market,Opens,Closes,Overlaps the JSE
+JSE,09:00,17:00,—
+London,09:00 or 10:00,17:30 or 18:30,Most of the day
+New York,15:30 or 16:30,22:00 or 23:00,"The final 30 minutes, or 90 while the US is on summer time"
+Tokyo,02:00,08:30,Just before the open
+Sydney,01:00 or 02:00,07:00 or 08:00,No
