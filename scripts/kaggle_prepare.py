@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, sys.argv[1] if len(sys.argv) > 1 else 'kaggle_upload')
 REPO = 'https://github.com/tradeanswers/south-africa-financial-data'
 SITE = 'https://www.tradeanswers.co.za/'
-DOI = '10.5281/zenodo.24361562'
+DOI = '10.5281/zenodo.24361561'
 
 pkg = json.load(open(os.path.join(ROOT, 'datapackage.json'), encoding='utf-8'))
 if os.path.exists(OUT):
