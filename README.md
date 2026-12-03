@@ -1,6 +1,6 @@
 # South African Financial, Tax and Market Reference Data
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24361562.svg)](https://doi.org/10.5281/zenodo.24361562)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24361561.svg)](https://doi.org/10.5281/zenodo.24361561)
 [![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC%20BY%204.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
 ![Datasets](https://img.shields.io/badge/datasets-74-0E9F6E.svg)
 ![Tables](https://img.shields.io/badge/tables-242-0E9F6E.svg)
@@ -12,7 +12,7 @@ Every table links to the TradeAnswers page that explains it, names its sources a
 
 - **74 datasets, 242 tables**, as CSV (`data/`) and JSON (`json/`)
 - **Licence:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), commercial use included, with attribution
-- **Also on:** [Zenodo](https://doi.org/10.5281/zenodo.24361562) (versioned, with DOI) and [Kaggle](https://www.kaggle.com/datasets/tradeanswers/south-african-financial-and-tax-reference-data)
+- **Also on:** [Zenodo](https://doi.org/10.5281/zenodo.24361561) (versioned, with DOI) and [Kaggle](https://www.kaggle.com/datasets/tradeanswers/south-african-financial-and-tax-reference-data)
 - **Full list of tables:** [CATALOG.md](CATALOG.md) · **What changed:** [CHANGELOG.md](CHANGELOG.md)
 
 ## Most used tables
@@ -77,7 +77,7 @@ Each response carries the title, description, source page, the date the figures 
 
 ## How to cite
 
-TradeAnswers (2026). *South African Financial, Tax and Market Reference Data* (Version 1.1). Zenodo. https://doi.org/10.5281/zenodo.24361562
+TradeAnswers (2026). *South African Financial, Tax and Market Reference Data* (Version 1.1). Zenodo. https://doi.org/10.5281/zenodo.24361561
 
 When you use a single table, please also link to its source page, listed in [CATALOG.md](CATALOG.md). GitHub's "Cite this repository" button gives the same reference in APA and BibTeX.
 
