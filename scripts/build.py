@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://www.tradeanswers.co.za/'
 API = SITE + 'api/v1/'
 REPO = 'https://github.com/tradeanswers/south-africa-financial-data'
-DOI = '10.5281/zenodo.24361562'
+DOI = '10.5281/zenodo.24361561'
 KAGGLE = 'https://www.kaggle.com/datasets/tradeanswers/south-african-financial-and-tax-reference-data'
 TOPIC_NAMES = {
     'tax': 'Tax', 'regulation': 'Regulation', 'economy-and-rates': 'Economy and rates', 'jse': 'JSE',
