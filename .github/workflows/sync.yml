@@ -1,0 +1,83 @@
+name: Sync data from the TradeAnswers Open Data API
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # every night at 03:17 UTC (05:17 in South Africa)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild from the API
+        id: build
+        run: python3 scripts/build.py
+      - name: Commit if anything changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "tradeanswers-data-bot"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Data update $(date -u +%Y-%m-%d): ${{ steps.build.outputs.summary }}"
+            git push
+          else
+            echo "No changes"
+          fi
+
+  kaggle:
+    # New Kaggle version once a week (Monday), only when the CSV files changed.
+    # Needs two repository secrets: KAGGLE_USERNAME and KAGGLE_KEY (Kaggle, Settings, API, Create New Token).
+    needs: sync
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '17 3 * * *' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Prepare upload folder
+        id: prep
+        run: python3 scripts/kaggle_prepare.py kaggle_upload
+      - name: Decide whether to publish
+        id: decide
+        run: |
+          last="$(cat scripts/kaggle_state.txt 2>/dev/null || true)"
+          dow="$(date -u +%u)"
+          if [ -z "$KAGGLE_USERNAME" ] || [ -z "$KAGGLE_KEY" ]; then
+            echo "publish=no" >> "$GITHUB_OUTPUT"; echo "Kaggle secrets not set, skipping"
+          elif [ "$last" = "${{ steps.prep.outputs.hash }}" ]; then
+            echo "publish=no" >> "$GITHUB_OUTPUT"; echo "No data change since the last Kaggle version"
+          elif [ "$dow" = "1" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "publish=yes" >> "$GITHUB_OUTPUT"
+          else
+            echo "publish=no" >> "$GITHUB_OUTPUT"; echo "Changes waiting for Monday"
+          fi
+      - name: Publish a new Kaggle version
+        if: steps.decide.outputs.publish == 'yes'
+        run: |
+          pip install --quiet kaggle
+          kaggle datasets version -p kaggle_upload -m "Data update $(date -u +%Y-%m-%d), see https://github.com/tradeanswers/south-africa-financial-data/blob/main/CHANGELOG.md" -r skip
+          echo "${{ steps.prep.outputs.hash }}" > scripts/kaggle_state.txt
+          git config user.name "tradeanswers-data-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add scripts/kaggle_state.txt
+          git commit -m "Kaggle version published $(date -u +%Y-%m-%d)"
+          git pull --rebase && git push
