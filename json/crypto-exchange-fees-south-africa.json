@@ -1,11 +1,11 @@
 {
  "dataset": "crypto-exchange-fees-south-africa",
  "title": "Crypto Exchange Fees in South Africa",
- "description": "Luno, VALR, Binance, AltCoinTrader and Ovex fees compared: maker and taker rates, rand deposits and withdrawals, and FSCA status, October 2026.",
+ "description": "Luno, VALR, Binance, AltCoinTrader and Ovex fees compared: maker and taker rates, rand deposits and withdrawals, and FSCA status, December 2026.",
  "source_page": "https://www.tradeanswers.co.za/crypto-exchange-fees-south-africa.html",
  "csv": "https://www.tradeanswers.co.za/data/crypto-exchange-fees-south-africa.csv",
- "figures_current_at": "2026-10-13",
- "primary_sources": "Published fee schedules, entry tier, checked 13 October 2026: Luno: fees, checked 2026-10-13; What a trade costs in rand, entry tier: Luno: fees, checked 2026-10-13; Cheapest route by use case: Luno: fees, checked 2026-10-13",
+ "figures_current_at": "2026-12-06",
+ "primary_sources": "Published fee schedules, entry tier; Luno, VALR, AltCoinTrader and Ovex re-checked 6 December 2026, Binance 13 October 2026: Luno: fees, checked 2026-12-06; What a trade costs in rand, entry tier: Luno: fees, checked 2026-12-06; Cheapest route by use case: Luno: fees, checked 2026-12-06",
  "licence": "CC BY 4.0",
  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/crypto-exchange-fees-south-africa.html)",
@@ -14,8 +14,8 @@
  "topic": "banking-and-payments",
  "tables": [
   {
-   "title": "Published fee schedules, entry tier, checked 13 October 2026",
-   "file": "data/banking-and-payments/crypto-exchange-fees-south-africa__published-fee-schedules-entry-tier.csv",
+   "title": "Published fee schedules, entry tier; Luno, VALR, AltCoinTrader and Ovex re-checked 6 December 2026, Binance 13 October 2026",
+   "file": "data/banking-and-payments/crypto-exchange-fees-south-africa__published-fee-schedules-entry-tier-luno-valr-altcointrader-and-ovex-re-checked-6-december.csv",
    "columns": [
     "Exchange",
     "Status",
@@ -32,7 +32,8 @@
      "0.40% / 0.60% on crypto-rand pairs at the entry tier; USDT/ZAR −0.01% / 0.20%",
      "1.0% in the app; about 2% from the portfolio screen; 3.9% by card",
      "EFT free; instant deposit 1.4%",
-     "Standard EFT R8.50 as published; express R20 (free to Standard Bank)",
+     "Normal withdrawal free; express R20 to real-time clearing banks",
+     " R80 to other banks",
      "Network fee"
     ],
     [
@@ -56,8 +57,8 @@
     [
      "AltCoinTrader",
      "FSCA CASP",
-     "0.10% / 0.75% as published in 2026 (previously 0% / 1%)",
-     "Easy Buy at a higher rate",
+     "0.50% / 0.60% at the entry tier; tiered by 30-day volume since 1 June 2026",
+     "Easy Buy about 1.5% as reported",
      "EFT 0.5%, maximum R95",
      "R16 + 0.5%, maximum R95",
      "Network fee"
@@ -65,11 +66,11 @@
     [
      "Ovex",
      "FSCA CASP",
-     "0.25% / 0.25% flat; OTC desk for large trades",
-     "Quote-based",
+     "No trading fee; a variable spread is built into the price (RFQ and OTC desk)",
+     "RFQ buy and sell, 0% fee plus spread",
      "Free",
-     "Free as published",
-     "Network fee"
+     "R60",
+     "Fixed per asset, for example 0.00015 BTC"
     ]
    ]
   },
@@ -133,21 +134,21 @@
     ],
     [
      "AltCoinTrader, taker",
-     "0.75%",
-     "R75",
-     "R750"
+     "0.60%",
+     "R60",
+     "R600"
     ],
     [
      "AltCoinTrader, maker",
-     "0.10%",
-     "R10",
-     "R100"
+     "0.50%",
+     "R50",
+     "R500"
     ],
     [
-     "Ovex, exchange",
-     "0.25%",
-     "R25",
-     "R250"
+     "Ovex, RFQ",
+     "0% plus spread",
+     "Spread only",
+     "Spread only"
     ]
    ]
   },

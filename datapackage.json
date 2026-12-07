@@ -34,7 +34,7 @@
   "FSCA",
   "exchange control"
  ],
- "x-figures-latest": "2026-12-02",
+ "x-figures-latest": "2026-12-06",
  "resources": [
   {
    "name": "bracket-creep-south-africa-extra-tax-from-the-2025-26-freeze-taxpayers-under-65",
@@ -684,10 +684,10 @@
    }
   },
   {
-   "name": "crypto-exchange-fees-south-africa-published-fee-schedules-entry-tier",
-   "path": "data/banking-and-payments/crypto-exchange-fees-south-africa__published-fee-schedules-entry-tier.csv",
-   "title": "Crypto Exchange Fees in South Africa: Published fee schedules, entry tier, checked 13 October 2026",
-   "description": "Luno, VALR, Binance, AltCoinTrader and Ovex fees compared: maker and taker rates, rand deposits and withdrawals, and FSCA status, October 2026.",
+   "name": "crypto-exchange-fees-south-africa-published-fee-schedules-entry-tier-luno-valr-altcointrader-and-ovex-re-checked-6-december",
+   "path": "data/banking-and-payments/crypto-exchange-fees-south-africa__published-fee-schedules-entry-tier-luno-valr-altcointrader-and-ovex-re-checked-6-december.csv",
+   "title": "Crypto Exchange Fees in South Africa: Published fee schedules, entry tier; Luno, VALR, AltCoinTrader and Ovex re-checked 6 December 2026, Binance 13 October 2026",
+   "description": "Luno, VALR, Binance, AltCoinTrader and Ovex fees compared: maker and taker rates, rand deposits and withdrawals, and FSCA status, December 2026.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -697,7 +697,7 @@
      "path": "https://www.tradeanswers.co.za/crypto-exchange-fees-south-africa.html"
     }
    ],
-   "x-figures-current-at": "2026-10-13",
+   "x-figures-current-at": "2026-12-06",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/crypto-exchange-fees-south-africa.json",
    "schema": {
     "fields": [
@@ -736,7 +736,7 @@
    "name": "crypto-exchange-fees-south-africa-what-a-trade-costs-in-rand-entry-tier",
    "path": "data/banking-and-payments/crypto-exchange-fees-south-africa__what-a-trade-costs-in-rand-entry-tier.csv",
    "title": "Crypto Exchange Fees in South Africa: What a trade costs in rand, entry tier",
-   "description": "Luno, VALR, Binance, AltCoinTrader and Ovex fees compared: maker and taker rates, rand deposits and withdrawals, and FSCA status, October 2026.",
+   "description": "Luno, VALR, Binance, AltCoinTrader and Ovex fees compared: maker and taker rates, rand deposits and withdrawals, and FSCA status, December 2026.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -746,7 +746,7 @@
      "path": "https://www.tradeanswers.co.za/crypto-exchange-fees-south-africa.html"
     }
    ],
-   "x-figures-current-at": "2026-10-13",
+   "x-figures-current-at": "2026-12-06",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/crypto-exchange-fees-south-africa.json",
    "schema": {
     "fields": [
@@ -773,7 +773,7 @@
    "name": "crypto-exchange-fees-south-africa-cheapest-route-by-use-case",
    "path": "data/banking-and-payments/crypto-exchange-fees-south-africa__cheapest-route-by-use-case.csv",
    "title": "Crypto Exchange Fees in South Africa: Cheapest route by use case",
-   "description": "Luno, VALR, Binance, AltCoinTrader and Ovex fees compared: maker and taker rates, rand deposits and withdrawals, and FSCA status, October 2026.",
+   "description": "Luno, VALR, Binance, AltCoinTrader and Ovex fees compared: maker and taker rates, rand deposits and withdrawals, and FSCA status, December 2026.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -783,7 +783,7 @@
      "path": "https://www.tradeanswers.co.za/crypto-exchange-fees-south-africa.html"
     }
    ],
-   "x-figures-current-at": "2026-10-13",
+   "x-figures-current-at": "2026-12-06",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/crypto-exchange-fees-south-africa.json",
    "schema": {
     "fields": [
@@ -5439,7 +5439,7 @@
      "path": "https://www.tradeanswers.co.za/south-african-balance-of-payments.html"
     }
    ],
-   "x-figures-current-at": "2026-11-15",
+   "x-figures-current-at": "2026-12-06",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/south-african-balance-of-payments.json",
    "schema": {
     "fields": [
@@ -5476,7 +5476,7 @@
      "path": "https://www.tradeanswers.co.za/south-african-balance-of-payments.html"
     }
    ],
-   "x-figures-current-at": "2026-11-15",
+   "x-figures-current-at": "2026-12-06",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/south-african-balance-of-payments.json",
    "schema": {
     "fields": [
@@ -5509,7 +5509,7 @@
      "path": "https://www.tradeanswers.co.za/south-african-balance-of-payments.html"
     }
    ],
-   "x-figures-current-at": "2026-11-15",
+   "x-figures-current-at": "2026-12-06",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/south-african-balance-of-payments.json",
    "schema": {
     "fields": [

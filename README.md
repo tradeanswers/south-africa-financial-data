@@ -4,7 +4,7 @@
 [![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC%20BY%204.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
 ![Datasets](https://img.shields.io/badge/datasets-74-0E9F6E.svg)
 ![Tables](https://img.shields.io/badge/tables-242-0E9F6E.svg)
-![Figures checked](https://img.shields.io/badge/latest%20check-2026--12--02-1A56DB.svg)
+![Figures checked](https://img.shields.io/badge/latest%20check-2026--12--06-1A56DB.svg)
 
 Reference tables on South African tax, exchange control, interest rates, inflation, the rand, the JSE, payments and financial regulation, compiled by [TradeAnswers](https://www.tradeanswers.co.za) from official sources such as SARS, the South African Reserve Bank, the FSCA, National Treasury, Statistics South Africa and the JSE.
 

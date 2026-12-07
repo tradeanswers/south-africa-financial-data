@@ -2,6 +2,11 @@
 
 Data updates, newest first. Each line names the dataset and the page that explains the change. From version 1.1 this file is written automatically by the nightly sync.
 
+## 2026-12-07
+
+- Updated: [Crypto Exchange Fees in South Africa](https://www.tradeanswers.co.za/crypto-exchange-fees-south-africa.html) (figures checked 2026-12-06)
+- Updated: [South African Balance of Payments](https://www.tradeanswers.co.za/south-african-balance-of-payments.html) (figures checked 2026-12-06)
+
 ## 2026-12-03 (version 1.1)
 
 - The repository is now rebuilt every night from the [TradeAnswers Open Data API](https://www.tradeanswers.co.za/open-data-api.html), so it carries the same figures as the site.

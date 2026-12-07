@@ -4,7 +4,7 @@
  "description": "The current account balance since 2008, what each component contributes, and why how a deficit is funded matters more to the rand than its size.",
  "source_page": "https://www.tradeanswers.co.za/south-african-balance-of-payments.html",
  "csv": "https://www.tradeanswers.co.za/data/south-african-balance-of-payments.csv",
- "figures_current_at": "2026-11-15",
+ "figures_current_at": "2026-12-06",
  "primary_sources": null,
  "licence": "CC BY 4.0",
  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
@@ -24,10 +24,10 @@
    ],
    "rows": [
     [
-     "2026 (to date)",
-     "About -1.5%",
+     "2026 (Q1 to Q3)",
+     "About -0.1%",
      "Surplus",
-     "Commodity prices supportive"
+     "A 2.6% deficit in Q2, near balance in Q3"
     ],
     [
      2025,

@@ -25,13 +25,13 @@ Figures last checked: 2026-11-19 · JSON: [`json/card-and-cross-border-payment-f
 
 ### [Crypto Exchange Fees in South Africa](https://www.tradeanswers.co.za/crypto-exchange-fees-south-africa.html)
 
-Luno, VALR, Binance, AltCoinTrader and Ovex fees compared: maker and taker rates, rand deposits and withdrawals, and FSCA status, October 2026.
+Luno, VALR, Binance, AltCoinTrader and Ovex fees compared: maker and taker rates, rand deposits and withdrawals, and FSCA status, December 2026.
 
-Figures last checked: 2026-10-13 · JSON: [`json/crypto-exchange-fees-south-africa.json`](json/crypto-exchange-fees-south-africa.json) · API: `https://www.tradeanswers.co.za/api/v1/crypto-exchange-fees-south-africa.json`
+Figures last checked: 2026-12-06 · JSON: [`json/crypto-exchange-fees-south-africa.json`](json/crypto-exchange-fees-south-africa.json) · API: `https://www.tradeanswers.co.za/api/v1/crypto-exchange-fees-south-africa.json`
 
 | File | Table | Rows |
 |---|---|---|
-| [`crypto-exchange-fees-south-africa__published-fee-schedules-entry-tier.csv`](data/banking-and-payments/crypto-exchange-fees-south-africa__published-fee-schedules-entry-tier.csv) | Published fee schedules, entry tier, checked 13 October 2026 | 5 |
+| [`crypto-exchange-fees-south-africa__published-fee-schedules-entry-tier-luno-valr-altcointrader-and-ovex-re-checked-6-december.csv`](data/banking-and-payments/crypto-exchange-fees-south-africa__published-fee-schedules-entry-tier-luno-valr-altcointrader-and-ovex-re-checked-6-december.csv) | Published fee schedules, entry tier; Luno, VALR, AltCoinTrader and Ovex re-checked 6 December 2026, Binance 13 October 2026 | 5 |
 | [`crypto-exchange-fees-south-africa__what-a-trade-costs-in-rand-entry-tier.csv`](data/banking-and-payments/crypto-exchange-fees-south-africa__what-a-trade-costs-in-rand-entry-tier.csv) | What a trade costs in rand, entry tier | 11 |
 | [`crypto-exchange-fees-south-africa__cheapest-route-by-use-case.csv`](data/banking-and-payments/crypto-exchange-fees-south-africa__cheapest-route-by-use-case.csv) | Cheapest route by use case | 5 |
 
@@ -190,7 +190,7 @@ Figures last checked: 2026-11-19 · JSON: [`json/sarb-repo-rate-history.json`](j
 
 The current account balance since 2008, what each component contributes, and why how a deficit is funded matters more to the rand than its size.
 
-Figures last checked: 2026-11-15 · JSON: [`json/south-african-balance-of-payments.json`](json/south-african-balance-of-payments.json) · API: `https://www.tradeanswers.co.za/api/v1/south-african-balance-of-payments.json`
+Figures last checked: 2026-12-06 · JSON: [`json/south-african-balance-of-payments.json`](json/south-african-balance-of-payments.json) · API: `https://www.tradeanswers.co.za/api/v1/south-african-balance-of-payments.json`
 
 | File | Table | Rows |
 |---|---|---|
