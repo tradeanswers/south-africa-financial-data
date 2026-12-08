@@ -2123,7 +2123,7 @@
      "path": "https://www.tradeanswers.co.za/how-many-cfd-traders-lose-money.html"
     }
    ],
-   "x-figures-current-at": "2026-11-16",
+   "x-figures-current-at": "2026-11-17",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/how-many-cfd-traders-lose-money.json",
    "schema": {
     "fields": [
@@ -2160,7 +2160,7 @@
      "path": "https://www.tradeanswers.co.za/how-many-cfd-traders-lose-money.html"
     }
    ],
-   "x-figures-current-at": "2026-11-16",
+   "x-figures-current-at": "2026-11-17",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/how-many-cfd-traders-lose-money.json",
    "schema": {
     "fields": [
@@ -2189,7 +2189,7 @@
      "path": "https://www.tradeanswers.co.za/how-many-cfd-traders-lose-money.html"
     }
    ],
-   "x-figures-current-at": "2026-11-16",
+   "x-figures-current-at": "2026-11-17",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/how-many-cfd-traders-lose-money.json",
    "schema": {
     "fields": [
@@ -4528,7 +4528,7 @@
      "path": "https://www.tradeanswers.co.za/sarb-foreign-exchange-reserves.html"
     }
    ],
-   "x-figures-current-at": "2026-11-16 (position at 2026-10-31)",
+   "x-figures-current-at": "2026-11-16",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/sarb-foreign-exchange-reserves.json",
    "schema": {
     "fields": [
@@ -4561,7 +4561,7 @@
      "path": "https://www.tradeanswers.co.za/sarb-foreign-exchange-reserves.html"
     }
    ],
-   "x-figures-current-at": "2026-11-16 (position at 2026-10-31)",
+   "x-figures-current-at": "2026-11-16",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/sarb-foreign-exchange-reserves.json",
    "schema": {
     "fields": [
@@ -4590,7 +4590,7 @@
      "path": "https://www.tradeanswers.co.za/sarb-foreign-exchange-reserves.html"
     }
    ],
-   "x-figures-current-at": "2026-11-16 (position at 2026-10-31)",
+   "x-figures-current-at": "2026-11-16",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/sarb-foreign-exchange-reserves.json",
    "schema": {
     "fields": [
@@ -7010,6 +7010,96 @@
    }
   },
   {
+   "name": "south-african-crypto-cost-index-tradeanswers-sa-crypto-cost-index-december-2026-edition-published-fees-entry-tier-spreads",
+   "path": "data/other/south-african-crypto-cost-index__tradeanswers-sa-crypto-cost-index-december-2026-edition-published-fees-entry-tier-spreads.csv",
+   "title": "south-african-crypto-cost-index: # TradeAnswers SA Crypto Cost Index, December 2026 edition. Published fees, entry tier; spreads and network fees excluded. CC BY 4.0",
+   "description": "What buying and selling bitcoin with rand costs at South African exchanges: 1.20% on a R10,000 round trip at the median licensed exchange. Quarterly.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "south-african-crypto-cost-index",
+     "path": "https://www.tradeanswers.co.za/south-african-crypto-cost-index.html"
+    }
+   ],
+   "x-figures-current-at": null,
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/south-african-crypto-cost-index.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Exchange",
+      "type": "string"
+     },
+     {
+      "name": "FSCA CASP",
+      "type": "string"
+     },
+     {
+      "name": "Monthly saver: buy R1,000 (R)",
+      "type": "number"
+     },
+     {
+      "name": "Round trip on R10,000 (R)",
+      "type": "number"
+     },
+     {
+      "name": "Round trip (%)",
+      "type": "number"
+     },
+     {
+      "name": "One-tap buy of R1,000 (R)",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "south-african-financial-calendar-date-time-sast",
+   "path": "data/other/south-african-financial-calendar__date-time-sast.csv",
+   "title": "south-african-financial-calendar",
+   "description": "SARB and Fed rate decisions, CPI and GDP releases, SARS deadlines, fuel dates and JSE holidays to December 2027. Add it to Google, Apple or Outlook.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "south-african-financial-calendar",
+     "path": "https://www.tradeanswers.co.za/south-african-financial-calendar.html"
+    }
+   ],
+   "x-figures-current-at": null,
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/south-african-financial-calendar.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Date",
+      "type": "string"
+     },
+     {
+      "name": "Time (SAST)",
+      "type": "string"
+     },
+     {
+      "name": "Category",
+      "type": "string"
+     },
+     {
+      "name": "Event",
+      "type": "string"
+     },
+     {
+      "name": "Status",
+      "type": "string"
+     },
+     {
+      "name": "Source",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "swift-and-correspondent-banking-how-the-chain-works",
    "path": "data/banking-and-payments/swift-and-correspondent-banking__how-the-chain-works.csv",
    "title": "SWIFT and Correspondent Banking: How the chain works",
@@ -7574,7 +7664,7 @@
      "path": "https://www.tradeanswers.co.za/travel-and-subsistence-allowance-rates.html"
     }
    ],
-   "x-figures-current-at": "2026-11-17 (2026/27 tax year)",
+   "x-figures-current-at": "2026-11-17",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/travel-and-subsistence-allowance-rates.json",
    "schema": {
     "fields": [
@@ -7607,7 +7697,7 @@
      "path": "https://www.tradeanswers.co.za/travel-and-subsistence-allowance-rates.html"
     }
    ],
-   "x-figures-current-at": "2026-11-17 (2026/27 tax year)",
+   "x-figures-current-at": "2026-11-17",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/travel-and-subsistence-allowance-rates.json",
    "schema": {
     "fields": [
@@ -7644,7 +7734,7 @@
      "path": "https://www.tradeanswers.co.za/travel-and-subsistence-allowance-rates.html"
     }
    ],
-   "x-figures-current-at": "2026-11-17 (2026/27 tax year)",
+   "x-figures-current-at": "2026-11-17",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/travel-and-subsistence-allowance-rates.json",
    "schema": {
     "fields": [

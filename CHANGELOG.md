@@ -2,6 +2,11 @@
 
 Data updates, newest first. Each line names the dataset and the page that explains the change. From version 1.1 this file is written automatically by the nightly sync.
 
+## 2026-12-08
+
+- Added: [south-african-crypto-cost-index](https://www.tradeanswers.co.za/south-african-crypto-cost-index.html) (figures checked n/a)
+- Added: [south-african-financial-calendar](https://www.tradeanswers.co.za/south-african-financial-calendar.html) (figures checked n/a)
+
 ## 2026-12-07
 
 - Updated: [Crypto Exchange Fees in South Africa](https://www.tradeanswers.co.za/crypto-exchange-fees-south-africa.html) (figures checked 2026-12-06)

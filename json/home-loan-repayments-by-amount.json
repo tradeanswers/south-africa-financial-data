@@ -5,6 +5,7 @@
  "source_page": "https://www.tradeanswers.co.za/home-loan-repayments-by-amount.html",
  "csv": "https://www.tradeanswers.co.za/data/home-loan-repayments-by-amount.csv",
  "figures_current_at": "2026-11-19",
+ "figures_note": null,
  "primary_sources": "Monthly instalment over 20 years at four rates: South African Reserve Bank: MPC decisions and the repo rate, checked 2026-10-19; Instalment and total interest by term, at prime (10.75%): South African Reserve Bank: MPC decisions and the repo rate, checked 2026-10-19; Gross monthly income banks typically require, at prime over 20 years: South African Reserve Bank: MPC decisions and the repo rate, checked 2026-10-19",
  "licence": "CC BY 4.0",
  "licence_url": "https://creativecommons.org/licenses/by/4.0/",

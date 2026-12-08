@@ -1,11 +1,12 @@
 # Catalogue
 
-74 datasets, 242 tables. Every table links to the TradeAnswers page that explains it, lists its sources and shows the date its figures were last checked. The same data is served as JSON by the [Open Data API](https://www.tradeanswers.co.za/open-data-api.html).
+76 datasets, 244 tables. Every table links to the TradeAnswers page that explains it, lists its sources and shows the date its figures were last checked. The same data is served as JSON by the [Open Data API](https://www.tradeanswers.co.za/open-data-api.html).
 
 - [Banking and payments](#banking-and-payments) (10 datasets)
 - [Economy and rates](#economy-and-rates) (12 datasets)
 - [JSE](#jse) (11 datasets)
 - [Markets and studies](#markets-and-studies) (4 datasets)
+- [Other](#other) (2 datasets)
 - [Regulation](#regulation) (15 datasets)
 - [Tax](#tax) (22 datasets)
 
@@ -149,7 +150,7 @@ Figures last checked: 2026-11-19 · JSON: [`json/rand-exchange-rate-history.json
 
 Gross reserves, the international liquidity position, the gold holding and why the Reserve Bank does not defend the rand, with the history behind it.
 
-Figures last checked: 2026-11-16 (position at 2026-10-31) · JSON: [`json/sarb-foreign-exchange-reserves.json`](json/sarb-foreign-exchange-reserves.json) · API: `https://www.tradeanswers.co.za/api/v1/sarb-foreign-exchange-reserves.json`
+Figures last checked: 2026-11-16 · JSON: [`json/sarb-foreign-exchange-reserves.json`](json/sarb-foreign-exchange-reserves.json) · API: `https://www.tradeanswers.co.za/api/v1/sarb-foreign-exchange-reserves.json`
 
 | File | Table | Rows |
 |---|---|---|
@@ -451,7 +452,7 @@ Figures last checked: 2026-11-19 · JSON: [`json/global-market-hours-and-holiday
 
 The share of retail CFD accounts that lose money at nine well known brokers, from their own 2026 disclosures, with the average and what the figure means.
 
-Figures last checked: 2026-11-16 · JSON: [`json/how-many-cfd-traders-lose-money.json`](json/how-many-cfd-traders-lose-money.json) · API: `https://www.tradeanswers.co.za/api/v1/how-many-cfd-traders-lose-money.json`
+Figures last checked: 2026-11-17 · JSON: [`json/how-many-cfd-traders-lose-money.json`](json/how-many-cfd-traders-lose-money.json) · API: `https://www.tradeanswers.co.za/api/v1/how-many-cfd-traders-lose-money.json`
 
 | File | Table | Rows |
 |---|---|---|
@@ -470,6 +471,28 @@ Figures last checked: 2026-11-02 · JSON: [`json/annual-cost-of-trading-south-af
 | [`annual-cost-of-trading-south-africa__annual-cost-by-trader-profile-2026.csv`](data/markets-and-studies/annual-cost-of-trading-south-africa__annual-cost-by-trader-profile-2026.csv) | Annual cost by trader profile, 2026 | 6 |
 | [`annual-cost-of-trading-south-africa__usd-zar-day-trader-annual-spread-cost-on-r50-000-at-0-1-lot.csv`](data/markets-and-studies/annual-cost-of-trading-south-africa__usd-zar-day-trader-annual-spread-cost-on-r50-000-at-0-1-lot.csv) | USD/ZAR day trader: annual spread cost on R50,000 at 0.1 lot | 8 |
 | [`annual-cost-of-trading-south-africa__assumptions-used-in-this-study.csv`](data/markets-and-studies/annual-cost-of-trading-south-africa__assumptions-used-in-this-study.csv) | Assumptions used in this study | 9 |
+
+## Other
+
+### [south-african-crypto-cost-index](https://www.tradeanswers.co.za/south-african-crypto-cost-index.html)
+
+What buying and selling bitcoin with rand costs at South African exchanges: 1.20% on a R10,000 round trip at the median licensed exchange. Quarterly.
+
+Figures last checked: n/a · JSON: [`json/south-african-crypto-cost-index.json`](json/south-african-crypto-cost-index.json) · API: `https://www.tradeanswers.co.za/api/v1/south-african-crypto-cost-index.json`
+
+| File | Table | Rows |
+|---|---|---|
+| [`south-african-crypto-cost-index__tradeanswers-sa-crypto-cost-index-december-2026-edition-published-fees-entry-tier-spreads.csv`](data/other/south-african-crypto-cost-index__tradeanswers-sa-crypto-cost-index-december-2026-edition-published-fees-entry-tier-spreads.csv) | # TradeAnswers SA Crypto Cost Index, December 2026 edition. Published fees, entry tier; spreads and network fees excluded. CC BY 4.0 | 5 |
+
+### [south-african-financial-calendar](https://www.tradeanswers.co.za/south-african-financial-calendar.html)
+
+SARB and Fed rate decisions, CPI and GDP releases, SARS deadlines, fuel dates and JSE holidays to December 2027. Add it to Google, Apple or Outlook.
+
+Figures last checked: n/a · JSON: [`json/south-african-financial-calendar.json`](json/south-african-financial-calendar.json) · API: `https://www.tradeanswers.co.za/api/v1/south-african-financial-calendar.json`
+
+| File | Table | Rows |
+|---|---|---|
+| [`south-african-financial-calendar__date-time-sast.csv`](data/other/south-african-financial-calendar__date-time-sast.csv) | Table | 49 |
 
 ## Regulation
 
@@ -873,7 +896,7 @@ Figures last checked: 2026-11-19 · JSON: [`json/transfer-duty-and-property-taxe
 
 The per-kilometre rate, the deemed cost tables and the daily subsistence amounts SARS accepts without receipts.
 
-Figures last checked: 2026-11-17 (2026/27 tax year) · JSON: [`json/travel-and-subsistence-allowance-rates.json`](json/travel-and-subsistence-allowance-rates.json) · API: `https://www.tradeanswers.co.za/api/v1/travel-and-subsistence-allowance-rates.json`
+Figures last checked: 2026-11-17 · JSON: [`json/travel-and-subsistence-allowance-rates.json`](json/travel-and-subsistence-allowance-rates.json) · API: `https://www.tradeanswers.co.za/api/v1/travel-and-subsistence-allowance-rates.json`
 
 | File | Table | Rows |
 |---|---|---|

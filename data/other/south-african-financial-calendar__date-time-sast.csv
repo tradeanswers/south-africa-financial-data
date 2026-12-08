@@ -1,0 +1,50 @@
+Date,Time (SAST),Category,Event,Status,Source
+2026-12-09,21:00,US Fed,US Federal Reserve rate decision (FOMC),announced,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2026-12-15,10:00,Stats SA,CPI inflation for November 2026,announced,https://statssa.gov.za/?PPN=P0141&SCH=73994&page_id=2643
+2026-12-16,,Holiday,"Public holiday, JSE closed: Day of Reconciliation",announced,https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html
+2026-12-25,,Holiday,"Public holiday, JSE closed: Christmas Day",announced,https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html
+2027-01-01,,Holiday,"Public holiday, JSE closed: New Year’s Day",announced,https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html
+2027-01-06,,Fuel,Fuel price adjustment (usual date),usual date,https://www.tradeanswers.co.za/south-african-fuel-price-levies.html
+2027-01-20,10:00,Stats SA,CPI inflation for December 2026,announced,https://statssa.gov.za/?PPN=P0141&SCH=73994&page_id=2643
+2027-01-22,,Tax,SARS filing deadline: provisional taxpayers and trusts,announced,https://www.sars.gov.za/types-of-tax/personal-income-tax/filing-season/
+2027-01-27,21:00,US Fed,US Federal Reserve rate decision (FOMC),announced,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
+2027-01-28,15:00,SARB,SARB repo rate decision (MPC),announced,https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november
+2027-02-03,,Fuel,Fuel price adjustment (usual date),usual date,https://www.tradeanswers.co.za/south-african-fuel-price-levies.html
+2027-02-17,10:00,Stats SA,CPI inflation for January 2027,announced,https://statssa.gov.za/?PPN=P0141&SCH=73994&page_id=2643
+2027-02-26,,Tax,Second provisional tax payment due (last business day of February),announced,https://www.sars.gov.za/types-of-tax/provisional-tax/
+2027-02-28,,Tax,Tax year 2026/27 ends,announced,https://www.sars.gov.za/types-of-tax/provisional-tax/
+2027-03-01,,Tax,Tax year 2027/28 begins; new tax tables apply,announced,https://www.sars.gov.za/types-of-tax/provisional-tax/
+2027-03-03,,Fuel,Fuel price adjustment (usual date),usual date,https://www.tradeanswers.co.za/south-african-fuel-price-levies.html
+2027-03-09,11:00,Stats SA,GDP for Q4 2026,announced,https://www.statssa.gov.za/publications/P0441/P04412ndQuarter2026.pdf
+2027-03-17,20:00,US Fed,US Federal Reserve rate decision (FOMC),announced,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
+2027-03-18,15:00,SARB,SARB repo rate decision (MPC),announced,https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november
+2027-03-22,,Holiday,"Public holiday, JSE closed: Human Rights Day (observed)",announced,https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html
+2027-03-24,10:00,Stats SA,CPI inflation for February 2027,announced,https://statssa.gov.za/?PPN=P0141&SCH=73994&page_id=2643
+2027-03-26,,Holiday,"Public holiday, JSE closed: Good Friday",announced,https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html
+2027-03-29,,Holiday,"Public holiday, JSE closed: Family Day",announced,https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html
+2027-04-07,,Fuel,Fuel price adjustment (usual date),usual date,https://www.tradeanswers.co.za/south-african-fuel-price-levies.html
+2027-04-27,,Holiday,"Public holiday, JSE closed: Freedom Day",announced,https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html
+2027-04-28,20:00,US Fed,US Federal Reserve rate decision (FOMC),announced,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
+2027-05-05,,Fuel,Fuel price adjustment (usual date),usual date,https://www.tradeanswers.co.za/south-african-fuel-price-levies.html
+2027-05-27,15:00,SARB,SARB repo rate decision (MPC),announced,https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november
+2027-06-02,,Fuel,Fuel price adjustment (usual date),usual date,https://www.tradeanswers.co.za/south-african-fuel-price-levies.html
+2027-06-08,11:00,Stats SA,GDP for Q1 2027,announced,https://www.statssa.gov.za/publications/P0441/P04412ndQuarter2026.pdf
+2027-06-09,20:00,US Fed,US Federal Reserve rate decision (FOMC),announced,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
+2027-06-16,,Holiday,"Public holiday, JSE closed: Youth Day",announced,https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html
+2027-07-07,,Fuel,Fuel price adjustment (usual date),usual date,https://www.tradeanswers.co.za/south-african-fuel-price-levies.html
+2027-07-22,15:00,SARB,SARB repo rate decision (MPC),announced,https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november
+2027-07-28,20:00,US Fed,US Federal Reserve rate decision (FOMC),announced,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
+2027-08-04,,Fuel,Fuel price adjustment (usual date),usual date,https://www.tradeanswers.co.za/south-african-fuel-price-levies.html
+2027-08-09,,Holiday,"Public holiday, JSE closed: National Women’s Day",announced,https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html
+2027-08-31,,Tax,First provisional tax payment due for 2027/28,announced,https://www.sars.gov.za/types-of-tax/provisional-tax/
+2027-09-01,,Fuel,Fuel price adjustment (usual date),usual date,https://www.tradeanswers.co.za/south-african-fuel-price-levies.html
+2027-09-15,20:00,US Fed,US Federal Reserve rate decision (FOMC),announced,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
+2027-09-24,,Holiday,"Public holiday, JSE closed: Heritage Day",announced,https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html
+2027-09-29,15:00,SARB,SARB repo rate decision (MPC),announced,https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november
+2027-10-06,,Fuel,Fuel price adjustment (usual date),usual date,https://www.tradeanswers.co.za/south-african-fuel-price-levies.html
+2027-11-03,,Fuel,Fuel price adjustment (usual date),usual date,https://www.tradeanswers.co.za/south-african-fuel-price-levies.html
+2027-11-17,21:00,US Fed,US Federal Reserve rate decision (FOMC),announced,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
+2027-11-25,15:00,SARB,SARB repo rate decision (MPC),announced,https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november
+2027-12-01,,Fuel,Fuel price adjustment (usual date),usual date,https://www.tradeanswers.co.za/south-african-fuel-price-levies.html
+2027-12-16,,Holiday,"Public holiday, JSE closed: Day of Reconciliation",announced,https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html
+2027-12-27,,Holiday,"Public holiday, JSE closed: Day of Goodwill (observed)",announced,https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html

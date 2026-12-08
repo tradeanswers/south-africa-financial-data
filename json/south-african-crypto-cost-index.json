@@ -1,0 +1,73 @@
+{
+ "dataset": "south-african-crypto-cost-index",
+ "title": "south-african-crypto-cost-index",
+ "description": "What buying and selling bitcoin with rand costs at South African exchanges: 1.20% on a R10,000 round trip at the median licensed exchange. Quarterly.",
+ "source_page": "https://www.tradeanswers.co.za/south-african-crypto-cost-index.html",
+ "csv": "https://www.tradeanswers.co.za/data/south-african-crypto-cost-index.csv",
+ "figures_current_at": null,
+ "figures_note": null,
+ "primary_sources": null,
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/south-african-crypto-cost-index.html)",
+ "publisher": "TradeAnswers",
+ "api_version": "v1",
+ "topic": "other",
+ "tables": [
+  {
+   "title": "# TradeAnswers SA Crypto Cost Index, December 2026 edition. Published fees, entry tier; spreads and network fees excluded. CC BY 4.0",
+   "file": "data/other/south-african-crypto-cost-index__tradeanswers-sa-crypto-cost-index-december-2026-edition-published-fees-entry-tier-spreads.csv",
+   "columns": [
+    "Exchange",
+    "FSCA CASP",
+    "Monthly saver: buy R1,000 (R)",
+    "Round trip on R10,000 (R)",
+    "Round trip (%)",
+    "One-tap buy of R1,000 (R)"
+   ],
+   "rows": [
+    [
+     "Luno",
+     "yes",
+     6.0,
+     119.64,
+     1.2,
+     10.0
+    ],
+    [
+     "VALR",
+     "yes",
+     3.5,
+     69.88,
+     0.7,
+     16.0
+    ],
+    [
+     "AltCoinTrader",
+     "yes",
+     10.97,
+     234.2,
+     2.34,
+     15.0
+    ],
+    [
+     "Binance",
+     "no",
+     14.99,
+     179.71,
+     1.8,
+     5.0
+    ],
+    [
+     "Index (median, FSCA-licensed)",
+     "",
+     6.0,
+     119.64,
+     1.2,
+     15.0
+    ]
+   ]
+  }
+ ],
+ "api_url": "https://www.tradeanswers.co.za/api/v1/south-african-crypto-cost-index.json"
+}
