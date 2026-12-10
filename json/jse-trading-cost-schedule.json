@@ -35,12 +35,12 @@
     ],
     [
      "Strate settlement",
-     "Per transaction, usually with a minimum and a cap",
+     "0.006018% per trade leg, min R6.29, max R142.20 before VAT",
      "Both sides"
     ],
     [
      "Investor protection levy",
-     "0.0002% of the value",
+     "0.000345% of the value",
      "Both sides"
     ],
     [
@@ -55,29 +55,29 @@
    "file": "data/jse/jse-trading-cost-schedule__why-trade-size-dominates.csv",
    "columns": [
     "Trade value",
-    "Typical total cost",
+    "Cost of the purchase",
     "Round trip breakeven"
    ],
    "rows": [
     [
      "R2,000",
-     "Around 4% to 5%",
-     "Roughly 9%"
+     "4.6%",
+     "9.0%"
     ],
     [
      "R10,000",
-     "Around 1.2%",
-     "Roughly 2.4%"
+     "1.1%",
+     "2.0%"
     ],
     [
      "R50,000",
-     "Around 0.85%",
-     "Roughly 1.7%"
+     "0.8%",
+     "1.4%"
     ],
     [
      "R250,000",
-     "Around 0.8%",
-     "Roughly 1.6%"
+     "0.8%",
+     "1.4%"
     ]
    ]
   },
@@ -94,37 +94,37 @@
    "rows": [
     [
      "R2,000",
-     "R98",
-     "R85",
-     "R183",
-     "9.2%"
+     "R93",
+     "R88",
+     "R180",
+     "9.0%"
     ],
     [
      "R5,000",
-     "R110",
-     "R92",
-     "R202",
-     "4.0%"
+     "R100",
+     "R88",
+     "R188",
+     "3.8%"
     ],
     [
      "R10,000",
-     "R145",
-     "R110",
-     "R255",
-     "2.6%"
+     "R113",
+     "R88",
+     "R201",
+     "2.0%"
     ],
     [
      "R50,000",
-     "R429",
-     "R304",
-     "R733",
-     "1.5%"
+     "R420",
+     "R295",
+     "R715",
+     "1.4%"
     ],
     [
      "R250,000",
-     "R2,000",
-     "R1,380",
-     "R3,380",
+     "R2,081",
+     "R1,456",
+     "R3,536",
      "1.4%"
     ]
    ]

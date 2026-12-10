@@ -1,7 +1,7 @@
 {
  "dataset": "most-actively-traded-jse-shares",
- "title": "Most Actively Traded JSE Shares",
- "description": "Which JSE shares trade the most, what liquidity does to the spread you actually pay, and how to read volume before taking a position.",
+ "title": "JSE Share Liquidity and Trading Volume",
+ "description": "Which kinds of JSE shares carry the most trading volume, what liquidity does to the spread you actually pay, and how to read volume before taking a position.",
  "source_page": "https://www.tradeanswers.co.za/most-actively-traded-jse-shares.html",
  "csv": "https://www.tradeanswers.co.za/data/most-actively-traded-jse-shares.csv",
  "figures_current_at": "2026-11-19",

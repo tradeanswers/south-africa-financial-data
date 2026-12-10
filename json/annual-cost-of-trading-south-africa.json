@@ -1,7 +1,7 @@
 {
  "dataset": "annual-cost-of-trading-south-africa",
  "title": "The Annual Cost of Trading in South Africa: 2026 Study",
- "description": "What a year of trading really costs six typical South Africans: spreads, financing, JSE brokerage and transfer fees, in rand and as a share of the account.",
+ "description": "What a year of trading costs six hypothetical South African trader and investor profiles: spreads, financing, JSE brokerage and transfer fees, in rand.",
  "source_page": "https://www.tradeanswers.co.za/annual-cost-of-trading-south-africa.html",
  "csv": "https://www.tradeanswers.co.za/data/annual-cost-of-trading-south-africa.csv",
  "figures_current_at": "2026-11-02",
@@ -54,9 +54,9 @@
      "Monthly JSE share buyer",
      "R2,000 of JSE shares bought every month on a 0.5% brokerage, R70 minimum",
      "R24,000",
-     "R1,176",
-     "4.9%",
-     "R98 per purchase: minimum brokerage, STT, Strate and VAT"
+     "R1,113",
+     "4.6%",
+     "R93 per purchase: minimum brokerage, STT, Strate and VAT"
     ],
     [
      "Offshore investor, major bank",
@@ -181,8 +181,18 @@
      "Roughly the US rate plus a broker mark-up"
     ],
     [
+     "Gold contract size",
+     "100 ounces per standard lot, so 0.02 lot is 2 ounces",
+     "The usual CFD contract size; check your broker's contract specification"
+    ],
+    [
+     "Financing day count",
+     "Charged per night held, on a 365-day year",
+     "Gold financing: 2 ounces × $4,300 × R16.50 × 6% × 400 nights ÷ 365 = R9,330"
+    ],
+    [
      "JSE purchase cost",
-     "R98 on R2,000",
+     "R93 on R2,000",
      "From the JSE Trading Cost Schedule on this site"
     ],
     [

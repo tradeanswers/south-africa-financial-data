@@ -34,7 +34,7 @@
   "FSCA",
   "exchange control"
  ],
- "x-figures-latest": "2026-12-06",
+ "x-figures-latest": "2026-12-09",
  "resources": [
   {
    "name": "bracket-creep-south-africa-extra-tax-from-the-2025-26-freeze-taxpayers-under-65",
@@ -317,9 +317,9 @@
    }
   },
   {
-   "name": "capital-gains-tax-rates-and-exclusions-tax-on-a-gain-individual-after-the-annual-exclusion",
-   "path": "data/tax/capital-gains-tax-rates-and-exclusions__tax-on-a-gain-individual-after-the-annual-exclusion.csv",
-   "title": "Capital Gains Tax Rates and Exclusions: Tax on a gain, individual, after the annual exclusion",
+   "name": "capital-gains-tax-rates-and-exclusions-tax-on-a-gain-individual-after-the-r50-000-annual-exclusion-2026-27",
+   "path": "data/tax/capital-gains-tax-rates-and-exclusions__tax-on-a-gain-individual-after-the-r50-000-annual-exclusion-2026-27.csv",
+   "title": "Capital Gains Tax Rates and Exclusions: Tax on a gain, individual, after the R50,000 annual exclusion (2026/27)",
    "description": "Capital gains tax in South Africa: inclusion rates, the annual exclusion and other exclusions, with the tax on common gains worked out for 2026/27.",
    "format": "csv",
    "mediatype": "text/csv",
@@ -1232,9 +1232,9 @@
    }
   },
   {
-   "name": "exchange-control-allowances-how-the-single-discretionary-allowance-has-moved",
-   "path": "data/regulation/exchange-control-allowances__how-the-single-discretionary-allowance-has-moved.csv",
-   "title": "Exchange Control Allowances: How the single discretionary allowance has moved",
+   "name": "exchange-control-allowances-the-offshore-allowances-over-time",
+   "path": "data/regulation/exchange-control-allowances__the-offshore-allowances-over-time.csv",
+   "title": "Exchange Control Allowances: The offshore allowances over time",
    "description": "South African exchange control allowances, the R2 million single discretionary allowance and foreign investment allowance, and how an offshore transfer works.",
    "format": "csv",
    "mediatype": "text/csv",
@@ -1250,15 +1250,23 @@
    "schema": {
     "fields": [
      {
-      "name": "From",
+      "name": "Period",
       "type": "string"
      },
      {
-      "name": "SDA limit",
+      "name": "Single discretionary (SDA)",
       "type": "string"
      },
      {
-      "name": "FIA limit",
+      "name": "Foreign investment (FIA)",
+      "type": "string"
+     },
+     {
+      "name": "Combined",
+      "type": "string"
+     },
+     {
+      "name": "What changed",
       "type": "string"
      }
     ]
@@ -1298,9 +1306,9 @@
    }
   },
   {
-   "name": "exchange-control-allowances-the-offshore-allowances-over-time",
-   "path": "data/regulation/exchange-control-allowances__the-offshore-allowances-over-time.csv",
-   "title": "Exchange Control Allowances: The offshore allowances over time",
+   "name": "exchange-control-allowances-what-each-amount-requires",
+   "path": "data/regulation/exchange-control-allowances__what-each-amount-requires.csv",
+   "title": "Exchange Control Allowances: What each amount requires",
    "description": "South African exchange control allowances, the R2 million single discretionary allowance and foreign investment allowance, and how an offshore transfer works.",
    "format": "csv",
    "mediatype": "text/csv",
@@ -1316,23 +1324,110 @@
    "schema": {
     "fields": [
      {
-      "name": "From",
+      "name": "Amount in a calendar year",
       "type": "string"
      },
      {
-      "name": "Single discretionary",
+      "name": "Allowance used",
       "type": "string"
      },
      {
-      "name": "Foreign investment",
+      "name": "SARS approval",
       "type": "string"
      },
      {
-      "name": "Combined",
+      "name": "SARB approval",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "exchange-control-allowances-the-ait-application",
+   "path": "data/regulation/exchange-control-allowances__the-ait-application.csv",
+   "title": "Exchange Control Allowances: The AIT application",
+   "description": "South African exchange control allowances, the R2 million single discretionary allowance and foreign investment allowance, and how an offshore transfer works.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Exchange Control Allowances",
+     "path": "https://www.tradeanswers.co.za/exchange-control-allowances.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/exchange-control-allowances.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Step",
       "type": "string"
      },
      {
-      "name": "What changed",
+      "name": "What happens",
+      "type": "string"
+     },
+     {
+      "name": "Typical time",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "exchange-control-allowances-what-sars-asks-for",
+   "path": "data/regulation/exchange-control-allowances__what-sars-asks-for.csv",
+   "title": "Exchange Control Allowances: What SARS asks for",
+   "description": "South African exchange control allowances, the R2 million single discretionary allowance and foreign investment allowance, and how an offshore transfer works.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Exchange Control Allowances",
+     "path": "https://www.tradeanswers.co.za/exchange-control-allowances.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/exchange-control-allowances.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Document",
+      "type": "string"
+     },
+     {
+      "name": "Why",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "exchange-control-allowances-decision-path-for-a-south-african-resident-individual-2026-calendar-year",
+   "path": "data/regulation/exchange-control-allowances__decision-path-for-a-south-african-resident-individual-2026-calendar-year.csv",
+   "title": "Exchange Control Allowances: Decision path for a South African resident individual, 2026 calendar year",
+   "description": "South African exchange control allowances, the R2 million single discretionary allowance and foreign investment allowance, and how an offshore transfer works.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Exchange Control Allowances",
+     "path": "https://www.tradeanswers.co.za/exchange-control-allowances.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/exchange-control-allowances.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Amount in the calendar year",
+      "type": "string"
+     },
+     {
+      "name": "What you need",
       "type": "string"
      }
     ]
@@ -3084,6 +3179,101 @@
    }
   },
   {
+   "name": "most-actively-traded-jse-shares-where-the-volume-sits",
+   "path": "data/jse/most-actively-traded-jse-shares__where-the-volume-sits.csv",
+   "title": "JSE Share Liquidity and Trading Volume: Where the volume sits",
+   "description": "Which kinds of JSE shares carry the most trading volume, what liquidity does to the spread you actually pay, and how to read volume before taking a position.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "JSE Share Liquidity and Trading Volume",
+     "path": "https://www.tradeanswers.co.za/most-actively-traded-jse-shares.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/most-actively-traded-jse-shares.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Group",
+      "type": "string"
+     },
+     {
+      "name": "Typical characteristics",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "most-actively-traded-jse-shares-what-liquidity-costs-you",
+   "path": "data/jse/most-actively-traded-jse-shares__what-liquidity-costs-you.csv",
+   "title": "JSE Share Liquidity and Trading Volume: What liquidity costs you",
+   "description": "Which kinds of JSE shares carry the most trading volume, what liquidity does to the spread you actually pay, and how to read volume before taking a position.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "JSE Share Liquidity and Trading Volume",
+     "path": "https://www.tradeanswers.co.za/most-actively-traded-jse-shares.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/most-actively-traded-jse-shares.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Liquidity",
+      "type": "string"
+     },
+     {
+      "name": "Typical spread",
+      "type": "string"
+     },
+     {
+      "name": "Practical effect",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "most-actively-traded-jse-shares-what-a-spread-costs-on-a-r100-000-round-trip",
+   "path": "data/jse/most-actively-traded-jse-shares__what-a-spread-costs-on-a-r100-000-round-trip.csv",
+   "title": "JSE Share Liquidity and Trading Volume: What a spread costs on a R100,000 round trip",
+   "description": "Which kinds of JSE shares carry the most trading volume, what liquidity does to the spread you actually pay, and how to read volume before taking a position.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "JSE Share Liquidity and Trading Volume",
+     "path": "https://www.tradeanswers.co.za/most-actively-traded-jse-shares.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/most-actively-traded-jse-shares.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Spread",
+      "type": "string"
+     },
+     {
+      "name": "Typical share",
+      "type": "string"
+     },
+     {
+      "name": "Round trip cost",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "jse-trading-cost-schedule-what-a-trade-costs",
    "path": "data/jse/jse-trading-cost-schedule__what-a-trade-costs.csv",
    "title": "JSE Trading Cost Schedule: What a trade costs",
@@ -3139,7 +3329,7 @@
       "type": "string"
      },
      {
-      "name": "Typical total cost",
+      "name": "Cost of the purchase",
       "type": "string"
      },
      {
@@ -3387,101 +3577,6 @@
      },
      {
       "name": "Percentage of margin",
-      "type": "string"
-     }
-    ]
-   }
-  },
-  {
-   "name": "most-actively-traded-jse-shares-where-the-volume-sits",
-   "path": "data/jse/most-actively-traded-jse-shares__where-the-volume-sits.csv",
-   "title": "Most Actively Traded JSE Shares: Where the volume sits",
-   "description": "Which JSE shares trade the most, what liquidity does to the spread you actually pay, and how to read volume before taking a position.",
-   "format": "csv",
-   "mediatype": "text/csv",
-   "encoding": "utf-8",
-   "sources": [
-    {
-     "title": "Most Actively Traded JSE Shares",
-     "path": "https://www.tradeanswers.co.za/most-actively-traded-jse-shares.html"
-    }
-   ],
-   "x-figures-current-at": "2026-11-19",
-   "x-api-url": "https://www.tradeanswers.co.za/api/v1/most-actively-traded-jse-shares.json",
-   "schema": {
-    "fields": [
-     {
-      "name": "Group",
-      "type": "string"
-     },
-     {
-      "name": "Typical characteristics",
-      "type": "string"
-     }
-    ]
-   }
-  },
-  {
-   "name": "most-actively-traded-jse-shares-what-liquidity-costs-you",
-   "path": "data/jse/most-actively-traded-jse-shares__what-liquidity-costs-you.csv",
-   "title": "Most Actively Traded JSE Shares: What liquidity costs you",
-   "description": "Which JSE shares trade the most, what liquidity does to the spread you actually pay, and how to read volume before taking a position.",
-   "format": "csv",
-   "mediatype": "text/csv",
-   "encoding": "utf-8",
-   "sources": [
-    {
-     "title": "Most Actively Traded JSE Shares",
-     "path": "https://www.tradeanswers.co.za/most-actively-traded-jse-shares.html"
-    }
-   ],
-   "x-figures-current-at": "2026-11-19",
-   "x-api-url": "https://www.tradeanswers.co.za/api/v1/most-actively-traded-jse-shares.json",
-   "schema": {
-    "fields": [
-     {
-      "name": "Liquidity",
-      "type": "string"
-     },
-     {
-      "name": "Typical spread",
-      "type": "string"
-     },
-     {
-      "name": "Practical effect",
-      "type": "string"
-     }
-    ]
-   }
-  },
-  {
-   "name": "most-actively-traded-jse-shares-what-a-spread-costs-on-a-r100-000-round-trip",
-   "path": "data/jse/most-actively-traded-jse-shares__what-a-spread-costs-on-a-r100-000-round-trip.csv",
-   "title": "Most Actively Traded JSE Shares: What a spread costs on a R100,000 round trip",
-   "description": "Which JSE shares trade the most, what liquidity does to the spread you actually pay, and how to read volume before taking a position.",
-   "format": "csv",
-   "mediatype": "text/csv",
-   "encoding": "utf-8",
-   "sources": [
-    {
-     "title": "Most Actively Traded JSE Shares",
-     "path": "https://www.tradeanswers.co.za/most-actively-traded-jse-shares.html"
-    }
-   ],
-   "x-figures-current-at": "2026-11-19",
-   "x-api-url": "https://www.tradeanswers.co.za/api/v1/most-actively-traded-jse-shares.json",
-   "schema": {
-    "fields": [
-     {
-      "name": "Spread",
-      "type": "string"
-     },
-     {
-      "name": "Typical share",
-      "type": "string"
-     },
-     {
-      "name": "Round trip cost",
       "type": "string"
      }
     ]
@@ -4391,6 +4486,35 @@
    }
   },
   {
+   "name": "retirement-lump-sum-tax-tables-which-earlier-lump-sums-count-towards-the-tables",
+   "path": "data/tax/retirement-lump-sum-tax-tables__which-earlier-lump-sums-count-towards-the-tables.csv",
+   "title": "Retirement Lump Sum Tax Tables: Which earlier lump sums count towards the tables",
+   "description": "SARS retirement lump sum tax tables 2026/27: the retirement table (first R550,000 tax free), the withdrawal table (first R27,500) and tax on common amounts.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Retirement Lump Sum Tax Tables",
+     "path": "https://www.tradeanswers.co.za/retirement-lump-sum-tax-tables.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/retirement-lump-sum-tax-tables.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Earlier lump sum",
+      "type": "string"
+     },
+     {
+      "name": "Counted if received on or after",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "retirement-lump-sum-tax-tables-how-earlier-lump-sums-change-the-tax-on-a-r400-000-retirement-lump-sum",
    "path": "data/tax/retirement-lump-sum-tax-tables__how-earlier-lump-sums-change-the-tax-on-a-r400-000-retirement-lump-sum.csv",
    "title": "Retirement Lump Sum Tax Tables: How earlier lump sums change the tax on a R400,000 retirement lump sum",
@@ -4528,7 +4652,7 @@
      "path": "https://www.tradeanswers.co.za/sarb-foreign-exchange-reserves.html"
     }
    ],
-   "x-figures-current-at": "2026-11-16",
+   "x-figures-current-at": "2026-12-09",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/sarb-foreign-exchange-reserves.json",
    "schema": {
     "fields": [
@@ -4561,7 +4685,7 @@
      "path": "https://www.tradeanswers.co.za/sarb-foreign-exchange-reserves.html"
     }
    ],
-   "x-figures-current-at": "2026-11-16",
+   "x-figures-current-at": "2026-12-09",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/sarb-foreign-exchange-reserves.json",
    "schema": {
     "fields": [
@@ -4590,7 +4714,7 @@
      "path": "https://www.tradeanswers.co.za/sarb-foreign-exchange-reserves.html"
     }
    ],
-   "x-figures-current-at": "2026-11-16",
+   "x-figures-current-at": "2026-12-09",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/sarb-foreign-exchange-reserves.json",
    "schema": {
     "fields": [
@@ -4600,6 +4724,39 @@
      },
      {
       "name": "Effect",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "sarb-foreign-exchange-reserves-how-big-the-reserves-are-tradeanswers-calculation",
+   "path": "data/economy-and-rates/sarb-foreign-exchange-reserves__how-big-the-reserves-are-tradeanswers-calculation.csv",
+   "title": "SARB Foreign Exchange Reserves: How big the reserves are (TradeAnswers calculation)",
+   "description": "Gross reserves, the international liquidity position, the gold holding and why the Reserve Bank does not defend the rand, with the history behind it.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "SARB Foreign Exchange Reserves",
+     "path": "https://www.tradeanswers.co.za/sarb-foreign-exchange-reserves.html"
+    }
+   ],
+   "x-figures-current-at": "2026-12-09",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/sarb-foreign-exchange-reserves.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Measure",
+      "type": "string"
+     },
+     {
+      "name": "Working",
+      "type": "string"
+     },
+     {
+      "name": "Result",
       "type": "string"
      }
     ]
@@ -7436,7 +7593,7 @@
    "name": "annual-cost-of-trading-south-africa-annual-cost-by-trader-profile-2026",
    "path": "data/markets-and-studies/annual-cost-of-trading-south-africa__annual-cost-by-trader-profile-2026.csv",
    "title": "The Annual Cost of Trading in South Africa: 2026 Study: Annual cost by trader profile, 2026",
-   "description": "What a year of trading really costs six typical South Africans: spreads, financing, JSE brokerage and transfer fees, in rand and as a share of the account.",
+   "description": "What a year of trading costs six hypothetical South African trader and investor profiles: spreads, financing, JSE brokerage and transfer fees, in rand.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -7481,7 +7638,7 @@
    "name": "annual-cost-of-trading-south-africa-usd-zar-day-trader-annual-spread-cost-on-r50-000-at-0-1-lot",
    "path": "data/markets-and-studies/annual-cost-of-trading-south-africa__usd-zar-day-trader-annual-spread-cost-on-r50-000-at-0-1-lot.csv",
    "title": "The Annual Cost of Trading in South Africa: 2026 Study: USD/ZAR day trader: annual spread cost on R50,000 at 0.1 lot",
-   "description": "What a year of trading really costs six typical South Africans: spreads, financing, JSE brokerage and transfer fees, in rand and as a share of the account.",
+   "description": "What a year of trading costs six hypothetical South African trader and investor profiles: spreads, financing, JSE brokerage and transfer fees, in rand.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -7518,7 +7675,7 @@
    "name": "annual-cost-of-trading-south-africa-assumptions-used-in-this-study",
    "path": "data/markets-and-studies/annual-cost-of-trading-south-africa__assumptions-used-in-this-study.csv",
    "title": "The Annual Cost of Trading in South Africa: 2026 Study: Assumptions used in this study",
-   "description": "What a year of trading really costs six typical South Africans: spreads, financing, JSE brokerage and transfer fees, in rand and as a share of the account.",
+   "description": "What a year of trading costs six hypothetical South African trader and investor profiles: spreads, financing, JSE brokerage and transfer fees, in rand.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -8177,7 +8334,7 @@
    "name": "what-r10000-invested-in-2000-is-worth-today-r10-000-invested-at-the-end-of-1999",
    "path": "data/jse/what-r10000-invested-in-2000-is-worth-today__r10-000-invested-at-the-end-of-1999.csv",
    "title": "What R10,000 Invested in 2000 Is Worth Today: JSE, S&P 500, Gold and Cash in Rand: R10,000 invested at the end of 1999, valued on 30 September 2026",
-   "description": "R10,000 invested at the end of 1999 in the JSE, the S&P 500, gold, dollars or rand cash, valued in rand on 30 September 2026, before and after inflation.",
+   "description": "R10,000 invested at the end of 1999 in the JSE, S&P 500, gold, dollars or rand cash, valued in rand in September 2026: price returns before and after inflation.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -8222,7 +8379,7 @@
    "name": "what-r10000-invested-in-2000-is-worth-today-start-and-end-values-used",
    "path": "data/jse/what-r10000-invested-in-2000-is-worth-today__start-and-end-values-used.csv",
    "title": "What R10,000 Invested in 2000 Is Worth Today: JSE, S&P 500, Gold and Cash in Rand: Start and end values used",
-   "description": "R10,000 invested at the end of 1999 in the JSE, the S&P 500, gold, dollars or rand cash, valued in rand on 30 September 2026, before and after inflation.",
+   "description": "R10,000 invested at the end of 1999 in the JSE, S&P 500, gold, dollars or rand cash, valued in rand in September 2026: price returns before and after inflation.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -8259,7 +8416,7 @@
    "name": "what-r10000-invested-in-2000-is-worth-today-how-the-figures-were-calculated",
    "path": "data/jse/what-r10000-invested-in-2000-is-worth-today__how-the-figures-were-calculated.csv",
    "title": "What R10,000 Invested in 2000 Is Worth Today: JSE, S&P 500, Gold and Cash in Rand: How the figures were calculated",
-   "description": "R10,000 invested at the end of 1999 in the JSE, the S&P 500, gold, dollars or rand cash, valued in rand on 30 September 2026, before and after inflation.",
+   "description": "R10,000 invested at the end of 1999 in the JSE, S&P 500, gold, dollars or rand cash, valued in rand in September 2026: price returns before and after inflation.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",

@@ -1,7 +1,7 @@
 {
  "dataset": "what-r10000-invested-in-2000-is-worth-today",
  "title": "What R10,000 Invested in 2000 Is Worth Today: JSE, S&P 500, Gold and Cash in Rand",
- "description": "R10,000 invested at the end of 1999 in the JSE, the S&P 500, gold, dollars or rand cash, valued in rand on 30 September 2026, before and after inflation.",
+ "description": "R10,000 invested at the end of 1999 in the JSE, S&P 500, gold, dollars or rand cash, valued in rand in September 2026: price returns before and after inflation.",
  "source_page": "https://www.tradeanswers.co.za/what-r10000-invested-in-2000-is-worth-today.html",
  "csv": "https://www.tradeanswers.co.za/data/what-r10000-invested-in-2000-is-worth-today.csv",
  "figures_current_at": "2026-11-02",

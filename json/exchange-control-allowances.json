@@ -37,7 +37,7 @@
      "SARS approval for international transfer"
     ],
     [
-     "Above R10 million",
+     "Above R12 million in total",
      "By application",
      "Resident, subject to approval",
      "SARB via an authorised dealer"
@@ -59,7 +59,7 @@
    ],
    "rows": [
     [
-     "Funding an offshore trading account trading account",
+     "Funding an offshore trading account",
      "Yes"
     ],
     [
@@ -81,33 +81,64 @@
    ]
   },
   {
-   "title": "How the single discretionary allowance has moved",
-   "file": "data/regulation/exchange-control-allowances__how-the-single-discretionary-allowance-has-moved.csv",
+   "title": "The offshore allowances over time",
+   "file": "data/regulation/exchange-control-allowances__the-offshore-allowances-over-time.csv",
    "columns": [
-    "From",
-    "SDA limit",
-    "FIA limit"
+    "Period",
+    "Single discretionary (SDA)",
+    "Foreign investment (FIA)",
+    "Combined",
+    "What changed"
    ],
    "rows": [
     [
      2026,
      "R2,000,000",
-     "R10,000,000"
+     "R10,000,000",
+     "R12,000,000",
+     "SDA doubled from R1 million (Budget, February 2026)"
     ],
     [
-     "2015 to 2025",
+     "April 2015 to 2025",
      "R1,000,000",
-     "R10,000,000"
+     "R10,000,000",
+     "R11,000,000",
+     "FIA raised from R4 million from 1 April 2015"
     ],
     [
-     "2010 to 2014",
+     "October 2010 to March 2015",
      "R1,000,000",
-     "R4,000,000"
+     "R4,000,000",
+     "R5,000,000",
+     "SDA raised from R750,000; the R4 million FIA became an annual limit"
     ],
     [
-     "Before 2010",
+     "October 2009 to October 2010",
      "R750,000",
-     "R4,000,000"
+     "R4,000,000",
+     "R4,750,000",
+     "SDA raised from R500,000; FIA raised from R2 million to R4 million, then a lifetime limit"
+    ],
+    [
+     "2008 to October 2009",
+     "R500,000",
+     "R2,000,000",
+     "R2,500,000",
+     "SDA introduced, replacing separate travel, gift and other allowances"
+    ],
+    [
+     "February 2006 to 2007",
+     "—",
+     "R2,000,000",
+     "—",
+     "FIA raised from R750,000; no SDA yet"
+    ],
+    [
+     "Before February 2006",
+     "—",
+     "R750,000",
+     "—",
+     "No SDA yet"
     ]
    ]
   },
@@ -143,64 +174,131 @@
    ]
   },
   {
-   "title": "The offshore allowances over time",
-   "file": "data/regulation/exchange-control-allowances__the-offshore-allowances-over-time.csv",
+   "title": "What each amount requires",
+   "file": "data/regulation/exchange-control-allowances__what-each-amount-requires.csv",
    "columns": [
-    "From",
-    "Single discretionary",
-    "Foreign investment",
-    "Combined",
-    "What changed"
+    "Amount in a calendar year",
+    "Allowance used",
+    "SARS approval",
+    "SARB approval"
    ],
    "rows": [
     [
-     2026,
-     "R2,000,000",
-     "R10,000,000",
-     "R12,000,000",
-     "SDA doubled"
+     "Up to R2,000,000",
+     "Single discretionary allowance",
+     "None",
+     "None"
     ],
     [
-     "2015 to 2025",
-     "R1,000,000",
-     "R10,000,000",
-     "R11,000,000",
-     "FIA raised to R10m in 2015"
+     "R2,000,001 to R12,000,000",
+     "Foreign investment allowance",
+     "AIT TCS PIN required",
+     "None"
     ],
     [
-     2014,
-     "R1,000,000",
-     "R4,000,000",
-     "R5,000,000",
-     "SDA raised from R750,000"
+     "Above R12,000,000",
+     "Special allowance",
+     "AIT TCS PIN required",
+     "FinSurv approval"
     ],
     [
-     "2010 to 2013",
-     "R750,000",
-     "R4,000,000",
-     "R4,750,000",
-     "FIA raised to R4m in 2010"
+     "Non-resident, SA source funds",
+     "Not an allowance",
+     "AIT TCS PIN required",
+     "Case by case"
+    ]
+   ]
+  },
+  {
+   "title": "The AIT application",
+   "file": "data/regulation/exchange-control-allowances__the-ait-application.csv",
+   "columns": [
+    "Step",
+    "What happens",
+    "Typical time"
+   ],
+   "rows": [
+    [
+     "Apply on eFiling",
+     "TCR01 form under Tax Status, Approval International Transfer",
+     "Same day"
     ],
     [
-     "2008 to 2009",
-     "R500,000",
-     "R2,000,000",
-     "R2,500,000",
-     "Both raised"
+     "Submit supporting documents",
+     "Source of funds and asset statements",
+     "Same day"
     ],
     [
-     "2006 to 2007",
-     "R160,000",
-     "R2,000,000",
-     "R2,160,000",
-     "FIA raised to R2m"
+     "SARS assessment",
+     "Compliance and source of funds checked",
+     "Up to 5 business days if straightforward"
     ],
     [
-     "Before 2006",
-     "R160,000",
-     "R750,000",
-     "R910,000",
-     "The older regime"
+     "TCS PIN issued",
+     "A PIN valid for one year",
+     "On approval"
+    ],
+    [
+     "Bank verifies the PIN",
+     "The authorised dealer checks it with SARS directly",
+     "Same day"
+    ],
+    [
+     "Funds released",
+     "The transfer is processed",
+     "1 to 3 business days"
+    ]
+   ]
+  },
+  {
+   "title": "What SARS asks for",
+   "file": "data/regulation/exchange-control-allowances__what-sars-asks-for.csv",
+   "columns": [
+    "Document",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Statement of assets and liabilities, three years",
+     "At cost, local and foreign"
+    ],
+    [
+     "Source of the funds",
+     "Sale agreement, payslips, statements, inheritance documents"
+    ],
+    [
+     "Proof of tax residency status",
+     "Resident or ceased, which changes the route"
+    ],
+    [
+     "Outstanding returns filed",
+     "No PIN is issued while returns are outstanding"
+    ],
+    [
+     "Bank details for the transfer",
+     "The receiving account abroad"
+    ]
+   ]
+  },
+  {
+   "title": "Decision path for a South African resident individual, 2026 calendar year",
+   "file": "data/regulation/exchange-control-allowances__decision-path-for-a-south-african-resident-individual-2026-calendar-year.csv",
+   "columns": [
+    "Amount in the calendar year",
+    "What you need"
+   ],
+   "rows": [
+    [
+     "Up to R2 million",
+     "The single discretionary allowance: your ID and the bank’s forms, no SARS approval."
+    ],
+    [
+     "Above R2 million, up to a further R10 million",
+     "The foreign investment allowance: approval from SARS for the amount (AIT), with the source of the money explained, before the bank releases it."
+    ],
+    [
+     "Above R12 million in total",
+     "An application to the SARB’s Financial Surveillance department through your bank, as well as SARS approval."
     ]
    ]
   }

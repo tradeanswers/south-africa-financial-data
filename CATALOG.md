@@ -1,6 +1,6 @@
 # Catalogue
 
-76 datasets, 244 tables. Every table links to the TradeAnswers page that explains it, lists its sources and shows the date its figures were last checked. The same data is served as JSON by the [Open Data API](https://www.tradeanswers.co.za/open-data-api.html).
+76 datasets, 249 tables. Every table links to the TradeAnswers page that explains it, lists its sources and shows the date its figures were last checked. The same data is served as JSON by the [Open Data API](https://www.tradeanswers.co.za/open-data-api.html).
 
 - [Banking and payments](#banking-and-payments) (10 datasets)
 - [Economy and rates](#economy-and-rates) (12 datasets)
@@ -150,13 +150,14 @@ Figures last checked: 2026-11-19 · JSON: [`json/rand-exchange-rate-history.json
 
 Gross reserves, the international liquidity position, the gold holding and why the Reserve Bank does not defend the rand, with the history behind it.
 
-Figures last checked: 2026-11-16 · JSON: [`json/sarb-foreign-exchange-reserves.json`](json/sarb-foreign-exchange-reserves.json) · API: `https://www.tradeanswers.co.za/api/v1/sarb-foreign-exchange-reserves.json`
+Figures last checked: 2026-12-09 · JSON: [`json/sarb-foreign-exchange-reserves.json`](json/sarb-foreign-exchange-reserves.json) · API: `https://www.tradeanswers.co.za/api/v1/sarb-foreign-exchange-reserves.json`
 
 | File | Table | Rows |
 |---|---|---|
 | [`sarb-foreign-exchange-reserves__the-reserve-position.csv`](data/economy-and-rates/sarb-foreign-exchange-reserves__the-reserve-position.csv) | The reserve position | 4 |
 | [`sarb-foreign-exchange-reserves__why-the-bank-does-not-intervene.csv`](data/economy-and-rates/sarb-foreign-exchange-reserves__why-the-bank-does-not-intervene.csv) | Why the Bank does not intervene | 5 |
 | [`sarb-foreign-exchange-reserves__what-moves-the-reserves.csv`](data/economy-and-rates/sarb-foreign-exchange-reserves__what-moves-the-reserves.csv) | What moves the reserves | 5 |
+| [`sarb-foreign-exchange-reserves__how-big-the-reserves-are-tradeanswers-calculation.csv`](data/economy-and-rates/sarb-foreign-exchange-reserves__how-big-the-reserves-are-tradeanswers-calculation.csv) | How big the reserves are (TradeAnswers calculation) | 4 |
 
 ### [SARB MPC Meeting Dates and Calendar](https://www.tradeanswers.co.za/sarb-mpc-meeting-calendar.html)
 
@@ -375,6 +376,18 @@ Figures last checked: 2026-11-19 · JSON: [`json/jse-settlement-cycle.json`](jso
 | [`jse-settlement-cycle__what-the-gap-affects.csv`](data/jse/jse-settlement-cycle__what-the-gap-affects.csv) | What the gap affects | 4 |
 | [`jse-settlement-cycle__trade-on-a-monday-with-no-holidays.csv`](data/jse/jse-settlement-cycle__trade-on-a-monday-with-no-holidays.csv) | Trade on a Monday, with no holidays | 5 |
 
+### [JSE Share Liquidity and Trading Volume](https://www.tradeanswers.co.za/most-actively-traded-jse-shares.html)
+
+Which kinds of JSE shares carry the most trading volume, what liquidity does to the spread you actually pay, and how to read volume before taking a position.
+
+Figures last checked: 2026-11-19 · JSON: [`json/most-actively-traded-jse-shares.json`](json/most-actively-traded-jse-shares.json) · API: `https://www.tradeanswers.co.za/api/v1/most-actively-traded-jse-shares.json`
+
+| File | Table | Rows |
+|---|---|---|
+| [`most-actively-traded-jse-shares__where-the-volume-sits.csv`](data/jse/most-actively-traded-jse-shares__where-the-volume-sits.csv) | Where the volume sits | 6 |
+| [`most-actively-traded-jse-shares__what-liquidity-costs-you.csv`](data/jse/most-actively-traded-jse-shares__what-liquidity-costs-you.csv) | What liquidity costs you | 4 |
+| [`most-actively-traded-jse-shares__what-a-spread-costs-on-a-r100-000-round-trip.csv`](data/jse/most-actively-traded-jse-shares__what-a-spread-costs-on-a-r100-000-round-trip.csv) | What a spread costs on a R100,000 round trip | 5 |
+
 ### [JSE Trading Cost Schedule](https://www.tradeanswers.co.za/jse-trading-cost-schedule.html)
 
 Every cost on a JSE share trade, which side pays it, and how far a round trip has to move before it breaks even after brokerage, STT and fees.
@@ -399,21 +412,9 @@ Figures last checked: 2026-11-19 · JSON: [`json/jse-trading-hours-and-holidays.
 | [`jse-trading-hours-and-holidays__south-african-public-holidays.csv`](data/jse/jse-trading-hours-and-holidays__south-african-public-holidays.csv) | South African public holidays | 12 |
 | [`jse-trading-hours-and-holidays__the-jse-against-the-other-sessions-south-african-time.csv`](data/jse/jse-trading-hours-and-holidays__the-jse-against-the-other-sessions-south-african-time.csv) | The JSE against the other sessions, South African time | 5 |
 
-### [Most Actively Traded JSE Shares](https://www.tradeanswers.co.za/most-actively-traded-jse-shares.html)
-
-Which JSE shares trade the most, what liquidity does to the spread you actually pay, and how to read volume before taking a position.
-
-Figures last checked: 2026-11-19 · JSON: [`json/most-actively-traded-jse-shares.json`](json/most-actively-traded-jse-shares.json) · API: `https://www.tradeanswers.co.za/api/v1/most-actively-traded-jse-shares.json`
-
-| File | Table | Rows |
-|---|---|---|
-| [`most-actively-traded-jse-shares__where-the-volume-sits.csv`](data/jse/most-actively-traded-jse-shares__where-the-volume-sits.csv) | Where the volume sits | 6 |
-| [`most-actively-traded-jse-shares__what-liquidity-costs-you.csv`](data/jse/most-actively-traded-jse-shares__what-liquidity-costs-you.csv) | What liquidity costs you | 4 |
-| [`most-actively-traded-jse-shares__what-a-spread-costs-on-a-r100-000-round-trip.csv`](data/jse/most-actively-traded-jse-shares__what-a-spread-costs-on-a-r100-000-round-trip.csv) | What a spread costs on a R100,000 round trip | 5 |
-
 ### [What R10,000 Invested in 2000 Is Worth Today: JSE, S&P 500, Gold and Cash in Rand](https://www.tradeanswers.co.za/what-r10000-invested-in-2000-is-worth-today.html)
 
-R10,000 invested at the end of 1999 in the JSE, the S&P 500, gold, dollars or rand cash, valued in rand on 30 September 2026, before and after inflation.
+R10,000 invested at the end of 1999 in the JSE, S&P 500, gold, dollars or rand cash, valued in rand in September 2026: price returns before and after inflation.
 
 Figures last checked: 2026-11-02 · JSON: [`json/what-r10000-invested-in-2000-is-worth-today.json`](json/what-r10000-invested-in-2000-is-worth-today.json) · API: `https://www.tradeanswers.co.za/api/v1/what-r10000-invested-in-2000-is-worth-today.json`
 
@@ -462,7 +463,7 @@ Figures last checked: 2026-11-17 · JSON: [`json/how-many-cfd-traders-lose-money
 
 ### [The Annual Cost of Trading in South Africa: 2026 Study](https://www.tradeanswers.co.za/annual-cost-of-trading-south-africa.html)
 
-What a year of trading really costs six typical South Africans: spreads, financing, JSE brokerage and transfer fees, in rand and as a share of the account.
+What a year of trading costs six hypothetical South African trader and investor profiles: spreads, financing, JSE brokerage and transfer fees, in rand.
 
 Figures last checked: 2026-11-02 · JSON: [`json/annual-cost-of-trading-south-africa.json`](json/annual-cost-of-trading-south-africa.json) · API: `https://www.tradeanswers.co.za/api/v1/annual-cost-of-trading-south-africa.json`
 
@@ -470,7 +471,7 @@ Figures last checked: 2026-11-02 · JSON: [`json/annual-cost-of-trading-south-af
 |---|---|---|
 | [`annual-cost-of-trading-south-africa__annual-cost-by-trader-profile-2026.csv`](data/markets-and-studies/annual-cost-of-trading-south-africa__annual-cost-by-trader-profile-2026.csv) | Annual cost by trader profile, 2026 | 6 |
 | [`annual-cost-of-trading-south-africa__usd-zar-day-trader-annual-spread-cost-on-r50-000-at-0-1-lot.csv`](data/markets-and-studies/annual-cost-of-trading-south-africa__usd-zar-day-trader-annual-spread-cost-on-r50-000-at-0-1-lot.csv) | USD/ZAR day trader: annual spread cost on R50,000 at 0.1 lot | 8 |
-| [`annual-cost-of-trading-south-africa__assumptions-used-in-this-study.csv`](data/markets-and-studies/annual-cost-of-trading-south-africa__assumptions-used-in-this-study.csv) | Assumptions used in this study | 9 |
+| [`annual-cost-of-trading-south-africa__assumptions-used-in-this-study.csv`](data/markets-and-studies/annual-cost-of-trading-south-africa__assumptions-used-in-this-study.csv) | Assumptions used in this study | 11 |
 
 ## Other
 
@@ -530,9 +531,12 @@ Figures last checked: 2026-11-19 · JSON: [`json/exchange-control-allowances.jso
 |---|---|---|
 | [`exchange-control-allowances__the-two-allowances.csv`](data/regulation/exchange-control-allowances__the-two-allowances.csv) | The two allowances | 4 |
 | [`exchange-control-allowances__what-the-single-discretionary-allowance-covers.csv`](data/regulation/exchange-control-allowances__what-the-single-discretionary-allowance-covers.csv) | What the single discretionary allowance covers | 5 |
-| [`exchange-control-allowances__how-the-single-discretionary-allowance-has-moved.csv`](data/regulation/exchange-control-allowances__how-the-single-discretionary-allowance-has-moved.csv) | How the single discretionary allowance has moved | 4 |
-| [`exchange-control-allowances__what-each-allowance-needs.csv`](data/regulation/exchange-control-allowances__what-each-allowance-needs.csv) | What each allowance needs | 4 |
 | [`exchange-control-allowances__the-offshore-allowances-over-time.csv`](data/regulation/exchange-control-allowances__the-offshore-allowances-over-time.csv) | The offshore allowances over time | 7 |
+| [`exchange-control-allowances__what-each-allowance-needs.csv`](data/regulation/exchange-control-allowances__what-each-allowance-needs.csv) | What each allowance needs | 4 |
+| [`exchange-control-allowances__what-each-amount-requires.csv`](data/regulation/exchange-control-allowances__what-each-amount-requires.csv) | What each amount requires | 4 |
+| [`exchange-control-allowances__the-ait-application.csv`](data/regulation/exchange-control-allowances__the-ait-application.csv) | The AIT application | 6 |
+| [`exchange-control-allowances__what-sars-asks-for.csv`](data/regulation/exchange-control-allowances__what-sars-asks-for.csv) | What SARS asks for | 5 |
+| [`exchange-control-allowances__decision-path-for-a-south-african-resident-individual-2026-calendar-year.csv`](data/regulation/exchange-control-allowances__decision-path-for-a-south-african-resident-individual-2026-calendar-year.csv) | Decision path for a South African resident individual, 2026 calendar year | 3 |
 
 ### [FICA Requirements Reference](https://www.tradeanswers.co.za/fica-requirements-reference.html)
 
@@ -702,7 +706,7 @@ Figures last checked: 2026-11-19 · JSON: [`json/capital-gains-tax-rates-and-exc
 |---|---|---|
 | [`capital-gains-tax-rates-and-exclusions__inclusion-rates-and-the-effective-maximum.csv`](data/tax/capital-gains-tax-rates-and-exclusions__inclusion-rates-and-the-effective-maximum.csv) | Inclusion rates and the effective maximum | 4 |
 | [`capital-gains-tax-rates-and-exclusions__exclusions.csv`](data/tax/capital-gains-tax-rates-and-exclusions__exclusions.csv) | Exclusions | 5 |
-| [`capital-gains-tax-rates-and-exclusions__tax-on-a-gain-individual-after-the-annual-exclusion.csv`](data/tax/capital-gains-tax-rates-and-exclusions__tax-on-a-gain-individual-after-the-annual-exclusion.csv) | Tax on a gain, individual, after the annual exclusion | 4 |
+| [`capital-gains-tax-rates-and-exclusions__tax-on-a-gain-individual-after-the-r50-000-annual-exclusion-2026-27.csv`](data/tax/capital-gains-tax-rates-and-exclusions__tax-on-a-gain-individual-after-the-r50-000-annual-exclusion-2026-27.csv) | Tax on a gain, individual, after the R50,000 annual exclusion (2026/27) | 4 |
 | [`capital-gains-tax-rates-and-exclusions__inclusion-rates-and-exclusions-across-recent-years.csv`](data/tax/capital-gains-tax-rates-and-exclusions__inclusion-rates-and-exclusions-across-recent-years.csv) | Inclusion rates and exclusions across recent years | 14 |
 
 ### [Company Tax Rates Reference](https://www.tradeanswers.co.za/company-tax-rates-reference.html)
@@ -814,6 +818,7 @@ Figures last checked: 2026-11-19 · JSON: [`json/retirement-lump-sum-tax-tables.
 | [`retirement-lump-sum-tax-tables__retirement-death-and-severance-table-lifetime-cumulative.csv`](data/tax/retirement-lump-sum-tax-tables__retirement-death-and-severance-table-lifetime-cumulative.csv) | Retirement, death and severance table (lifetime cumulative) | 4 |
 | [`retirement-lump-sum-tax-tables__withdrawal-table-resignation-dismissal-divorce-lifetime-cumulative.csv`](data/tax/retirement-lump-sum-tax-tables__withdrawal-table-resignation-dismissal-divorce-lifetime-cumulative.csv) | Withdrawal table: resignation, dismissal, divorce (lifetime cumulative) | 4 |
 | [`retirement-lump-sum-tax-tables__tax-on-common-amounts-first-lump-sum-ever-taken.csv`](data/tax/retirement-lump-sum-tax-tables__tax-on-common-amounts-first-lump-sum-ever-taken.csv) | Tax on common amounts, first lump sum ever taken | 16 |
+| [`retirement-lump-sum-tax-tables__which-earlier-lump-sums-count-towards-the-tables.csv`](data/tax/retirement-lump-sum-tax-tables__which-earlier-lump-sums-count-towards-the-tables.csv) | Which earlier lump sums count towards the tables | 3 |
 | [`retirement-lump-sum-tax-tables__how-earlier-lump-sums-change-the-tax-on-a-r400-000-retirement-lump-sum.csv`](data/tax/retirement-lump-sum-tax-tables__how-earlier-lump-sums-change-the-tax-on-a-r400-000-retirement-lump-sum.csv) | How earlier lump sums change the tax on a R400,000 retirement lump sum | 5 |
 
 ### [SARS Income Tax Tables](https://www.tradeanswers.co.za/sars-income-tax-tables.html)

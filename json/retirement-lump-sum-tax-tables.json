@@ -6,7 +6,7 @@
  "csv": "https://www.tradeanswers.co.za/data/retirement-lump-sum-tax-tables.csv",
  "figures_current_at": "2026-11-19",
  "figures_note": null,
- "primary_sources": "Retirement, death and severance table (lifetime cumulative): SARS: Retirement lump sum benefits, checked 2026-10-13; Withdrawal table: resignation, dismissal, divorce (lifetime cumulative): SARS: Retirement lump sum benefits, checked 2026-10-13; Tax on common amounts, first lump sum ever taken: SARS: Retirement lump sum benefits, checked 2026-10-13; How earlier lump sums change the tax on a R400,000 retirement lump sum: SARS: Retirement lump sum benefits, checked 2026-10-13",
+ "primary_sources": "Retirement, death and severance table (lifetime cumulative): SARS: Retirement lump sum benefits, checked 2026-10-13; Withdrawal table: resignation, dismissal, divorce (lifetime cumulative): SARS: Retirement lump sum benefits, checked 2026-10-13; Tax on common amounts, first lump sum ever taken: SARS: Retirement lump sum benefits, checked 2026-10-13; How earlier lump sums change the tax on a R400,000 retirement lump sum: SARS: Retirement lump sum benefits, checked 2026-10-13; Which earlier lump sums count towards the tables: SARS: Retirement lump sum benefits, checked 2026-12-07",
  "licence": "CC BY 4.0",
  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: TradeAnswers (https://www.tradeanswers.co.za/retirement-lump-sum-tax-tables.html)",
@@ -188,6 +188,28 @@
      "30.6%",
      "R1,631,700",
      "32.6%"
+    ]
+   ]
+  },
+  {
+   "title": "Which earlier lump sums count towards the tables",
+   "file": "data/tax/retirement-lump-sum-tax-tables__which-earlier-lump-sums-count-towards-the-tables.csv",
+   "columns": [
+    "Earlier lump sum",
+    "Counted if received on or after"
+   ],
+   "rows": [
+    [
+     "Retirement fund lump sum on retirement or death",
+     "1 October 2007"
+    ],
+    [
+     "Withdrawal lump sum on resignation, dismissal or divorce",
+     "1 March 2009"
+    ],
+    [
+     "Severance benefit from an employer on retrenchment",
+     "1 March 2011"
     ]
    ]
   },

@@ -87,8 +87,8 @@
    ]
   },
   {
-   "title": "Tax on a gain, individual, after the annual exclusion",
-   "file": "data/tax/capital-gains-tax-rates-and-exclusions__tax-on-a-gain-individual-after-the-annual-exclusion.csv",
+   "title": "Tax on a gain, individual, after the R50,000 annual exclusion (2026/27)",
+   "file": "data/tax/capital-gains-tax-rates-and-exclusions__tax-on-a-gain-individual-after-the-r50-000-annual-exclusion-2026-27.csv",
    "columns": [
     "Gain",
     "Included in income",
@@ -99,31 +99,31 @@
    "rows": [
     [
      "R100,000",
-     "R24,000",
-     "R6,240",
-     "R8,640",
-     "R10,800"
+     "R20,000",
+     "R5,200",
+     "R7,200",
+     "R9,000"
     ],
     [
      "R250,000",
-     "R84,000",
-     "R21,840",
-     "R30,240",
-     "R37,800"
+     "R80,000",
+     "R20,800",
+     "R28,800",
+     "R36,000"
     ],
     [
      "R500,000",
-     "R184,000",
-     "R47,840",
-     "R66,240",
-     "R82,800"
+     "R180,000",
+     "R46,800",
+     "R64,800",
+     "R81,000"
     ],
     [
      "R1,000,000",
-     "R384,000",
-     "R99,840",
-     "R138,240",
-     "R172,800"
+     "R380,000",
+     "R98,800",
+     "R136,800",
+     "R171,000"
     ]
    ]
   },

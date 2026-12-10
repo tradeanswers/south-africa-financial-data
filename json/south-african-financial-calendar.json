@@ -31,7 +31,7 @@
      "21:00",
      "US Fed",
      "US Federal Reserve rate decision (FOMC)",
-     "announced",
+     "confirmed",
      "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     ],
     [
@@ -39,7 +39,7 @@
      "10:00",
      "Stats SA",
      "CPI inflation for November 2026",
-     "announced",
+     "confirmed",
      "https://statssa.gov.za/?PPN=P0141&SCH=73994&page_id=2643"
     ],
     [
@@ -47,7 +47,7 @@
      "",
      "Holiday",
      "Public holiday, JSE closed: Day of Reconciliation",
-     "announced",
+     "confirmed",
      "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
     ],
     [
@@ -55,7 +55,7 @@
      "",
      "Holiday",
      "Public holiday, JSE closed: Christmas Day",
-     "announced",
+     "confirmed",
      "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
     ],
     [
@@ -63,7 +63,7 @@
      "",
      "Holiday",
      "Public holiday, JSE closed: New Year’s Day",
-     "announced",
+     "confirmed",
      "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
     ],
     [
@@ -71,7 +71,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "usual date",
+     "tentative (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -79,7 +79,7 @@
      "10:00",
      "Stats SA",
      "CPI inflation for December 2026",
-     "announced",
+     "confirmed",
      "https://statssa.gov.za/?PPN=P0141&SCH=73994&page_id=2643"
     ],
     [
@@ -87,7 +87,7 @@
      "",
      "Tax",
      "SARS filing deadline: provisional taxpayers and trusts",
-     "announced",
+     "confirmed",
      "https://www.sars.gov.za/types-of-tax/personal-income-tax/filing-season/"
     ],
     [
@@ -95,7 +95,7 @@
      "21:00",
      "US Fed",
      "US Federal Reserve rate decision (FOMC)",
-     "announced",
+     "confirmed",
      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
     ],
     [
@@ -103,7 +103,7 @@
      "15:00",
      "SARB",
      "SARB repo rate decision (MPC)",
-     "announced",
+     "confirmed",
      "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november"
     ],
     [
@@ -111,7 +111,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "usual date",
+     "tentative (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -119,7 +119,7 @@
      "10:00",
      "Stats SA",
      "CPI inflation for January 2027",
-     "announced",
+     "confirmed",
      "https://statssa.gov.za/?PPN=P0141&SCH=73994&page_id=2643"
     ],
     [
@@ -127,7 +127,7 @@
      "",
      "Tax",
      "Second provisional tax payment due (last business day of February)",
-     "announced",
+     "confirmed",
      "https://www.sars.gov.za/types-of-tax/provisional-tax/"
     ],
     [
@@ -135,7 +135,7 @@
      "",
      "Tax",
      "Tax year 2026/27 ends",
-     "announced",
+     "confirmed",
      "https://www.sars.gov.za/types-of-tax/provisional-tax/"
     ],
     [
@@ -143,7 +143,7 @@
      "",
      "Tax",
      "Tax year 2027/28 begins; new tax tables apply",
-     "announced",
+     "confirmed",
      "https://www.sars.gov.za/types-of-tax/provisional-tax/"
     ],
     [
@@ -151,7 +151,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "usual date",
+     "tentative (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -159,7 +159,7 @@
      "11:00",
      "Stats SA",
      "GDP for Q4 2026",
-     "announced",
+     "confirmed",
      "https://www.statssa.gov.za/publications/P0441/P04412ndQuarter2026.pdf"
     ],
     [
@@ -167,7 +167,7 @@
      "20:00",
      "US Fed",
      "US Federal Reserve rate decision (FOMC)",
-     "announced",
+     "confirmed",
      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
     ],
     [
@@ -175,7 +175,7 @@
      "15:00",
      "SARB",
      "SARB repo rate decision (MPC)",
-     "announced",
+     "confirmed",
      "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november"
     ],
     [
@@ -183,7 +183,7 @@
      "",
      "Holiday",
      "Public holiday, JSE closed: Human Rights Day (observed)",
-     "announced",
+     "confirmed",
      "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
     ],
     [
@@ -191,7 +191,7 @@
      "10:00",
      "Stats SA",
      "CPI inflation for February 2027",
-     "announced",
+     "confirmed",
      "https://statssa.gov.za/?PPN=P0141&SCH=73994&page_id=2643"
     ],
     [
@@ -199,7 +199,7 @@
      "",
      "Holiday",
      "Public holiday, JSE closed: Good Friday",
-     "announced",
+     "confirmed",
      "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
     ],
     [
@@ -207,7 +207,7 @@
      "",
      "Holiday",
      "Public holiday, JSE closed: Family Day",
-     "announced",
+     "confirmed",
      "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
     ],
     [
@@ -215,7 +215,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "usual date",
+     "tentative (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -223,7 +223,7 @@
      "",
      "Holiday",
      "Public holiday, JSE closed: Freedom Day",
-     "announced",
+     "confirmed",
      "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
     ],
     [
@@ -231,7 +231,7 @@
      "20:00",
      "US Fed",
      "US Federal Reserve rate decision (FOMC)",
-     "announced",
+     "confirmed",
      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
     ],
     [
@@ -239,7 +239,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "usual date",
+     "tentative (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -247,7 +247,7 @@
      "15:00",
      "SARB",
      "SARB repo rate decision (MPC)",
-     "announced",
+     "confirmed",
      "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november"
     ],
     [
@@ -255,7 +255,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "usual date",
+     "tentative (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -263,7 +263,7 @@
      "11:00",
      "Stats SA",
      "GDP for Q1 2027",
-     "announced",
+     "confirmed",
      "https://www.statssa.gov.za/publications/P0441/P04412ndQuarter2026.pdf"
     ],
     [
@@ -271,7 +271,7 @@
      "20:00",
      "US Fed",
      "US Federal Reserve rate decision (FOMC)",
-     "announced",
+     "confirmed",
      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
     ],
     [
@@ -279,7 +279,7 @@
      "",
      "Holiday",
      "Public holiday, JSE closed: Youth Day",
-     "announced",
+     "confirmed",
      "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
     ],
     [
@@ -287,7 +287,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "usual date",
+     "tentative (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -295,7 +295,7 @@
      "15:00",
      "SARB",
      "SARB repo rate decision (MPC)",
-     "announced",
+     "confirmed",
      "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november"
     ],
     [
@@ -303,7 +303,7 @@
      "20:00",
      "US Fed",
      "US Federal Reserve rate decision (FOMC)",
-     "announced",
+     "confirmed",
      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
     ],
     [
@@ -311,7 +311,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "usual date",
+     "tentative (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -319,7 +319,7 @@
      "",
      "Holiday",
      "Public holiday, JSE closed: National Women’s Day",
-     "announced",
+     "confirmed",
      "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
     ],
     [
@@ -327,7 +327,7 @@
      "",
      "Tax",
      "First provisional tax payment due for 2027/28",
-     "announced",
+     "confirmed",
      "https://www.sars.gov.za/types-of-tax/provisional-tax/"
     ],
     [
@@ -335,7 +335,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "usual date",
+     "tentative (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -343,7 +343,7 @@
      "20:00",
      "US Fed",
      "US Federal Reserve rate decision (FOMC)",
-     "announced",
+     "confirmed",
      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
     ],
     [
@@ -351,7 +351,7 @@
      "",
      "Holiday",
      "Public holiday, JSE closed: Heritage Day",
-     "announced",
+     "confirmed",
      "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
     ],
     [
@@ -359,7 +359,7 @@
      "15:00",
      "SARB",
      "SARB repo rate decision (MPC)",
-     "announced",
+     "confirmed",
      "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november"
     ],
     [
@@ -367,7 +367,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "usual date",
+     "tentative (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -375,7 +375,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "usual date",
+     "tentative (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -383,7 +383,7 @@
      "21:00",
      "US Fed",
      "US Federal Reserve rate decision (FOMC)",
-     "announced",
+     "confirmed",
      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
     ],
     [
@@ -391,7 +391,7 @@
      "15:00",
      "SARB",
      "SARB repo rate decision (MPC)",
-     "announced",
+     "confirmed",
      "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november"
     ],
     [
@@ -399,7 +399,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "usual date",
+     "tentative (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -407,7 +407,7 @@
      "",
      "Holiday",
      "Public holiday, JSE closed: Day of Reconciliation",
-     "announced",
+     "confirmed",
      "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
     ],
     [
@@ -415,7 +415,7 @@
      "",
      "Holiday",
      "Public holiday, JSE closed: Day of Goodwill (observed)",
-     "announced",
+     "confirmed",
      "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
     ]
    ]

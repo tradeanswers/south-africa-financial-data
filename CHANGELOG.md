@@ -2,6 +2,19 @@
 
 Data updates, newest first. Each line names the dataset and the page that explains the change. From version 1.1 this file is written automatically by the nightly sync.
 
+## 2026-12-10
+
+- Updated: [Capital Gains Tax Rates and Exclusions](https://www.tradeanswers.co.za/capital-gains-tax-rates-and-exclusions.html) (figures checked 2026-11-19)
+- Updated: [Exchange Control Allowances](https://www.tradeanswers.co.za/exchange-control-allowances.html) (figures checked 2026-11-19)
+- Updated: [How Many Retail CFD Traders Lose Money? What Brokers Disclose in 2026](https://www.tradeanswers.co.za/how-many-cfd-traders-lose-money.html) (figures checked 2026-11-17)
+- Updated: [JSE Share Liquidity and Trading Volume](https://www.tradeanswers.co.za/most-actively-traded-jse-shares.html) (figures checked 2026-11-19)
+- Updated: [JSE Trading Cost Schedule](https://www.tradeanswers.co.za/jse-trading-cost-schedule.html) (figures checked 2026-11-19)
+- Updated: [PAYE, UIF and SDL Reference](https://www.tradeanswers.co.za/paye-uif-and-sdl-reference.html) (figures checked 2026-11-19)
+- Updated: [Retirement Lump Sum Tax Tables](https://www.tradeanswers.co.za/retirement-lump-sum-tax-tables.html) (figures checked 2026-11-19)
+- Updated: [SARB Foreign Exchange Reserves](https://www.tradeanswers.co.za/sarb-foreign-exchange-reserves.html) (figures checked 2026-12-09)
+- Updated: [south-african-financial-calendar](https://www.tradeanswers.co.za/south-african-financial-calendar.html) (figures checked n/a)
+- Updated: [The Annual Cost of Trading in South Africa: 2026 Study](https://www.tradeanswers.co.za/annual-cost-of-trading-south-africa.html) (figures checked 2026-11-02)
+
 ## 2026-12-08
 
 - Added: [south-african-crypto-cost-index](https://www.tradeanswers.co.za/south-african-crypto-cost-index.html) (figures checked n/a)
