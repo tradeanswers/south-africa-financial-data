@@ -4,7 +4,7 @@
  "description": "Headline consumer price inflation in South Africa month by month, against the Reserve Bank's target, with the core measure that strips out food and fuel.",
  "source_page": "https://www.tradeanswers.co.za/south-african-inflation-cpi-history.html",
  "csv": "https://www.tradeanswers.co.za/data/south-african-inflation-cpi-history.csv",
- "figures_current_at": "2026-11-19",
+ "figures_current_at": "2026-12-15",
  "figures_note": null,
  "primary_sources": null,
  "licence": "CC BY 4.0",
@@ -22,6 +22,10 @@
     "Headline CPI, year on year"
    ],
    "rows": [
+    [
+     "November 2026",
+     "5.4%"
+    ],
     [
      "October 2026",
      "5.2%"
@@ -105,7 +109,7 @@
    "rows": [
     [
      "2026 to date",
-     "about 4.2%",
+     "about 4.3%",
      "Rising from the 2025 low"
     ],
     [
@@ -183,7 +187,7 @@
    "rows": [
     [
      2026,
-     "about 4.2% (January to October)",
+     "about 4.3% (January to November)",
      "7.25%",
      "3.05%",
      "Fuel shock from the Middle East conflict"

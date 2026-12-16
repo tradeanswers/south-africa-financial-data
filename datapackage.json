@@ -34,7 +34,7 @@
   "FSCA",
   "exchange control"
  ],
- "x-figures-latest": "2026-12-09",
+ "x-figures-latest": "2026-12-15",
  "resources": [
   {
    "name": "bracket-creep-south-africa-extra-tax-from-the-2025-26-freeze-taxpayers-under-65",
@@ -6561,7 +6561,7 @@
      "path": "https://www.tradeanswers.co.za/south-african-inflation-cpi-history.html"
     }
    ],
-   "x-figures-current-at": "2026-11-19",
+   "x-figures-current-at": "2026-12-15",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/south-african-inflation-cpi-history.json",
    "schema": {
     "fields": [
@@ -6590,7 +6590,7 @@
      "path": "https://www.tradeanswers.co.za/south-african-inflation-cpi-history.html"
     }
    ],
-   "x-figures-current-at": "2026-11-19",
+   "x-figures-current-at": "2026-12-15",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/south-african-inflation-cpi-history.json",
    "schema": {
     "fields": [
@@ -6619,7 +6619,7 @@
      "path": "https://www.tradeanswers.co.za/south-african-inflation-cpi-history.html"
     }
    ],
-   "x-figures-current-at": "2026-11-19",
+   "x-figures-current-at": "2026-12-15",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/south-african-inflation-cpi-history.json",
    "schema": {
     "fields": [
@@ -6652,7 +6652,7 @@
      "path": "https://www.tradeanswers.co.za/south-african-inflation-cpi-history.html"
     }
    ],
-   "x-figures-current-at": "2026-11-19",
+   "x-figures-current-at": "2026-12-15",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/south-african-inflation-cpi-history.json",
    "schema": {
     "fields": [
@@ -6689,7 +6689,7 @@
      "path": "https://www.tradeanswers.co.za/south-african-inflation-cpi-history.html"
     }
    ],
-   "x-figures-current-at": "2026-11-19",
+   "x-figures-current-at": "2026-12-15",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/south-african-inflation-cpi-history.json",
    "schema": {
     "fields": [

@@ -254,11 +254,11 @@ Figures last checked: 2026-11-16 · JSON: [`json/south-african-government-debt-r
 
 Headline consumer price inflation in South Africa month by month, against the Reserve Bank's target, with the core measure that strips out food and fuel.
 
-Figures last checked: 2026-11-19 · JSON: [`json/south-african-inflation-cpi-history.json`](json/south-african-inflation-cpi-history.json) · API: `https://www.tradeanswers.co.za/api/v1/south-african-inflation-cpi-history.json`
+Figures last checked: 2026-12-15 · JSON: [`json/south-african-inflation-cpi-history.json`](json/south-african-inflation-cpi-history.json) · API: `https://www.tradeanswers.co.za/api/v1/south-african-inflation-cpi-history.json`
 
 | File | Table | Rows |
 |---|---|---|
-| [`south-african-inflation-cpi-history__recent-headline-cpi.csv`](data/economy-and-rates/south-african-inflation-cpi-history__recent-headline-cpi.csv) | Recent headline CPI | 10 |
+| [`south-african-inflation-cpi-history__recent-headline-cpi.csv`](data/economy-and-rates/south-african-inflation-cpi-history__recent-headline-cpi.csv) | Recent headline CPI | 11 |
 | [`south-african-inflation-cpi-history__the-target.csv`](data/economy-and-rates/south-african-inflation-cpi-history__the-target.csv) | The target | 5 |
 | [`south-african-inflation-cpi-history__headline-cpi-by-year.csv`](data/economy-and-rates/south-african-inflation-cpi-history__headline-cpi-by-year.csv) | Headline CPI by year | 7 |
 | [`south-african-inflation-cpi-history__what-inflation-does-to-purchasing-power.csv`](data/economy-and-rates/south-african-inflation-cpi-history__what-inflation-does-to-purchasing-power.csv) | What inflation does to purchasing power | 3 |

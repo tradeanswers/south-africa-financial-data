@@ -2,6 +2,11 @@
 
 Data updates, newest first. Each line names the dataset and the page that explains the change. From version 1.1 this file is written automatically by the nightly sync.
 
+## 2026-12-16
+
+- Updated: [Forex and CFD trading in South Africa: statistics 2026](https://www.tradeanswers.co.za/forex-trading-south-africa-statistics.html) (figures checked 2026-10-02)
+- Updated: [South African Inflation (CPI) History](https://www.tradeanswers.co.za/south-african-inflation-cpi-history.html) (figures checked 2026-12-15)
+
 ## 2026-12-10
 
 - Updated: [Capital Gains Tax Rates and Exclusions](https://www.tradeanswers.co.za/capital-gains-tax-rates-and-exclusions.html) (figures checked 2026-11-19)
