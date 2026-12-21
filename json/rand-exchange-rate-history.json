@@ -4,7 +4,7 @@
  "description": "USD/ZAR, EUR/ZAR and GBP/ZAR at each year end since 2000, with what moved the rand in each period and what a move costs on an offshore transfer.",
  "source_page": "https://www.tradeanswers.co.za/rand-exchange-rate-history.html",
  "csv": "https://www.tradeanswers.co.za/data/rand-exchange-rate-history.csv",
- "figures_current_at": "2026-11-19",
+ "figures_current_at": "2026-12-20",
  "figures_note": null,
  "primary_sources": null,
  "licence": "CC BY 4.0",
@@ -26,11 +26,11 @@
    ],
    "rows": [
     [
-     "2026 (17 November, not year-end)",
-     16.93,
-     18.61,
-     22.39,
-     "Gold strength and carry supported the rand"
+     "2026 (16 December, not year-end)",
+     17.73,
+     18.92,
+     22.63,
+     "Gold and carry supported it until November; a strong dollar took it to its weakest close of 2026 in December"
     ],
     [
      2025,

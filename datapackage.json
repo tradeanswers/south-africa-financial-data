@@ -34,7 +34,7 @@
   "FSCA",
   "exchange control"
  ],
- "x-figures-latest": "2026-12-15",
+ "x-figures-latest": "2026-12-20",
  "resources": [
   {
    "name": "bracket-creep-south-africa-extra-tax-from-the-2025-26-freeze-taxpayers-under-65",
@@ -4198,7 +4198,7 @@
      "path": "https://www.tradeanswers.co.za/rand-exchange-rate-history.html"
     }
    ],
-   "x-figures-current-at": "2026-11-19",
+   "x-figures-current-at": "2026-12-20",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/rand-exchange-rate-history.json",
    "schema": {
     "fields": [
@@ -4239,7 +4239,7 @@
      "path": "https://www.tradeanswers.co.za/rand-exchange-rate-history.html"
     }
    ],
-   "x-figures-current-at": "2026-11-19",
+   "x-figures-current-at": "2026-12-20",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/rand-exchange-rate-history.json",
    "schema": {
     "fields": [
@@ -4272,7 +4272,7 @@
      "path": "https://www.tradeanswers.co.za/rand-exchange-rate-history.html"
     }
    ],
-   "x-figures-current-at": "2026-11-19",
+   "x-figures-current-at": "2026-12-20",
    "x-api-url": "https://www.tradeanswers.co.za/api/v1/rand-exchange-rate-history.json",
    "schema": {
     "fields": [
@@ -4397,7 +4397,7 @@
    "sources": [
     {
      "title": "Retirement Lump Sum Tax Tables",
-     "path": "https://www.tradeanswers.co.za/retirement-lump-sum-tax-tables.html"
+     "path": "https://www.tradeanswers.co.za/retirement-lump-sum-tax-calculator.html"
     }
    ],
    "x-figures-current-at": "2026-11-19",
@@ -4426,7 +4426,7 @@
    "sources": [
     {
      "title": "Retirement Lump Sum Tax Tables",
-     "path": "https://www.tradeanswers.co.za/retirement-lump-sum-tax-tables.html"
+     "path": "https://www.tradeanswers.co.za/retirement-lump-sum-tax-calculator.html"
     }
    ],
    "x-figures-current-at": "2026-11-19",
@@ -4455,7 +4455,7 @@
    "sources": [
     {
      "title": "Retirement Lump Sum Tax Tables",
-     "path": "https://www.tradeanswers.co.za/retirement-lump-sum-tax-tables.html"
+     "path": "https://www.tradeanswers.co.za/retirement-lump-sum-tax-calculator.html"
     }
    ],
    "x-figures-current-at": "2026-11-19",
@@ -4496,7 +4496,7 @@
    "sources": [
     {
      "title": "Retirement Lump Sum Tax Tables",
-     "path": "https://www.tradeanswers.co.za/retirement-lump-sum-tax-tables.html"
+     "path": "https://www.tradeanswers.co.za/retirement-lump-sum-tax-calculator.html"
     }
    ],
    "x-figures-current-at": "2026-11-19",
@@ -4525,7 +4525,7 @@
    "sources": [
     {
      "title": "Retirement Lump Sum Tax Tables",
-     "path": "https://www.tradeanswers.co.za/retirement-lump-sum-tax-tables.html"
+     "path": "https://www.tradeanswers.co.za/retirement-lump-sum-tax-calculator.html"
     }
    ],
    "x-figures-current-at": "2026-11-19",
@@ -7818,7 +7818,7 @@
    "sources": [
     {
      "title": "Travel and Subsistence Allowance Rates",
-     "path": "https://www.tradeanswers.co.za/travel-and-subsistence-allowance-rates.html"
+     "path": "https://www.tradeanswers.co.za/travel-allowance-tax-calculator.html"
     }
    ],
    "x-figures-current-at": "2026-11-17",
@@ -7851,7 +7851,7 @@
    "sources": [
     {
      "title": "Travel and Subsistence Allowance Rates",
-     "path": "https://www.tradeanswers.co.za/travel-and-subsistence-allowance-rates.html"
+     "path": "https://www.tradeanswers.co.za/travel-allowance-tax-calculator.html"
     }
    ],
    "x-figures-current-at": "2026-11-17",
@@ -7888,7 +7888,7 @@
    "sources": [
     {
      "title": "Travel and Subsistence Allowance Rates",
-     "path": "https://www.tradeanswers.co.za/travel-and-subsistence-allowance-rates.html"
+     "path": "https://www.tradeanswers.co.za/travel-allowance-tax-calculator.html"
     }
    ],
    "x-figures-current-at": "2026-11-17",

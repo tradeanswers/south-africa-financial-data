@@ -138,7 +138,7 @@ Figures last checked: 2026-11-19 · JSON: [`json/swift-and-correspondent-banking
 
 USD/ZAR, EUR/ZAR and GBP/ZAR at each year end since 2000, with what moved the rand in each period and what a move costs on an offshore transfer.
 
-Figures last checked: 2026-11-19 · JSON: [`json/rand-exchange-rate-history.json`](json/rand-exchange-rate-history.json) · API: `https://www.tradeanswers.co.za/api/v1/rand-exchange-rate-history.json`
+Figures last checked: 2026-12-20 · JSON: [`json/rand-exchange-rate-history.json`](json/rand-exchange-rate-history.json) · API: `https://www.tradeanswers.co.za/api/v1/rand-exchange-rate-history.json`
 
 | File | Table | Rows |
 |---|---|---|
@@ -807,7 +807,7 @@ Figures last checked: 2026-11-19 · JSON: [`json/retirement-fund-contribution-li
 | [`retirement-fund-contribution-limits__regulation-28-what-a-retirement-fund-may-hold.csv`](data/tax/retirement-fund-contribution-limits__regulation-28-what-a-retirement-fund-may-hold.csv) | Regulation 28, what a retirement fund may hold | 6 |
 | [`retirement-fund-contribution-limits__the-deduction-at-common-income-levels.csv`](data/tax/retirement-fund-contribution-limits__the-deduction-at-common-income-levels.csv) | The deduction at common income levels | 5 |
 
-### [Retirement Lump Sum Tax Tables](https://www.tradeanswers.co.za/retirement-lump-sum-tax-tables.html)
+### [Retirement Lump Sum Tax Tables](https://www.tradeanswers.co.za/retirement-lump-sum-tax-calculator.html)
 
 SARS retirement lump sum tax tables 2026/27: the retirement table (first R550,000 tax free), the withdrawal table (first R27,500) and tax on common amounts.
 
@@ -897,7 +897,7 @@ Figures last checked: 2026-11-19 · JSON: [`json/transfer-duty-and-property-taxe
 | [`transfer-duty-and-property-taxes__transfer-duty-or-vat.csv`](data/tax/transfer-duty-and-property-taxes__transfer-duty-or-vat.csv) | Transfer duty or VAT | 4 |
 | [`transfer-duty-and-property-taxes__what-a-purchase-actually-costs.csv`](data/tax/transfer-duty-and-property-taxes__what-a-purchase-actually-costs.csv) | What a purchase actually costs | 5 |
 
-### [Travel and Subsistence Allowance Rates](https://www.tradeanswers.co.za/travel-and-subsistence-allowance-rates.html)
+### [Travel and Subsistence Allowance Rates](https://www.tradeanswers.co.za/travel-allowance-tax-calculator.html)
 
 The per-kilometre rate, the deemed cost tables and the daily subsistence amounts SARS accepts without receipts.
 

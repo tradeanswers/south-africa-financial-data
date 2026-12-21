@@ -2,6 +2,10 @@
 
 Data updates, newest first. Each line names the dataset and the page that explains the change. From version 1.1 this file is written automatically by the nightly sync.
 
+## 2026-12-21
+
+- Updated: [Rand Exchange Rate History](https://www.tradeanswers.co.za/rand-exchange-rate-history.html) (figures checked 2026-12-20)
+
 ## 2026-12-16
 
 - Updated: [Forex and CFD trading in South Africa: statistics 2026](https://www.tradeanswers.co.za/forex-trading-south-africa-statistics.html) (figures checked 2026-10-02)
