@@ -1,0 +1,6 @@
+Time,What happens
+Sunday about 23:00,"Sydney opens, the week begins"
+Monday to Thursday,Continuous trading
+Friday about 23:00,"New York closes, the week ends"
+Weekend,No trading; gaps at the open are common
+"Daily rollover, about 00:00","Swap charged or credited, spreads widen briefly"

@@ -8,5 +8,5 @@ Gold spread,$0.30 an ounce,A typical retail spread
 Overnight financing on gold,6% a year of position value,Roughly the US rate plus a broker mark-up
 Gold contract size,"100 ounces per standard lot, so 0.02 lot is 2 ounces",The usual CFD contract size; check your broker's contract specification
 Financing day count,"Charged per night held, on a 365-day year","Gold financing: 2 ounces × $4,300 × R16.50 × 6% × 400 nights ÷ 365 = R9,330"
-JSE purchase cost,"R93 on R2,000",From the JSE Trading Cost Schedule on this site
-Offshore transfer,"2.5% margin plus R450 (bank), 0.5% plus R250 (specialist)",From the Forex Transfer Costs Reference on this site
+JSE purchase cost,"R93 on R2,000","From the JSE Trading Cost Schedule on this site, which uses the 2026 Strate and levy schedules"
+Offshore transfer,"2.5% margin plus R450 (bank), 0.5% plus R250 (specialist)",From the Forex Transfer Costs: What Sending Money Abroad Costs on this site

@@ -175,7 +175,7 @@
    "title": "JIBAR and ZARONIA compared",
    "file": "data/economy-and-rates/south-african-money-market-rates__jibar-and-zaronia-compared.csv",
    "columns": [
-    "",
+    "Item",
     "JIBAR",
     "ZARONIA"
    ],

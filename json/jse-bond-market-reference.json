@@ -123,6 +123,116 @@
      "The period before a coupon when the register is fixed"
     ]
    ]
+  },
+  {
+   "title": "Benchmark bonds",
+   "file": "data/jse/jse-bond-market-reference__benchmark-bonds.csv",
+   "columns": [
+    "Code",
+    "Maturity",
+    "Approximate yield",
+    "Role"
+   ],
+   "rows": [
+    [
+     "R186",
+     2026,
+     "8.4%",
+     "The old short benchmark, now near maturity"
+    ],
+    [
+     "R2030",
+     2030,
+     "9.6%",
+     "The medium benchmark"
+    ],
+    [
+     "R2035",
+     2035,
+     "10.8%",
+     "A common long reference"
+    ],
+    [
+     "R2040",
+     2040,
+     "11.4%",
+     "The long end"
+    ],
+    [
+     "R2048",
+     2048,
+     "11.7%",
+     "The longest liquid line"
+    ]
+   ]
+  },
+  {
+   "title": "The curve and what shapes it",
+   "file": "data/jse/jse-bond-market-reference__the-curve-and-what-shapes-it.csv",
+   "columns": [
+    "Segment",
+    "Driven mainly by"
+   ],
+   "rows": [
+    [
+     "Short end, under 3 years",
+     "Expected repo rate over that period"
+    ],
+    [
+     "Belly, 3 to 10 years",
+     "Inflation expectations and the growth outlook"
+    ],
+    [
+     "Long end, beyond 10 years",
+     "Fiscal risk, debt trajectory and the term premium"
+    ],
+    [
+     "Spread over US Treasuries",
+     "Country risk and the global risk appetite"
+    ]
+   ]
+  },
+  {
+   "title": "Yield against a repo-linked alternative",
+   "file": "data/jse/jse-bond-market-reference__yield-against-a-repo-linked-alternative.csv",
+   "columns": [
+    "Instrument",
+    "Yield",
+    "Rate risk",
+    "Credit risk"
+   ],
+   "rows": [
+    [
+     "Money market",
+     "About the repo rate",
+     "None",
+     "Bank"
+    ],
+    [
+     "R2030 held to maturity",
+     "9.6%",
+     "None if held",
+     "Government"
+    ],
+    [
+     "R2030 sold early",
+     "9.6% plus or minus price",
+     "High",
+     "Government"
+    ],
+    [
+     "RSA Retail Savings Bond",
+     "Set at issue",
+     "None",
+     "Government"
+    ],
+    [
+     "Bond ETF",
+     "Tracks an index",
+     "High",
+     "Government"
+    ]
+   ]
   }
  ],
  "api_url": "https://www.tradeanswers.co.za/api/v1/jse-bond-market-reference.json"

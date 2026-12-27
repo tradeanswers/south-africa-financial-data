@@ -1,7 +1,7 @@
 {
  "dataset": "travel-and-subsistence-allowance-rates",
  "title": "Travel and Subsistence Allowance Rates",
- "description": "The per-kilometre rate, the deemed cost tables and the daily subsistence amounts SARS accepts without receipts.",
+ "description": "How a travel allowance is taxed in South Africa: PAYE on 80% or 20%, the deduction for business kilometres from the SARS cost table, and the refund.",
  "source_page": "https://www.tradeanswers.co.za/travel-allowance-tax-calculator.html",
  "csv": "https://www.tradeanswers.co.za/data/travel-and-subsistence-allowance-rates.csv",
  "figures_current_at": "2026-11-17",

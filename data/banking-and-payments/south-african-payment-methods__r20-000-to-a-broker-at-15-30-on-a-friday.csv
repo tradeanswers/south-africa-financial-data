@@ -1,0 +1,5 @@
+Route,Cost,When it arrives
+Ordinary EFT,R1 to R15,"Monday or Tuesday, after the cut-off"
+PayShap,Free to about R10,"Within a minute, below the R50,000 limit"
+Real Time Clearing,R40 to R60,Within a minute
+Instant EFT through the broker,Paid by the broker,"Minutes, once confirmed"

@@ -1,0 +1,6 @@
+Value,Recommended fee
+"R100,000 or less","R6,875"
+"R100,001 to R500,000","R6,875 plus R1,100 per R50,000 or part above R100,000"
+"R500,001 to R1,000,000","R15,675 plus R2,120 per R100,000 or part above R500,000"
+"R1,000,001 to R5,000,000","R26,275 plus R2,120 per R200,000 or part above R1,000,000"
+"Above R5,000,000","R68,675 plus R5,340 per R1,000,000 or part above R5,000,000"

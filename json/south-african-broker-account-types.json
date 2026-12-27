@@ -127,6 +127,37 @@
      "An offshore entity may hold it, not the local FSP"
     ]
    ]
+  },
+  {
+   "title": "Monthly saving on a raw account against a standard one",
+   "file": "data/regulation/south-african-broker-account-types__monthly-saving-on-a-raw-account-against-a-standard-one.csv",
+   "columns": [
+    "Volume",
+    "Saving",
+    "In rand at R16.93"
+   ],
+   "rows": [
+    [
+     "2 lots a month",
+     "$10",
+     "About R169"
+    ],
+    [
+     "5 lots a month",
+     "$25",
+     "About R423"
+    ],
+    [
+     "20 lots a month",
+     "$100",
+     "About R1,693"
+    ],
+    [
+     "20 lots a month, for a year",
+     "$1,200",
+     "About R20,316"
+    ]
+   ]
   }
  ],
  "api_url": "https://www.tradeanswers.co.za/api/v1/south-african-broker-account-types.json"

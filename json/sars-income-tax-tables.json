@@ -79,6 +79,32 @@
    ]
   },
   {
+   "title": "Medical scheme fees tax credit",
+   "file": "data/tax/sars-income-tax-tables__medical-scheme-fees-tax-credit.csv",
+   "columns": [
+    "Who",
+    "2026/27, a month",
+    "2025/26, a month"
+   ],
+   "rows": [
+    [
+     "Main member",
+     "R376",
+     "R364"
+    ],
+    [
+     "First dependant",
+     "R376",
+     "R364"
+    ],
+    [
+     "Each additional dependant",
+     "R254",
+     "R246"
+    ]
+   ]
+  },
+  {
    "title": "Tax thresholds, the income below which no tax is due",
    "file": "data/tax/sars-income-tax-tables__tax-thresholds-the-income-below-which-no-tax-is-due.csv",
    "columns": [
@@ -293,28 +319,36 @@
    ]
   },
   {
-   "title": "Medical scheme fees tax credit",
-   "file": "data/tax/sars-income-tax-tables__medical-scheme-fees-tax-credit.csv",
+   "title": "Tax for three people, 2026/27",
+   "file": "data/tax/sars-income-tax-tables__tax-for-three-people-2026-27.csv",
    "columns": [
-    "Who",
-    "2026/27, a month",
-    "2025/26, a month"
+    "Person",
+    "Taxable income",
+    "Tax for the year",
+    "Effective rate",
+    "Marginal rate"
    ],
    "rows": [
     [
-     "Main member",
-     "R376",
-     "R364"
+     "Junior employee, aged 28",
+     "R240,000",
+     "R25,380",
+     "10.6%",
+     "18%"
     ],
     [
-     "First dependant",
-     "R376",
-     "R364"
+     "Mid-career professional, aged 40",
+     "R480,000",
+     "R92,217",
+     "19.2%",
+     "31%"
     ],
     [
-     "Each additional dependant",
-     "R254",
-     "R246"
+     "Retiree, aged 70",
+     "R300,000",
+     "R30,807",
+     "10.3%",
+     "26%"
     ]
    ]
   }

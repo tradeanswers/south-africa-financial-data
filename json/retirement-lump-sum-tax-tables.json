@@ -1,7 +1,7 @@
 {
  "dataset": "retirement-lump-sum-tax-tables",
  "title": "Retirement Lump Sum Tax Tables",
- "description": "SARS retirement lump sum tax tables 2026/27: the retirement table (first R550,000 tax free), the withdrawal table (first R27,500) and tax on common amounts.",
+ "description": "Retirement lump sum tax calculator: SARS tax on a pension, provident fund or RA lump sum at retirement, death or retrenchment, with the first R550,000 tax free.",
  "source_page": "https://www.tradeanswers.co.za/retirement-lump-sum-tax-calculator.html",
  "csv": "https://www.tradeanswers.co.za/data/retirement-lump-sum-tax-tables.csv",
  "figures_current_at": "2026-11-19",

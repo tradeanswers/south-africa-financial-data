@@ -103,6 +103,85 @@
    ]
   },
   {
+   "title": "Weekdays the JSE is closed, December 2026 to December 2027",
+   "file": "data/jse/jse-trading-hours-and-holidays__weekdays-the-jse-is-closed-december-2026-to-december-2027.csv",
+   "columns": [
+    "Date",
+    "Holiday"
+   ],
+   "rows": [
+    [
+     "Wednesday 16 December 2026",
+     "Day of Reconciliation"
+    ],
+    [
+     "Friday 25 December 2026",
+     "Christmas Day (26 December falls on a Saturday)"
+    ],
+    [
+     "Friday 1 January 2027",
+     "New Year’s Day"
+    ],
+    [
+     "Monday 22 March 2027",
+     "Human Rights Day, observed (21 March is a Sunday)"
+    ],
+    [
+     "Friday 26 March 2027",
+     "Good Friday"
+    ],
+    [
+     "Monday 29 March 2027",
+     "Family Day"
+    ],
+    [
+     "Tuesday 27 April 2027",
+     "Freedom Day"
+    ],
+    [
+     "Wednesday 16 June 2027",
+     "Youth Day"
+    ],
+    [
+     "Monday 9 August 2027",
+     "National Women’s Day"
+    ],
+    [
+     "Friday 24 September 2027",
+     "Heritage Day"
+    ],
+    [
+     "Thursday 16 December 2027",
+     "Day of Reconciliation"
+    ],
+    [
+     "Monday 27 December 2027",
+     "Day of Goodwill, observed (26 December is a Sunday)"
+    ]
+   ]
+  },
+  {
+   "title": "Shortened trading days, December 2026",
+   "file": "data/jse/jse-trading-hours-and-holidays__shortened-trading-days.csv",
+   "columns": [
+    "Date",
+    "Session",
+    "Day"
+   ],
+   "rows": [
+    [
+     "Thursday 24 December 2026",
+     "Shortened, expected close 12:00",
+     "Christmas Eve"
+    ],
+    [
+     "Thursday 31 December 2026",
+     "Shortened, expected close 12:00",
+     "New Year’s Eve"
+    ]
+   ]
+  },
+  {
    "title": "The JSE against the other sessions, South African time",
    "file": "data/jse/jse-trading-hours-and-holidays__the-jse-against-the-other-sessions-south-african-time.csv",
    "columns": [

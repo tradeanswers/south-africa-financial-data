@@ -125,6 +125,36 @@
      "National Credit Regulator"
     ]
    ]
+  },
+  {
+   "title": "Steps for a card dispute",
+   "file": "data/banking-and-payments/payment-disputes-and-chargebacks__steps-for-a-card-dispute.csv",
+   "columns": [
+    "Step",
+    "What to do"
+   ],
+   "rows": [
+    [
+     1,
+     "Contact the merchant in writing and ask for a refund"
+    ],
+    [
+     2,
+     "Gather the receipt, terms and correspondence"
+    ],
+    [
+     3,
+     "Lodge the dispute with your bank within its time limit"
+    ],
+    [
+     4,
+     "Respond to any request for more information quickly"
+    ],
+    [
+     5,
+     "If the bank declines, escalate through its complaints process and then the ombud"
+    ]
+   ]
   }
  ],
  "api_url": "https://www.tradeanswers.co.za/api/v1/payment-disputes-and-chargebacks.json"

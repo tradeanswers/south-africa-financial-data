@@ -104,6 +104,133 @@
      "Deadline for provisional taxpayers and trusts"
     ]
    ]
+  },
+  {
+   "title": "The provisional tax cycle",
+   "file": "data/tax/sars-tax-season-dates__the-provisional-tax-cycle.csv",
+   "columns": [
+    "Return",
+    "Period covered",
+    "Due"
+   ],
+   "rows": [
+    [
+     "First IRP6",
+     "1 March to 31 August",
+     "31 August"
+    ],
+    [
+     "Second IRP6",
+     "1 March to 28/29 February",
+     "Last business day of February"
+    ],
+    [
+     "Third payment, voluntary",
+     "Top-up to avoid interest",
+     "Last business day of September after the year end"
+    ],
+    [
+     "ITR12 assessment",
+     "The full year",
+     "During the filing season that follows"
+    ]
+   ]
+  },
+  {
+   "title": "Penalties",
+   "file": "data/tax/sars-tax-season-dates__penalties.csv",
+   "columns": [
+    "Situation",
+    "Charge"
+   ],
+   "rows": [
+    [
+     "Late payment",
+     "10% of the amount not paid on time"
+    ],
+    [
+     "Underestimation, taxable income above R1 million",
+     "20% of the shortfall where the estimate is below 80% of the actual"
+    ],
+    [
+     "Underestimation, taxable income R1 million or below",
+     "20% where the estimate is below 90% of the actual and below the basic amount"
+    ],
+    [
+     "Interest on underpayment",
+     "Charged at the prescribed rate until settled"
+    ]
+   ]
+  },
+  {
+   "title": "What each IRP6 payment comes to, by expected annual income",
+   "file": "data/tax/sars-tax-season-dates__what-each-irp6-payment-comes-to-by-expected-annual-income.csv",
+   "columns": [
+    "Expected taxable income",
+    "Tax for the year",
+    "First IRP6, August",
+    "Second IRP6, February"
+   ],
+   "rows": [
+    [
+     "R300,000",
+     "R40,572",
+     "R20,286",
+     "R20,286"
+    ],
+    [
+     "R500,000",
+     "R98,417",
+     "R49,209",
+     "R49,208"
+    ],
+    [
+     "R750,000",
+     "R188,533",
+     "R94,267",
+     "R94,266"
+    ],
+    [
+     "R1,000,000",
+     "R288,293",
+     "R144,147",
+     "R144,146"
+    ]
+   ]
+  },
+  {
+   "title": "SARS dates, January to September 2027",
+   "file": "data/tax/sars-tax-season-dates__sars-dates-january-to-september-2027.csv",
+   "columns": [
+    "Date",
+    "What is due"
+   ],
+   "rows": [
+    [
+     "Friday 22 January 2027",
+     "Income tax return deadline for provisional taxpayers and trusts, 2026 filing season"
+    ],
+    [
+     "Friday 26 February 2027",
+     "Second provisional tax payment for the 2027 tax year (28 February is a Sunday)"
+    ],
+    [
+     "Monday 1 March 2027",
+     "The 2028 tax year begins"
+    ],
+    [
+     "July 2027",
+     "2027 filing season expected to open; SARS announces the dates"
+    ],
+    [
+     "Tuesday 31 August 2027",
+     "First provisional tax payment for the 2028 tax year"
+    ],
+    [
+     "Thursday 30 September 2027",
+     "Voluntary third provisional payment for the 2027 tax year"
+    ]
+   ]
   }
  ],
  "api_url": "https://www.tradeanswers.co.za/api/v1/sars-tax-season-dates.json"

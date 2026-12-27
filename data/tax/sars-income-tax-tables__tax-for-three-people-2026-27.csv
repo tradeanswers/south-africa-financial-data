@@ -1,0 +1,4 @@
+Person,Taxable income,Tax for the year,Effective rate,Marginal rate
+"Junior employee, aged 28","R240,000","R25,380",10.6%,18%
+"Mid-career professional, aged 40","R480,000","R92,217",19.2%,31%
+"Retiree, aged 70","R300,000","R30,807",10.3%,26%

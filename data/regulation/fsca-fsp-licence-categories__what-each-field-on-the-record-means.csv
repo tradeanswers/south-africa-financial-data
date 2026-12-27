@@ -1,0 +1,8 @@
+Field,What to read from it
+FSP number,The licence identifier; confirm it matches what the broker advertises
+Legal name,"Must match the entity you are contracting with, not the brand"
+Status,"Active, lapsed, suspended or withdrawn"
+Categories,What the firm may do; see the categories reference
+Product subcategories,The specific products the licence covers
+Conditions,Restrictions attached to the licence
+Key individuals,Who is accountable at the firm

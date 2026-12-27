@@ -133,6 +133,37 @@
      "Brokers rarely pay to a third party"
     ]
    ]
+  },
+  {
+   "title": "R20,000 to a broker at 15:30 on a Friday",
+   "file": "data/banking-and-payments/south-african-payment-methods__r20-000-to-a-broker-at-15-30-on-a-friday.csv",
+   "columns": [
+    "Route",
+    "Cost",
+    "When it arrives"
+   ],
+   "rows": [
+    [
+     "Ordinary EFT",
+     "R1 to R15",
+     "Monday or Tuesday, after the cut-off"
+    ],
+    [
+     "PayShap",
+     "Free to about R10",
+     "Within a minute, below the R50,000 limit"
+    ],
+    [
+     "Real Time Clearing",
+     "R40 to R60",
+     "Within a minute"
+    ],
+    [
+     "Instant EFT through the broker",
+     "Paid by the broker",
+     "Minutes, once confirmed"
+    ]
+   ]
   }
  ],
  "api_url": "https://www.tradeanswers.co.za/api/v1/south-african-payment-methods.json"

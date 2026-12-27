@@ -119,6 +119,32 @@
      "Counted as domestic for Regulation 28"
     ]
    ]
+  },
+  {
+   "title": "What the rules let an investor check",
+   "file": "data/jse/jse-listing-requirements__what-the-rules-let-an-investor-check.csv",
+   "columns": [
+    "Rule",
+    "What to check"
+   ],
+   "rows": [
+    [
+     "SENS announcements",
+     "Read trading statements, results and director dealings as they are published"
+    ],
+    [
+     "Board the share is on",
+     "Main Board, AltX or another board, which signals the size and history required"
+    ],
+    [
+     "Director dealings",
+     "Whether directors are buying or selling, reported within 48 hours"
+    ],
+    [
+     "Cautionary announcements",
+     "That the company is in talks that could affect the price"
+    ]
+   ]
   }
  ],
  "api_url": "https://www.tradeanswers.co.za/api/v1/jse-listing-requirements.json"

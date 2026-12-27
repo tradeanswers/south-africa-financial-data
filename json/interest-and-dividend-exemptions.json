@@ -148,6 +148,37 @@
      "15%"
     ]
    ]
+  },
+  {
+   "title": "Tax on R37,500 of interest",
+   "file": "data/tax/interest-and-dividend-exemptions__tax-on-r37-500-of-interest.csv",
+   "columns": [
+    "Item",
+    "Under 65",
+    "65 and over"
+   ],
+   "rows": [
+    [
+     "Interest",
+     "R37,500",
+     "R37,500"
+    ],
+    [
+     "Exemption",
+     "R23,800",
+     "R34,500"
+    ],
+    [
+     "Taxable",
+     "R13,700",
+     "R3,000"
+    ],
+    [
+     "Tax at a 31% marginal rate",
+     "R4,247",
+     "R930"
+    ]
+   ]
   }
  ],
  "api_url": "https://www.tradeanswers.co.za/api/v1/interest-and-dividend-exemptions.json"

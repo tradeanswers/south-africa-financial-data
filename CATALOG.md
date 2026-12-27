@@ -1,6 +1,6 @@
 # Catalogue
 
-76 datasets, 249 tables. Every table links to the TradeAnswers page that explains it, lists its sources and shows the date its figures were last checked. The same data is served as JSON by the [Open Data API](https://www.tradeanswers.co.za/open-data-api.html).
+76 datasets, 292 tables. Every table links to the TradeAnswers page that explains it, lists its sources and shows the date its figures were last checked. The same data is served as JSON by the [Open Data API](https://www.tradeanswers.co.za/open-data-api.html).
 
 - [Banking and payments](#banking-and-payments) (10 datasets)
 - [Economy and rates](#economy-and-rates) (12 datasets)
@@ -47,6 +47,7 @@ Figures last checked: 2026-11-19 · JSON: [`json/crypto-payment-rails-reference.
 | [`crypto-payment-rails-reference__cost-and-speed-against-banking-rails.csv`](data/banking-and-payments/crypto-payment-rails-reference__cost-and-speed-against-banking-rails.csv) | Cost and speed against banking rails | 5 |
 | [`crypto-payment-rails-reference__what-the-rules-say.csv`](data/banking-and-payments/crypto-payment-rails-reference__what-the-rules-say.csv) | What the rules say | 5 |
 | [`crypto-payment-rails-reference__where-the-costs-hide.csv`](data/banking-and-payments/crypto-payment-rails-reference__where-the-costs-hide.csv) | Where the costs hide | 5 |
+| [`crypto-payment-rails-reference__moving-1-000-offshore.csv`](data/banking-and-payments/crypto-payment-rails-reference__moving-1-000-offshore.csv) | Moving $1,000 offshore | 5 |
 
 ### [Forex Transfer Costs Reference](https://www.tradeanswers.co.za/forex-transfer-costs-reference.html)
 
@@ -83,6 +84,7 @@ Figures last checked: 2026-11-19 · JSON: [`json/payment-disputes-and-chargeback
 | [`payment-disputes-and-chargebacks__what-each-method-protects.csv`](data/banking-and-payments/payment-disputes-and-chargebacks__what-each-method-protects.csv) | What each method protects | 6 |
 | [`payment-disputes-and-chargebacks__valid-chargeback-grounds.csv`](data/banking-and-payments/payment-disputes-and-chargebacks__valid-chargeback-grounds.csv) | Valid chargeback grounds | 6 |
 | [`payment-disputes-and-chargebacks__where-to-take-a-complaint.csv`](data/banking-and-payments/payment-disputes-and-chargebacks__where-to-take-a-complaint.csv) | Where to take a complaint | 5 |
+| [`payment-disputes-and-chargebacks__steps-for-a-card-dispute.csv`](data/banking-and-payments/payment-disputes-and-chargebacks__steps-for-a-card-dispute.csv) | Steps for a card dispute | 5 |
 
 ### [South African Bank Account Types](https://www.tradeanswers.co.za/south-african-bank-account-types.html)
 
@@ -119,6 +121,7 @@ Figures last checked: 2026-11-19 · JSON: [`json/south-african-payment-methods.j
 | [`south-african-payment-methods__the-rails.csv`](data/banking-and-payments/south-african-payment-methods__the-rails.csv) | The rails | 7 |
 | [`south-african-payment-methods__what-changes-when.csv`](data/banking-and-payments/south-african-payment-methods__what-changes-when.csv) | What changes when | 5 |
 | [`south-african-payment-methods__what-a-trader-should-use.csv`](data/banking-and-payments/south-african-payment-methods__what-a-trader-should-use.csv) | What a trader should use | 5 |
+| [`south-african-payment-methods__r20-000-to-a-broker-at-15-30-on-a-friday.csv`](data/banking-and-payments/south-african-payment-methods__r20-000-to-a-broker-at-15-30-on-a-friday.csv) | R20,000 to a broker at 15:30 on a Friday | 4 |
 
 ### [SWIFT and Correspondent Banking](https://www.tradeanswers.co.za/swift-and-correspondent-banking.html)
 
@@ -187,6 +190,11 @@ Figures last checked: 2026-11-19 · JSON: [`json/sarb-repo-rate-history.json`](j
 | [`sarb-repo-rate-history__what-each-25-basis-point-move-costs-on-a-bond.csv`](data/economy-and-rates/sarb-repo-rate-history__what-each-25-basis-point-move-costs-on-a-bond.csv) | What each 25 basis point move costs on a bond | 4 |
 | [`sarb-repo-rate-history__repo-rate-at-each-year-end-2000-to-2026.csv`](data/economy-and-rates/sarb-repo-rate-history__repo-rate-at-each-year-end-2000-to-2026.csv) | Repo rate at each year end, 2000 to 2026 | 27 |
 | [`sarb-repo-rate-history__the-three-series-together-at-each-year-end.csv`](data/economy-and-rates/sarb-repo-rate-history__the-three-series-together-at-each-year-end.csv) | The three series together, at each year end | 7 |
+| [`sarb-repo-rate-history__prime-alongside-the-repo-rate.csv`](data/economy-and-rates/sarb-repo-rate-history__prime-alongside-the-repo-rate.csv) | Prime alongside the repo rate | 8 |
+| [`sarb-repo-rate-history__what-prime-prices.csv`](data/economy-and-rates/sarb-repo-rate-history__what-prime-prices.csv) | What prime prices | 5 |
+| [`sarb-repo-rate-history__prime-at-each-turning-point.csv`](data/economy-and-rates/sarb-repo-rate-history__prime-at-each-turning-point.csv) | Prime at each turning point | 5 |
+| [`sarb-repo-rate-history__monthly-instalment-at-prime-over-twenty-years.csv`](data/economy-and-rates/sarb-repo-rate-history__monthly-instalment-at-prime-over-twenty-years.csv) | Monthly instalment at prime over twenty years | 4 |
+| [`sarb-repo-rate-history__prime-lending-rate-at-each-year-end-2000-to-2026.csv`](data/economy-and-rates/sarb-repo-rate-history__prime-lending-rate-at-each-year-end-2000-to-2026.csv) | Prime lending rate at each year end, 2000 to 2026 | 27 |
 
 ### [South African Balance of Payments](https://www.tradeanswers.co.za/south-african-balance-of-payments.html)
 
@@ -315,6 +323,9 @@ Figures last checked: 2026-11-19 · JSON: [`json/jse-bond-market-reference.json`
 | [`jse-bond-market-reference__how-the-market-is-structured.csv`](data/jse/jse-bond-market-reference__how-the-market-is-structured.csv) | How the market is structured | 6 |
 | [`jse-bond-market-reference__how-a-retail-investor-gets-exposure.csv`](data/jse/jse-bond-market-reference__how-a-retail-investor-gets-exposure.csv) | How a retail investor gets exposure | 5 |
 | [`jse-bond-market-reference__the-conventions.csv`](data/jse/jse-bond-market-reference__the-conventions.csv) | The conventions | 6 |
+| [`jse-bond-market-reference__benchmark-bonds.csv`](data/jse/jse-bond-market-reference__benchmark-bonds.csv) | Benchmark bonds | 5 |
+| [`jse-bond-market-reference__the-curve-and-what-shapes-it.csv`](data/jse/jse-bond-market-reference__the-curve-and-what-shapes-it.csv) | The curve and what shapes it | 4 |
+| [`jse-bond-market-reference__yield-against-a-repo-linked-alternative.csv`](data/jse/jse-bond-market-reference__yield-against-a-repo-linked-alternative.csv) | Yield against a repo-linked alternative | 5 |
 
 ### [JSE ETF Reference](https://www.tradeanswers.co.za/jse-etf-reference.html)
 
@@ -351,6 +362,7 @@ Figures last checked: 2026-11-19 · JSON: [`json/jse-listing-requirements.json`]
 | [`jse-listing-requirements__entry-requirements.csv`](data/jse/jse-listing-requirements__entry-requirements.csv) | Entry requirements | 6 |
 | [`jse-listing-requirements__ongoing-obligations.csv`](data/jse/jse-listing-requirements__ongoing-obligations.csv) | Ongoing obligations | 6 |
 | [`jse-listing-requirements__what-each-board-means-for-an-investor.csv`](data/jse/jse-listing-requirements__what-each-board-means-for-an-investor.csv) | What each board means for an investor | 4 |
+| [`jse-listing-requirements__what-the-rules-let-an-investor-check.csv`](data/jse/jse-listing-requirements__what-the-rules-let-an-investor-check.csv) | What the rules let an investor check | 4 |
 
 ### [JSE Sectors Reference](https://www.tradeanswers.co.za/jse-sectors-reference.html)
 
@@ -410,6 +422,8 @@ Figures last checked: 2026-11-19 · JSON: [`json/jse-trading-hours-and-holidays.
 |---|---|---|
 | [`jse-trading-hours-and-holidays__the-trading-day-south-african-time.csv`](data/jse/jse-trading-hours-and-holidays__the-trading-day-south-african-time.csv) | The trading day, South African time | 5 |
 | [`jse-trading-hours-and-holidays__south-african-public-holidays.csv`](data/jse/jse-trading-hours-and-holidays__south-african-public-holidays.csv) | South African public holidays | 12 |
+| [`jse-trading-hours-and-holidays__weekdays-the-jse-is-closed-december-2026-to-december-2027.csv`](data/jse/jse-trading-hours-and-holidays__weekdays-the-jse-is-closed-december-2026-to-december-2027.csv) | Weekdays the JSE is closed, December 2026 to December 2027 | 12 |
+| [`jse-trading-hours-and-holidays__shortened-trading-days.csv`](data/jse/jse-trading-hours-and-holidays__shortened-trading-days.csv) | Shortened trading days, December 2026 | 2 |
 | [`jse-trading-hours-and-holidays__the-jse-against-the-other-sessions-south-african-time.csv`](data/jse/jse-trading-hours-and-holidays__the-jse-against-the-other-sessions-south-african-time.csv) | The JSE against the other sessions, South African time | 5 |
 
 ### [What R10,000 Invested in 2000 Is Worth Today: JSE, S&P 500, Gold and Cash in Rand](https://www.tradeanswers.co.za/what-r10000-invested-in-2000-is-worth-today.html)
@@ -448,6 +462,9 @@ Figures last checked: 2026-11-19 · JSON: [`json/global-market-hours-and-holiday
 | [`global-market-hours-and-holidays__exchange-hours-in-south-african-time.csv`](data/markets-and-studies/global-market-hours-and-holidays__exchange-hours-in-south-african-time.csv) | Exchange hours in South African time | 7 |
 | [`global-market-hours-and-holidays__holidays-that-close-the-major-markets.csv`](data/markets-and-studies/global-market-hours-and-holidays__holidays-that-close-the-major-markets.csv) | Holidays that close the major markets | 5 |
 | [`global-market-hours-and-holidays__what-thin-liquidity-does.csv`](data/markets-and-studies/global-market-hours-and-holidays__what-thin-liquidity-does.csv) | What thin liquidity does | 5 |
+| [`global-market-hours-and-holidays__sessions-in-south-african-time.csv`](data/markets-and-studies/global-market-hours-and-holidays__sessions-in-south-african-time.csv) | Sessions in South African time | 5 |
+| [`global-market-hours-and-holidays__when-each-pair-is-most-active-south-african-time.csv`](data/markets-and-studies/global-market-hours-and-holidays__when-each-pair-is-most-active-south-african-time.csv) | When each pair is most active, South African time | 6 |
+| [`global-market-hours-and-holidays__the-week.csv`](data/markets-and-studies/global-market-hours-and-holidays__the-week.csv) | The week | 5 |
 
 ### [How Many Retail CFD Traders Lose Money? What Brokers Disclose in 2026](https://www.tradeanswers.co.za/how-many-cfd-traders-lose-money.html)
 
@@ -493,7 +510,7 @@ Figures last checked: n/a · JSON: [`json/south-african-financial-calendar.json`
 
 | File | Table | Rows |
 |---|---|---|
-| [`south-african-financial-calendar__date-time-sast.csv`](data/other/south-african-financial-calendar__date-time-sast.csv) | Table | 49 |
+| [`south-african-financial-calendar__date-time-sast.csv`](data/other/south-african-financial-calendar__date-time-sast.csv) | Table | 51 |
 
 ## Regulation
 
@@ -531,11 +548,11 @@ Figures last checked: 2026-11-19 · JSON: [`json/exchange-control-allowances.jso
 |---|---|---|
 | [`exchange-control-allowances__the-two-allowances.csv`](data/regulation/exchange-control-allowances__the-two-allowances.csv) | The two allowances | 4 |
 | [`exchange-control-allowances__what-the-single-discretionary-allowance-covers.csv`](data/regulation/exchange-control-allowances__what-the-single-discretionary-allowance-covers.csv) | What the single discretionary allowance covers | 5 |
-| [`exchange-control-allowances__the-offshore-allowances-over-time.csv`](data/regulation/exchange-control-allowances__the-offshore-allowances-over-time.csv) | The offshore allowances over time | 7 |
 | [`exchange-control-allowances__what-each-allowance-needs.csv`](data/regulation/exchange-control-allowances__what-each-allowance-needs.csv) | What each allowance needs | 4 |
 | [`exchange-control-allowances__what-each-amount-requires.csv`](data/regulation/exchange-control-allowances__what-each-amount-requires.csv) | What each amount requires | 4 |
 | [`exchange-control-allowances__the-ait-application.csv`](data/regulation/exchange-control-allowances__the-ait-application.csv) | The AIT application | 6 |
 | [`exchange-control-allowances__what-sars-asks-for.csv`](data/regulation/exchange-control-allowances__what-sars-asks-for.csv) | What SARS asks for | 5 |
+| [`exchange-control-allowances__the-offshore-allowances-over-time.csv`](data/regulation/exchange-control-allowances__the-offshore-allowances-over-time.csv) | The offshore allowances over time | 7 |
 | [`exchange-control-allowances__decision-path-for-a-south-african-resident-individual-2026-calendar-year.csv`](data/regulation/exchange-control-allowances__decision-path-for-a-south-african-resident-individual-2026-calendar-year.csv) | Decision path for a South African resident individual, 2026 calendar year | 3 |
 
 ### [FICA Requirements Reference](https://www.tradeanswers.co.za/fica-requirements-reference.html)
@@ -573,6 +590,9 @@ Figures last checked: 2026-11-17 · JSON: [`json/fsca-enforcement-and-penalties.
 | [`fsca-enforcement-and-penalties__what-the-fsca-can-do.csv`](data/regulation/fsca-enforcement-and-penalties__what-the-fsca-can-do.csv) | What the FSCA can do | 6 |
 | [`fsca-enforcement-and-penalties__scale-of-recent-enforcement.csv`](data/regulation/fsca-enforcement-and-penalties__scale-of-recent-enforcement.csv) | Scale of recent enforcement | 5 |
 | [`fsca-enforcement-and-penalties__what-a-trader-should-check.csv`](data/regulation/fsca-enforcement-and-penalties__what-a-trader-should-check.csv) | What a trader should check | 5 |
+| [`fsca-enforcement-and-penalties__how-debarment-works.csv`](data/regulation/fsca-enforcement-and-penalties__how-debarment-works.csv) | How debarment works | 6 |
+| [`fsca-enforcement-and-penalties__what-to-check-before-trusting-advice.csv`](data/regulation/fsca-enforcement-and-penalties__what-to-check-before-trusting-advice.csv) | What to check before trusting advice | 5 |
+| [`fsca-enforcement-and-penalties__common-misunderstandings.csv`](data/regulation/fsca-enforcement-and-penalties__common-misunderstandings.csv) | Common misunderstandings | 5 |
 
 ### [FSCA FSP Licence Categories](https://www.tradeanswers.co.za/fsca-fsp-licence-categories.html)
 
@@ -585,6 +605,9 @@ Figures last checked: 2026-11-19 · JSON: [`json/fsca-fsp-licence-categories.jso
 | [`fsca-fsp-licence-categories__the-categories.csv`](data/regulation/fsca-fsp-licence-categories__the-categories.csv) | The categories | 6 |
 | [`fsca-fsp-licence-categories__what-a-trader-should-check.csv`](data/regulation/fsca-fsp-licence-categories__what-a-trader-should-check.csv) | What a trader should check | 5 |
 | [`fsca-fsp-licence-categories__which-category-covers-what-a-trader-meets.csv`](data/regulation/fsca-fsp-licence-categories__which-category-covers-what-a-trader-meets.csv) | Which category covers what a trader meets | 6 |
+| [`fsca-fsp-licence-categories__what-each-field-on-the-record-means.csv`](data/regulation/fsca-fsp-licence-categories__what-each-field-on-the-record-means.csv) | What each field on the record means | 7 |
+| [`fsca-fsp-licence-categories__what-should-stop-you.csv`](data/regulation/fsca-fsp-licence-categories__what-should-stop-you.csv) | What should stop you | 5 |
+| [`fsca-fsp-licence-categories__what-each-status-means-for-you.csv`](data/regulation/fsca-fsp-licence-categories__what-each-status-means-for-you.csv) | What each status means for you | 5 |
 
 ### [Leverage and Margin Limits Reference](https://www.tradeanswers.co.za/leverage-and-margin-limits-reference.html)
 
@@ -657,6 +680,7 @@ Figures last checked: 2026-11-19 · JSON: [`json/south-african-broker-account-ty
 | [`south-african-broker-account-types__the-main-types.csv`](data/regulation/south-african-broker-account-types__the-main-types.csv) | The main types | 5 |
 | [`south-african-broker-account-types__what-each-actually-costs-on-one-standard-lot.csv`](data/regulation/south-african-broker-account-types__what-each-actually-costs-on-one-standard-lot.csv) | What each actually costs on one standard lot | 4 |
 | [`south-african-broker-account-types__what-to-check-before-choosing.csv`](data/regulation/south-african-broker-account-types__what-to-check-before-choosing.csv) | What to check before choosing | 5 |
+| [`south-african-broker-account-types__monthly-saving-on-a-raw-account-against-a-standard-one.csv`](data/regulation/south-african-broker-account-types__monthly-saving-on-a-raw-account-against-a-standard-one.csv) | Monthly saving on a raw account against a standard one | 4 |
 
 ### [South African Financial Laws Reference](https://www.tradeanswers.co.za/south-african-financial-laws-reference.html)
 
@@ -681,6 +705,9 @@ Figures last checked: 2026-11-19 · JSON: [`json/south-african-ombudsman-schemes
 | [`south-african-ombudsman-schemes__who-handles-what.csv`](data/regulation/south-african-ombudsman-schemes__who-handles-what.csv) | Who handles what | 5 |
 | [`south-african-ombudsman-schemes__what-each-requires-before-it-will-act.csv`](data/regulation/south-african-ombudsman-schemes__what-each-requires-before-it-will-act.csv) | What each requires before it will act | 5 |
 | [`south-african-ombudsman-schemes__what-it-cannot-do-for-you.csv`](data/regulation/south-african-ombudsman-schemes__what-it-cannot-do-for-you.csv) | What it cannot do for you | 5 |
+| [`south-african-ombudsman-schemes__how-it-works.csv`](data/regulation/south-african-ombudsman-schemes__how-it-works.csv) | How it works | 5 |
+| [`south-african-ombudsman-schemes__scope-and-limits.csv`](data/regulation/south-african-ombudsman-schemes__scope-and-limits.csv) | Scope and limits | 6 |
+| [`south-african-ombudsman-schemes__what-the-ombud-can-and-cannot-do.csv`](data/regulation/south-african-ombudsman-schemes__what-the-ombud-can-and-cannot-do.csv) | What the Ombud can and cannot do | 6 |
 
 ## Tax
 
@@ -708,6 +735,10 @@ Figures last checked: 2026-11-19 · JSON: [`json/capital-gains-tax-rates-and-exc
 | [`capital-gains-tax-rates-and-exclusions__exclusions.csv`](data/tax/capital-gains-tax-rates-and-exclusions__exclusions.csv) | Exclusions | 5 |
 | [`capital-gains-tax-rates-and-exclusions__tax-on-a-gain-individual-after-the-r50-000-annual-exclusion-2026-27.csv`](data/tax/capital-gains-tax-rates-and-exclusions__tax-on-a-gain-individual-after-the-r50-000-annual-exclusion-2026-27.csv) | Tax on a gain, individual, after the R50,000 annual exclusion (2026/27) | 4 |
 | [`capital-gains-tax-rates-and-exclusions__inclusion-rates-and-exclusions-across-recent-years.csv`](data/tax/capital-gains-tax-rates-and-exclusions__inclusion-rates-and-exclusions-across-recent-years.csv) | Inclusion rates and exclusions across recent years | 14 |
+| [`capital-gains-tax-rates-and-exclusions__cgt-payable-in-rand-individual-under-65-full-r50-000-annual-exclusion-available.csv`](data/tax/capital-gains-tax-rates-and-exclusions__cgt-payable-in-rand-individual-under-65-full-r50-000-annual-exclusion-available.csv) | CGT payable in rand, individual under 65, full R50,000 annual exclusion available | 10 |
+| [`capital-gains-tax-rates-and-exclusions__effective-cgt-rate-on-the-gain.csv`](data/tax/capital-gains-tax-rates-and-exclusions__effective-cgt-rate-on-the-gain.csv) | Effective CGT rate on the gain | 10 |
+| [`capital-gains-tax-rates-and-exclusions__effective-cgt-rate-by-marginal-bracket-2026-27.csv`](data/tax/capital-gains-tax-rates-and-exclusions__effective-cgt-rate-by-marginal-bracket-2026-27.csv) | Effective CGT rate by marginal bracket, 2026/27 | 7 |
+| [`capital-gains-tax-rates-and-exclusions__capital-gains-tax-in-three-cases.csv`](data/tax/capital-gains-tax-rates-and-exclusions__capital-gains-tax-in-three-cases.csv) | Capital gains tax in three cases | 3 |
 
 ### [Company Tax Rates Reference](https://www.tradeanswers.co.za/company-tax-rates-reference.html)
 
@@ -758,6 +789,7 @@ Figures last checked: 2026-11-19 · JSON: [`json/interest-and-dividend-exemption
 | [`interest-and-dividend-exemptions__the-exemptions.csv`](data/tax/interest-and-dividend-exemptions__the-exemptions.csv) | The exemptions | 5 |
 | [`interest-and-dividend-exemptions__what-the-interest-exemption-is-worth.csv`](data/tax/interest-and-dividend-exemptions__what-the-interest-exemption-is-worth.csv) | What the interest exemption is worth | 6 |
 | [`interest-and-dividend-exemptions__withholding-on-payments-to-non-residents.csv`](data/tax/interest-and-dividend-exemptions__withholding-on-payments-to-non-residents.csv) | Withholding on payments to non-residents | 7 |
+| [`interest-and-dividend-exemptions__tax-on-r37-500-of-interest.csv`](data/tax/interest-and-dividend-exemptions__tax-on-r37-500-of-interest.csv) | Tax on R37,500 of interest | 4 |
 
 ### [JSE Derivatives and SAFEX Reference](https://www.tradeanswers.co.za/jse-derivatives-safex-reference.html)
 
@@ -809,7 +841,7 @@ Figures last checked: 2026-11-19 · JSON: [`json/retirement-fund-contribution-li
 
 ### [Retirement Lump Sum Tax Tables](https://www.tradeanswers.co.za/retirement-lump-sum-tax-calculator.html)
 
-SARS retirement lump sum tax tables 2026/27: the retirement table (first R550,000 tax free), the withdrawal table (first R27,500) and tax on common amounts.
+Retirement lump sum tax calculator: SARS tax on a pension, provident fund or RA lump sum at retirement, death or retrenchment, with the first R550,000 tax free.
 
 Figures last checked: 2026-11-19 · JSON: [`json/retirement-lump-sum-tax-tables.json`](json/retirement-lump-sum-tax-tables.json) · API: `https://www.tradeanswers.co.za/api/v1/retirement-lump-sum-tax-tables.json`
 
@@ -831,11 +863,12 @@ Figures last checked: 2026-11-19 · JSON: [`json/sars-income-tax-tables.json`](j
 |---|---|---|
 | [`sars-income-tax-tables__2026-27-brackets-1-march-2026-to-28-february-2027.csv`](data/tax/sars-income-tax-tables__2026-27-brackets-1-march-2026-to-28-february-2027.csv) | 2026/27 brackets, 1 March 2026 to 28 February 2027 | 7 |
 | [`sars-income-tax-tables__rebates.csv`](data/tax/sars-income-tax-tables__rebates.csv) | Rebates | 3 |
+| [`sars-income-tax-tables__medical-scheme-fees-tax-credit.csv`](data/tax/sars-income-tax-tables__medical-scheme-fees-tax-credit.csv) | Medical scheme fees tax credit | 3 |
 | [`sars-income-tax-tables__tax-thresholds-the-income-below-which-no-tax-is-due.csv`](data/tax/sars-income-tax-tables__tax-thresholds-the-income-below-which-no-tax-is-due.csv) | Tax thresholds, the income below which no tax is due | 3 |
 | [`sars-income-tax-tables__the-same-brackets-in-the-two-preceding-years.csv`](data/tax/sars-income-tax-tables__the-same-brackets-in-the-two-preceding-years.csv) | The same brackets in the two preceding years | 3 |
 | [`sars-income-tax-tables__tax-payable-at-common-income-levels-2026-27-under-65.csv`](data/tax/sars-income-tax-tables__tax-payable-at-common-income-levels-2026-27-under-65.csv) | Tax payable at common income levels, 2026/27, under 65 | 6 |
 | [`sars-income-tax-tables__brackets-rebates-and-thresholds-across-recent-years.csv`](data/tax/sars-income-tax-tables__brackets-rebates-and-thresholds-across-recent-years.csv) | Brackets, rebates and thresholds across recent years | 12 |
-| [`sars-income-tax-tables__medical-scheme-fees-tax-credit.csv`](data/tax/sars-income-tax-tables__medical-scheme-fees-tax-credit.csv) | Medical scheme fees tax credit | 3 |
+| [`sars-income-tax-tables__tax-for-three-people-2026-27.csv`](data/tax/sars-income-tax-tables__tax-for-three-people-2026-27.csv) | Tax for three people, 2026/27 | 3 |
 
 ### [SARS Interest Rates Reference](https://www.tradeanswers.co.za/sars-interest-rates-reference.html)
 
@@ -860,6 +893,10 @@ Figures last checked: 2026-11-19 · JSON: [`json/sars-tax-season-dates.json`](js
 | [`sars-tax-season-dates__the-filing-season-pattern.csv`](data/tax/sars-tax-season-dates__the-filing-season-pattern.csv) | The filing season pattern | 4 |
 | [`sars-tax-season-dates__the-tax-year-itself.csv`](data/tax/sars-tax-season-dates__the-tax-year-itself.csv) | The tax year itself | 4 |
 | [`sars-tax-season-dates__the-year-end-to-end.csv`](data/tax/sars-tax-season-dates__the-year-end-to-end.csv) | The year end to end | 6 |
+| [`sars-tax-season-dates__the-provisional-tax-cycle.csv`](data/tax/sars-tax-season-dates__the-provisional-tax-cycle.csv) | The provisional tax cycle | 4 |
+| [`sars-tax-season-dates__penalties.csv`](data/tax/sars-tax-season-dates__penalties.csv) | Penalties | 4 |
+| [`sars-tax-season-dates__what-each-irp6-payment-comes-to-by-expected-annual-income.csv`](data/tax/sars-tax-season-dates__what-each-irp6-payment-comes-to-by-expected-annual-income.csv) | What each IRP6 payment comes to, by expected annual income | 4 |
+| [`sars-tax-season-dates__sars-dates-january-to-september-2027.csv`](data/tax/sars-tax-season-dates__sars-dates-january-to-september-2027.csv) | SARS dates, January to September 2027 | 6 |
 
 ### [Tax on a Bonus by Amount, 2026/27](https://www.tradeanswers.co.za/tax-on-a-bonus-by-amount.html)
 
@@ -896,10 +933,15 @@ Figures last checked: 2026-11-19 · JSON: [`json/transfer-duty-and-property-taxe
 | [`transfer-duty-and-property-taxes__transfer-duty-2026-27.csv`](data/tax/transfer-duty-and-property-taxes__transfer-duty-2026-27.csv) | Transfer duty, 2026/27 | 6 |
 | [`transfer-duty-and-property-taxes__transfer-duty-or-vat.csv`](data/tax/transfer-duty-and-property-taxes__transfer-duty-or-vat.csv) | Transfer duty or VAT | 4 |
 | [`transfer-duty-and-property-taxes__what-a-purchase-actually-costs.csv`](data/tax/transfer-duty-and-property-taxes__what-a-purchase-actually-costs.csv) | What a purchase actually costs | 5 |
+| [`transfer-duty-and-property-taxes__transfer-costs-for-a-cash-purchase-buyer-s-costs-excluding-sundries.csv`](data/tax/transfer-duty-and-property-taxes__transfer-costs-for-a-cash-purchase-buyer-s-costs-excluding-sundries.csv) | Transfer costs for a cash purchase (buyer's costs, excluding sundries) | 20 |
+| [`transfer-duty-and-property-taxes__bond-registration-costs-on-a-90-percent-bond-and-the-all-in-total-with-transfer-costs.csv`](data/tax/transfer-duty-and-property-taxes__bond-registration-costs-on-a-90-percent-bond-and-the-all-in-total-with-transfer-costs.csv) | Bond registration costs on a 90% bond, and the all-in total with transfer costs | 20 |
+| [`transfer-duty-and-property-taxes__deeds-office-fees-from-1-april-2026-government-notice-7180.csv`](data/tax/transfer-duty-and-property-taxes__deeds-office-fees-from-1-april-2026-government-notice-7180.csv) | Deeds Office fees from 1 April 2026 (Government Notice 7180) | 14 |
+| [`transfer-duty-and-property-taxes__lssa-conveyancing-fee-guideline-2026-excluding-vat-applied-to-the-property-value-or-the-bond-amount.csv`](data/tax/transfer-duty-and-property-taxes__lssa-conveyancing-fee-guideline-2026-excluding-vat-applied-to-the-property-value-or-the-bond-amount.csv) | LSSA conveyancing fee guideline 2026 (excluding VAT), applied to the property value or the bond amount | 5 |
+| [`transfer-duty-and-property-taxes__transfer-duty-at-three-prices.csv`](data/tax/transfer-duty-and-property-taxes__transfer-duty-at-three-prices.csv) | Transfer duty at three prices | 3 |
 
 ### [Travel and Subsistence Allowance Rates](https://www.tradeanswers.co.za/travel-allowance-tax-calculator.html)
 
-The per-kilometre rate, the deemed cost tables and the daily subsistence amounts SARS accepts without receipts.
+How a travel allowance is taxed in South Africa: PAYE on 80% or 20%, the deduction for business kilometres from the SARS cost table, and the refund.
 
 Figures last checked: 2026-11-17 · JSON: [`json/travel-and-subsistence-allowance-rates.json`](json/travel-and-subsistence-allowance-rates.json) · API: `https://www.tradeanswers.co.za/api/v1/travel-and-subsistence-allowance-rates.json`
 
@@ -956,3 +998,4 @@ Figures last checked: 2026-11-19 · JSON: [`json/vat-rates-and-registration-thre
 | [`vat-rates-and-registration-thresholds__rates-and-thresholds.csv`](data/tax/vat-rates-and-registration-thresholds__rates-and-thresholds.csv) | Rates and thresholds | 5 |
 | [`vat-rates-and-registration-thresholds__what-each-category-means.csv`](data/tax/vat-rates-and-registration-thresholds__what-each-category-means.csv) | What each category means | 4 |
 | [`vat-rates-and-registration-thresholds__what-it-means-for-a-trader.csv`](data/tax/vat-rates-and-registration-thresholds__what-it-means-for-a-trader.csv) | What it means for a trader | 5 |
+| [`vat-rates-and-registration-thresholds__registering-or-not-on-r2-16-million-of-course-sales-a-year.csv`](data/tax/vat-rates-and-registration-thresholds__registering-or-not-on-r2-16-million-of-course-sales-a-year.csv) | Registering or not, on R2.16 million of course sales a year | 3 |

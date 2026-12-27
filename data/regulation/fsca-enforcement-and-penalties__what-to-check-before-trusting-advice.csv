@@ -1,0 +1,6 @@
+Check,Where,What you are looking for
+Is the firm licensed,FSCA FAIS register,A current FSP number
+Is the person a representative,FSCA register,Listed under that FSP
+Is the person debarred,FSCA debarment register,"Their name, any spelling"
+Has the firm been warned about,FSCA public warnings,The firm name and trading names
+Any enforcement action,FSCA enforcement matters,Penalties or directives

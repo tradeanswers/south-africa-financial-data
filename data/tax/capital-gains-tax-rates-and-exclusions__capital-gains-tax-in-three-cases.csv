@@ -1,0 +1,4 @@
+Case,Gain,Other taxable income,Capital gains tax
+Small gain,"R30,000","R400,000","R0, fully inside the exclusion"
+Moderate gain,"R80,000","R400,000","R3,720: (R80,000 − R50,000) × 40% × 31%"
+"Large gain, high earner","R500,000","R900,000","R73,800: (R500,000 − R50,000) × 40% × 41%"

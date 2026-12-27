@@ -127,6 +127,112 @@
      "Liquidity falls away into the close"
     ]
    ]
+  },
+  {
+   "title": "Sessions in South African time",
+   "file": "data/markets-and-studies/global-market-hours-and-holidays__sessions-in-south-african-time.csv",
+   "columns": [
+    "Session",
+    "Opens",
+    "Closes",
+    "Character"
+   ],
+   "rows": [
+    [
+     "Sydney",
+     "23:00 or 00:00",
+     "08:00 or 09:00",
+     "Thin, AUD and NZD pairs"
+    ],
+    [
+     "Tokyo",
+     "02:00",
+     "11:00",
+     "JPY pairs, moderate"
+    ],
+    [
+     "London",
+     "10:00 or 09:00",
+     "19:00 or 18:00",
+     "Deepest liquidity of the day"
+    ],
+    [
+     "New York",
+     "15:00 or 14:00",
+     "00:00 or 23:00",
+     "High volume, US data"
+    ],
+    [
+     "London and New York overlap",
+     "15:00 or 14:00",
+     "19:00 or 18:00",
+     "Tightest spreads, largest moves"
+    ]
+   ]
+  },
+  {
+   "title": "When each pair is most active, South African time",
+   "file": "data/markets-and-studies/global-market-hours-and-holidays__when-each-pair-is-most-active-south-african-time.csv",
+   "columns": [
+    "Pair",
+    "Most active window"
+   ],
+   "rows": [
+    [
+     "USD/ZAR",
+     "10:00 to 19:00, peaking in the overlap"
+    ],
+    [
+     "EUR/USD",
+     "10:00 to 19:00"
+    ],
+    [
+     "GBP/USD",
+     "10:00 to 19:00"
+    ],
+    [
+     "USD/JPY",
+     "02:00 to 11:00 and again in the overlap"
+    ],
+    [
+     "AUD/USD",
+     "00:00 to 09:00"
+    ],
+    [
+     "Gold",
+     "15:00 to 20:00"
+    ]
+   ]
+  },
+  {
+   "title": "The week",
+   "file": "data/markets-and-studies/global-market-hours-and-holidays__the-week.csv",
+   "columns": [
+    "Time",
+    "What happens"
+   ],
+   "rows": [
+    [
+     "Sunday about 23:00",
+     "Sydney opens, the week begins"
+    ],
+    [
+     "Monday to Thursday",
+     "Continuous trading"
+    ],
+    [
+     "Friday about 23:00",
+     "New York closes, the week ends"
+    ],
+    [
+     "Weekend",
+     "No trading; gaps at the open are common"
+    ],
+    [
+     "Daily rollover, about 00:00",
+     "Swap charged or credited, spreads widen briefly"
+    ]
+   ]
   }
  ],
  "api_url": "https://www.tradeanswers.co.za/api/v1/global-market-hours-and-holidays.json"

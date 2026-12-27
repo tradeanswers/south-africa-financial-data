@@ -399,6 +399,166 @@
    }
   },
   {
+   "name": "capital-gains-tax-rates-and-exclusions-cgt-payable-in-rand-individual-under-65-full-r50-000-annual-exclusion-available",
+   "path": "data/tax/capital-gains-tax-rates-and-exclusions__cgt-payable-in-rand-individual-under-65-full-r50-000-annual-exclusion-available.csv",
+   "title": "Capital Gains Tax Rates and Exclusions: CGT payable in rand, individual under 65, full R50,000 annual exclusion available",
+   "description": "Capital gains tax in South Africa: inclusion rates, the annual exclusion and other exclusions, with the tax on common gains worked out for 2026/27.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Capital Gains Tax Rates and Exclusions",
+     "path": "https://www.tradeanswers.co.za/capital-gains-tax-rates-and-exclusions.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/capital-gains-tax-rates-and-exclusions.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Capital gain",
+      "type": "string"
+     },
+     {
+      "name": "Other income R250,000",
+      "type": "string"
+     },
+     {
+      "name": "Other income R400,000",
+      "type": "string"
+     },
+     {
+      "name": "Other income R600,000",
+      "type": "string"
+     },
+     {
+      "name": "Other income R900,000",
+      "type": "string"
+     },
+     {
+      "name": "Other income R2,000,000",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "capital-gains-tax-rates-and-exclusions-effective-cgt-rate-on-the-gain",
+   "path": "data/tax/capital-gains-tax-rates-and-exclusions__effective-cgt-rate-on-the-gain.csv",
+   "title": "Capital Gains Tax Rates and Exclusions: Effective CGT rate on the gain",
+   "description": "Capital gains tax in South Africa: inclusion rates, the annual exclusion and other exclusions, with the tax on common gains worked out for 2026/27.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Capital Gains Tax Rates and Exclusions",
+     "path": "https://www.tradeanswers.co.za/capital-gains-tax-rates-and-exclusions.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/capital-gains-tax-rates-and-exclusions.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Capital gain",
+      "type": "string"
+     },
+     {
+      "name": "Other income R250,000",
+      "type": "string"
+     },
+     {
+      "name": "Other income R400,000",
+      "type": "string"
+     },
+     {
+      "name": "Other income R600,000",
+      "type": "string"
+     },
+     {
+      "name": "Other income R900,000",
+      "type": "string"
+     },
+     {
+      "name": "Other income R2,000,000",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "capital-gains-tax-rates-and-exclusions-effective-cgt-rate-by-marginal-bracket-2026-27",
+   "path": "data/tax/capital-gains-tax-rates-and-exclusions__effective-cgt-rate-by-marginal-bracket-2026-27.csv",
+   "title": "Capital Gains Tax Rates and Exclusions: Effective CGT rate by marginal bracket, 2026/27",
+   "description": "Capital gains tax in South Africa: inclusion rates, the annual exclusion and other exclusions, with the tax on common gains worked out for 2026/27.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Capital Gains Tax Rates and Exclusions",
+     "path": "https://www.tradeanswers.co.za/capital-gains-tax-rates-and-exclusions.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/capital-gains-tax-rates-and-exclusions.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Marginal rate",
+      "type": "string"
+     },
+     {
+      "name": "Effective CGT rate (40% inclusion)",
+      "type": "string"
+     },
+     {
+      "name": "Taxable income band 2026/27",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "capital-gains-tax-rates-and-exclusions-capital-gains-tax-in-three-cases",
+   "path": "data/tax/capital-gains-tax-rates-and-exclusions__capital-gains-tax-in-three-cases.csv",
+   "title": "Capital Gains Tax Rates and Exclusions: Capital gains tax in three cases",
+   "description": "Capital gains tax in South Africa: inclusion rates, the annual exclusion and other exclusions, with the tax on common gains worked out for 2026/27.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Capital Gains Tax Rates and Exclusions",
+     "path": "https://www.tradeanswers.co.za/capital-gains-tax-rates-and-exclusions.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/capital-gains-tax-rates-and-exclusions.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Case",
+      "type": "string"
+     },
+     {
+      "name": "Gain",
+      "type": "string"
+     },
+     {
+      "name": "Other taxable income",
+      "type": "string"
+     },
+     {
+      "name": "Capital gains tax",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "card-and-cross-border-payment-fees-what-a-foreign-card-transaction-costs",
    "path": "data/banking-and-payments/card-and-cross-border-payment-fees__what-a-foreign-card-transaction-costs.csv",
    "title": "Card and Cross-Border Payment Fees: What a foreign card transaction costs",
@@ -898,6 +1058,39 @@
    }
   },
   {
+   "name": "crypto-payment-rails-reference-moving-1-000-offshore",
+   "path": "data/banking-and-payments/crypto-payment-rails-reference__moving-1-000-offshore.csv",
+   "title": "Crypto Payment Rails Reference: Moving $1,000 offshore",
+   "description": "How stablecoin transfers compare with banking rails on cost and speed, what exchange control says about them, and how SARS treats each step.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Crypto Payment Rails Reference",
+     "path": "https://www.tradeanswers.co.za/crypto-payment-rails-reference.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/crypto-payment-rails-reference.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Step",
+      "type": "string"
+     },
+     {
+      "name": "Bank SWIFT transfer",
+      "type": "string"
+     },
+     {
+      "name": "Stablecoin route",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "dividend-withholding-tax-by-country-south-african-dividends",
    "path": "data/tax/dividend-withholding-tax-by-country__south-african-dividends.csv",
    "title": "Dividend Withholding Tax by Country: South African dividends",
@@ -1232,47 +1425,6 @@
    }
   },
   {
-   "name": "exchange-control-allowances-the-offshore-allowances-over-time",
-   "path": "data/regulation/exchange-control-allowances__the-offshore-allowances-over-time.csv",
-   "title": "Exchange Control Allowances: The offshore allowances over time",
-   "description": "South African exchange control allowances, the R2 million single discretionary allowance and foreign investment allowance, and how an offshore transfer works.",
-   "format": "csv",
-   "mediatype": "text/csv",
-   "encoding": "utf-8",
-   "sources": [
-    {
-     "title": "Exchange Control Allowances",
-     "path": "https://www.tradeanswers.co.za/exchange-control-allowances.html"
-    }
-   ],
-   "x-figures-current-at": "2026-11-19",
-   "x-api-url": "https://www.tradeanswers.co.za/api/v1/exchange-control-allowances.json",
-   "schema": {
-    "fields": [
-     {
-      "name": "Period",
-      "type": "string"
-     },
-     {
-      "name": "Single discretionary (SDA)",
-      "type": "string"
-     },
-     {
-      "name": "Foreign investment (FIA)",
-      "type": "string"
-     },
-     {
-      "name": "Combined",
-      "type": "string"
-     },
-     {
-      "name": "What changed",
-      "type": "string"
-     }
-    ]
-   }
-  },
-  {
    "name": "exchange-control-allowances-what-each-allowance-needs",
    "path": "data/regulation/exchange-control-allowances__what-each-allowance-needs.csv",
    "title": "Exchange Control Allowances: What each allowance needs",
@@ -1399,6 +1551,47 @@
      },
      {
       "name": "Why",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "exchange-control-allowances-the-offshore-allowances-over-time",
+   "path": "data/regulation/exchange-control-allowances__the-offshore-allowances-over-time.csv",
+   "title": "Exchange Control Allowances: The offshore allowances over time",
+   "description": "South African exchange control allowances, the R2 million single discretionary allowance and foreign investment allowance, and how an offshore transfer works.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Exchange Control Allowances",
+     "path": "https://www.tradeanswers.co.za/exchange-control-allowances.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/exchange-control-allowances.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Period",
+      "type": "string"
+     },
+     {
+      "name": "Single discretionary (SDA)",
+      "type": "string"
+     },
+     {
+      "name": "Foreign investment (FIA)",
+      "type": "string"
+     },
+     {
+      "name": "Combined",
+      "type": "string"
+     },
+     {
+      "name": "What changed",
       "type": "string"
      }
     ]
@@ -1900,6 +2093,97 @@
    }
   },
   {
+   "name": "fsca-enforcement-and-penalties-how-debarment-works",
+   "path": "data/regulation/fsca-enforcement-and-penalties__how-debarment-works.csv",
+   "title": "FSCA Enforcement and Penalties: How debarment works",
+   "description": "FSCA enforcement in South Africa: penalties, fines, investigations and the debarment register, and how to check whether a person is debarred.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "FSCA Enforcement and Penalties",
+     "path": "https://www.tradeanswers.co.za/fsca-enforcement-and-penalties.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-17",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/fsca-enforcement-and-penalties.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Item",
+      "type": "string"
+     },
+     {
+      "name": "Rule",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fsca-enforcement-and-penalties-what-to-check-before-trusting-advice",
+   "path": "data/regulation/fsca-enforcement-and-penalties__what-to-check-before-trusting-advice.csv",
+   "title": "FSCA Enforcement and Penalties: What to check before trusting advice",
+   "description": "FSCA enforcement in South Africa: penalties, fines, investigations and the debarment register, and how to check whether a person is debarred.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "FSCA Enforcement and Penalties",
+     "path": "https://www.tradeanswers.co.za/fsca-enforcement-and-penalties.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-17",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/fsca-enforcement-and-penalties.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Check",
+      "type": "string"
+     },
+     {
+      "name": "Where",
+      "type": "string"
+     },
+     {
+      "name": "What you are looking for",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fsca-enforcement-and-penalties-common-misunderstandings",
+   "path": "data/regulation/fsca-enforcement-and-penalties__common-misunderstandings.csv",
+   "title": "FSCA Enforcement and Penalties: Common misunderstandings",
+   "description": "FSCA enforcement in South Africa: penalties, fines, investigations and the debarment register, and how to check whether a person is debarred.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "FSCA Enforcement and Penalties",
+     "path": "https://www.tradeanswers.co.za/fsca-enforcement-and-penalties.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-17",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/fsca-enforcement-and-penalties.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Belief",
+      "type": "string"
+     },
+     {
+      "name": "Reality",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "fsca-fsp-licence-categories-the-categories",
    "path": "data/regulation/fsca-fsp-licence-categories__the-categories.csv",
    "title": "FSCA FSP Licence Categories: The categories",
@@ -1981,6 +2265,93 @@
      },
      {
       "name": "Category required",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fsca-fsp-licence-categories-what-each-field-on-the-record-means",
+   "path": "data/regulation/fsca-fsp-licence-categories__what-each-field-on-the-record-means.csv",
+   "title": "FSCA FSP Licence Categories: What each field on the record means",
+   "description": "How to verify an FSP licence on the FSCA register, what each licence category allows, and what a licence does and does not protect you against.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "FSCA FSP Licence Categories",
+     "path": "https://www.tradeanswers.co.za/fsca-fsp-licence-categories.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/fsca-fsp-licence-categories.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Field",
+      "type": "string"
+     },
+     {
+      "name": "What to read from it",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fsca-fsp-licence-categories-what-should-stop-you",
+   "path": "data/regulation/fsca-fsp-licence-categories__what-should-stop-you.csv",
+   "title": "FSCA FSP Licence Categories: What should stop you",
+   "description": "How to verify an FSP licence on the FSCA register, what each licence category allows, and what a licence does and does not protect you against.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "FSCA FSP Licence Categories",
+     "path": "https://www.tradeanswers.co.za/fsca-fsp-licence-categories.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/fsca-fsp-licence-categories.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Finding",
+      "type": "string"
+     },
+     {
+      "name": "Why it matters",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fsca-fsp-licence-categories-what-each-status-means-for-you",
+   "path": "data/regulation/fsca-fsp-licence-categories__what-each-status-means-for-you.csv",
+   "title": "FSCA FSP Licence Categories: What each status means for you",
+   "description": "How to verify an FSP licence on the FSCA register, what each licence category allows, and what a licence does and does not protect you against.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "FSCA FSP Licence Categories",
+     "path": "https://www.tradeanswers.co.za/fsca-fsp-licence-categories.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/fsca-fsp-licence-categories.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Status",
+      "type": "string"
+     },
+     {
+      "name": "What it means",
       "type": "string"
      }
     ]
@@ -2076,6 +2447,101 @@
      },
      {
       "name": "Effect",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "global-market-hours-and-holidays-sessions-in-south-african-time",
+   "path": "data/markets-and-studies/global-market-hours-and-holidays__sessions-in-south-african-time.csv",
+   "title": "Global Market Hours and Holidays: Sessions in South African time",
+   "description": "Global market hours and holidays in South African time, including forex sessions, the JSE and major exchanges through the year.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Global Market Hours and Holidays",
+     "path": "https://www.tradeanswers.co.za/global-market-hours-and-holidays.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/global-market-hours-and-holidays.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Session",
+      "type": "string"
+     },
+     {
+      "name": "Opens",
+      "type": "string"
+     },
+     {
+      "name": "Closes",
+      "type": "string"
+     },
+     {
+      "name": "Character",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "global-market-hours-and-holidays-when-each-pair-is-most-active-south-african-time",
+   "path": "data/markets-and-studies/global-market-hours-and-holidays__when-each-pair-is-most-active-south-african-time.csv",
+   "title": "Global Market Hours and Holidays: When each pair is most active, South African time",
+   "description": "Global market hours and holidays in South African time, including forex sessions, the JSE and major exchanges through the year.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Global Market Hours and Holidays",
+     "path": "https://www.tradeanswers.co.za/global-market-hours-and-holidays.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/global-market-hours-and-holidays.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Pair",
+      "type": "string"
+     },
+     {
+      "name": "Most active window",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "global-market-hours-and-holidays-the-week",
+   "path": "data/markets-and-studies/global-market-hours-and-holidays__the-week.csv",
+   "title": "Global Market Hours and Holidays: The week",
+   "description": "Global market hours and holidays in South African time, including forex sessions, the JSE and major exchanges through the year.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Global Market Hours and Holidays",
+     "path": "https://www.tradeanswers.co.za/global-market-hours-and-holidays.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/global-market-hours-and-holidays.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Time",
+      "type": "string"
+     },
+     {
+      "name": "What happens",
       "type": "string"
      }
     ]
@@ -2407,6 +2873,39 @@
    }
   },
   {
+   "name": "interest-and-dividend-exemptions-tax-on-r37-500-of-interest",
+   "path": "data/tax/interest-and-dividend-exemptions__tax-on-r37-500-of-interest.csv",
+   "title": "Interest and Dividend Exemptions: Tax on R37,500 of interest",
+   "description": "The annual interest exemption by age, how foreign dividends are partly exempt, and what is left taxable after each.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Interest and Dividend Exemptions",
+     "path": "https://www.tradeanswers.co.za/interest-and-dividend-exemptions.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/interest-and-dividend-exemptions.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Item",
+      "type": "string"
+     },
+     {
+      "name": "Under 65",
+      "type": "string"
+     },
+     {
+      "name": "65 and over",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "jse-agricultural-commodity-futures-the-main-contracts",
    "path": "data/jse/jse-agricultural-commodity-futures__the-main-contracts.csv",
    "title": "JSE Agricultural Commodity Futures: The main contracts",
@@ -2591,6 +3090,109 @@
      },
      {
       "name": "Meaning",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "jse-bond-market-reference-benchmark-bonds",
+   "path": "data/jse/jse-bond-market-reference__benchmark-bonds.csv",
+   "title": "JSE Bond Market Reference: Benchmark bonds",
+   "description": "The JSE bond market and South African government bond yields: how bonds trade, benchmark yields and what moves them.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "JSE Bond Market Reference",
+     "path": "https://www.tradeanswers.co.za/jse-bond-market-reference.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/jse-bond-market-reference.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Code",
+      "type": "string"
+     },
+     {
+      "name": "Maturity",
+      "type": "integer"
+     },
+     {
+      "name": "Approximate yield",
+      "type": "string"
+     },
+     {
+      "name": "Role",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "jse-bond-market-reference-the-curve-and-what-shapes-it",
+   "path": "data/jse/jse-bond-market-reference__the-curve-and-what-shapes-it.csv",
+   "title": "JSE Bond Market Reference: The curve and what shapes it",
+   "description": "The JSE bond market and South African government bond yields: how bonds trade, benchmark yields and what moves them.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "JSE Bond Market Reference",
+     "path": "https://www.tradeanswers.co.za/jse-bond-market-reference.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/jse-bond-market-reference.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Segment",
+      "type": "string"
+     },
+     {
+      "name": "Driven mainly by",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "jse-bond-market-reference-yield-against-a-repo-linked-alternative",
+   "path": "data/jse/jse-bond-market-reference__yield-against-a-repo-linked-alternative.csv",
+   "title": "JSE Bond Market Reference: Yield against a repo-linked alternative",
+   "description": "The JSE bond market and South African government bond yields: how bonds trade, benchmark yields and what moves them.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "JSE Bond Market Reference",
+     "path": "https://www.tradeanswers.co.za/jse-bond-market-reference.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/jse-bond-market-reference.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Instrument",
+      "type": "string"
+     },
+     {
+      "name": "Yield",
+      "type": "string"
+     },
+     {
+      "name": "Rate risk",
+      "type": "string"
+     },
+     {
+      "name": "Credit risk",
       "type": "string"
      }
     ]
@@ -2987,6 +3589,35 @@
      },
      {
       "name": "What to watch",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "jse-listing-requirements-what-the-rules-let-an-investor-check",
+   "path": "data/jse/jse-listing-requirements__what-the-rules-let-an-investor-check.csv",
+   "title": "JSE Listing Requirements: What the rules let an investor check",
+   "description": "What a company needs to list on the Main Board or AltX, the ongoing obligations, and what each board means for an investor.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "JSE Listing Requirements",
+     "path": "https://www.tradeanswers.co.za/jse-listing-requirements.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/jse-listing-requirements.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Rule",
+      "type": "string"
+     },
+     {
+      "name": "What to check",
       "type": "string"
      }
     ]
@@ -3433,6 +4064,68 @@
      },
      {
       "name": "Date",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "jse-trading-hours-and-holidays-weekdays-the-jse-is-closed-december-2026-to-december-2027",
+   "path": "data/jse/jse-trading-hours-and-holidays__weekdays-the-jse-is-closed-december-2026-to-december-2027.csv",
+   "title": "JSE Trading Hours and Holidays: Weekdays the JSE is closed, December 2026 to December 2027",
+   "description": "When the JSE opens, closes and runs its auctions in South African time, and the public holidays on which the exchange does not trade.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "JSE Trading Hours and Holidays",
+     "path": "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/jse-trading-hours-and-holidays.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Date",
+      "type": "string"
+     },
+     {
+      "name": "Holiday",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "jse-trading-hours-and-holidays-shortened-trading-days",
+   "path": "data/jse/jse-trading-hours-and-holidays__shortened-trading-days.csv",
+   "title": "JSE Trading Hours and Holidays: Shortened trading days, December 2026",
+   "description": "When the JSE opens, closes and runs its auctions in South African time, and the public holidays on which the exchange does not trade.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "JSE Trading Hours and Holidays",
+     "path": "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/jse-trading-hours-and-holidays.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Date",
+      "type": "string"
+     },
+     {
+      "name": "Session",
+      "type": "string"
+     },
+     {
+      "name": "Day",
       "type": "string"
      }
     ]
@@ -3999,6 +4692,35 @@
    }
   },
   {
+   "name": "payment-disputes-and-chargebacks-steps-for-a-card-dispute",
+   "path": "data/banking-and-payments/payment-disputes-and-chargebacks__steps-for-a-card-dispute.csv",
+   "title": "Payment Disputes and Chargebacks: Steps for a card dispute",
+   "description": "When a card payment can be reversed, the time limits, what a disputed EFT can and cannot do, and where to complain when a payment goes wrong.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Payment Disputes and Chargebacks",
+     "path": "https://www.tradeanswers.co.za/payment-disputes-and-chargebacks.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/payment-disputes-and-chargebacks.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Step",
+      "type": "integer"
+     },
+     {
+      "name": "What to do",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "popia-for-financial-services-what-popia-requires",
    "path": "data/regulation/popia-for-financial-services__what-popia-requires.csv",
    "title": "POPIA for Financial Services: What POPIA requires",
@@ -4390,7 +5112,7 @@
    "name": "retirement-lump-sum-tax-tables-retirement-death-and-severance-table-lifetime-cumulative",
    "path": "data/tax/retirement-lump-sum-tax-tables__retirement-death-and-severance-table-lifetime-cumulative.csv",
    "title": "Retirement Lump Sum Tax Tables: Retirement, death and severance table (lifetime cumulative)",
-   "description": "SARS retirement lump sum tax tables 2026/27: the retirement table (first R550,000 tax free), the withdrawal table (first R27,500) and tax on common amounts.",
+   "description": "Retirement lump sum tax calculator: SARS tax on a pension, provident fund or RA lump sum at retirement, death or retrenchment, with the first R550,000 tax free.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -4419,7 +5141,7 @@
    "name": "retirement-lump-sum-tax-tables-withdrawal-table-resignation-dismissal-divorce-lifetime-cumulative",
    "path": "data/tax/retirement-lump-sum-tax-tables__withdrawal-table-resignation-dismissal-divorce-lifetime-cumulative.csv",
    "title": "Retirement Lump Sum Tax Tables: Withdrawal table: resignation, dismissal, divorce (lifetime cumulative)",
-   "description": "SARS retirement lump sum tax tables 2026/27: the retirement table (first R550,000 tax free), the withdrawal table (first R27,500) and tax on common amounts.",
+   "description": "Retirement lump sum tax calculator: SARS tax on a pension, provident fund or RA lump sum at retirement, death or retrenchment, with the first R550,000 tax free.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -4448,7 +5170,7 @@
    "name": "retirement-lump-sum-tax-tables-tax-on-common-amounts-first-lump-sum-ever-taken",
    "path": "data/tax/retirement-lump-sum-tax-tables__tax-on-common-amounts-first-lump-sum-ever-taken.csv",
    "title": "Retirement Lump Sum Tax Tables: Tax on common amounts, first lump sum ever taken",
-   "description": "SARS retirement lump sum tax tables 2026/27: the retirement table (first R550,000 tax free), the withdrawal table (first R27,500) and tax on common amounts.",
+   "description": "Retirement lump sum tax calculator: SARS tax on a pension, provident fund or RA lump sum at retirement, death or retrenchment, with the first R550,000 tax free.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -4489,7 +5211,7 @@
    "name": "retirement-lump-sum-tax-tables-which-earlier-lump-sums-count-towards-the-tables",
    "path": "data/tax/retirement-lump-sum-tax-tables__which-earlier-lump-sums-count-towards-the-tables.csv",
    "title": "Retirement Lump Sum Tax Tables: Which earlier lump sums count towards the tables",
-   "description": "SARS retirement lump sum tax tables 2026/27: the retirement table (first R550,000 tax free), the withdrawal table (first R27,500) and tax on common amounts.",
+   "description": "Retirement lump sum tax calculator: SARS tax on a pension, provident fund or RA lump sum at retirement, death or retrenchment, with the first R550,000 tax free.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -4518,7 +5240,7 @@
    "name": "retirement-lump-sum-tax-tables-how-earlier-lump-sums-change-the-tax-on-a-r400-000-retirement-lump-sum",
    "path": "data/tax/retirement-lump-sum-tax-tables__how-earlier-lump-sums-change-the-tax-on-a-r400-000-retirement-lump-sum.csv",
    "title": "Retirement Lump Sum Tax Tables: How earlier lump sums change the tax on a R400,000 retirement lump sum",
-   "description": "SARS retirement lump sum tax tables 2026/27: the retirement table (first R550,000 tax free), the withdrawal table (first R27,500) and tax on common amounts.",
+   "description": "Retirement lump sum tax calculator: SARS tax on a pension, provident fund or RA lump sum at retirement, death or retrenchment, with the first R550,000 tax free.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -5138,6 +5860,187 @@
    }
   },
   {
+   "name": "sarb-repo-rate-history-prime-alongside-the-repo-rate",
+   "path": "data/economy-and-rates/sarb-repo-rate-history__prime-alongside-the-repo-rate.csv",
+   "title": "SARB Repo Rate History: Prime alongside the repo rate",
+   "description": "SARB repo rate and prime lending rate history: every change, the date it took effect and the current rates, with prime 3.5 points above repo since 2001.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "SARB Repo Rate History",
+     "path": "https://www.tradeanswers.co.za/sarb-repo-rate-history.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/sarb-repo-rate-history.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Effective from",
+      "type": "string"
+     },
+     {
+      "name": "Repo",
+      "type": "string"
+     },
+     {
+      "name": "Prime",
+      "type": "string"
+     },
+     {
+      "name": "Spread",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "sarb-repo-rate-history-what-prime-prices",
+   "path": "data/economy-and-rates/sarb-repo-rate-history__what-prime-prices.csv",
+   "title": "SARB Repo Rate History: What prime prices",
+   "description": "SARB repo rate and prime lending rate history: every change, the date it took effect and the current rates, with prime 3.5 points above repo since 2001.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "SARB Repo Rate History",
+     "path": "https://www.tradeanswers.co.za/sarb-repo-rate-history.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/sarb-repo-rate-history.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Product",
+      "type": "string"
+     },
+     {
+      "name": "Typical pricing",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "sarb-repo-rate-history-prime-at-each-turning-point",
+   "path": "data/economy-and-rates/sarb-repo-rate-history__prime-at-each-turning-point.csv",
+   "title": "SARB Repo Rate History: Prime at each turning point",
+   "description": "SARB repo rate and prime lending rate history: every change, the date it took effect and the current rates, with prime 3.5 points above repo since 2001.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "SARB Repo Rate History",
+     "path": "https://www.tradeanswers.co.za/sarb-repo-rate-history.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/sarb-repo-rate-history.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Date",
+      "type": "string"
+     },
+     {
+      "name": "Repo",
+      "type": "string"
+     },
+     {
+      "name": "Prime",
+      "type": "string"
+     },
+     {
+      "name": "What it marked",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "sarb-repo-rate-history-monthly-instalment-at-prime-over-twenty-years",
+   "path": "data/economy-and-rates/sarb-repo-rate-history__monthly-instalment-at-prime-over-twenty-years.csv",
+   "title": "SARB Repo Rate History: Monthly instalment at prime over twenty years",
+   "description": "SARB repo rate and prime lending rate history: every change, the date it took effect and the current rates, with prime 3.5 points above repo since 2001.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "SARB Repo Rate History",
+     "path": "https://www.tradeanswers.co.za/sarb-repo-rate-history.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/sarb-repo-rate-history.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Loan",
+      "type": "string"
+     },
+     {
+      "name": "At 10.25%",
+      "type": "string"
+     },
+     {
+      "name": "At 10.75%",
+      "type": "string"
+     },
+     {
+      "name": "At 11.75%",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "sarb-repo-rate-history-prime-lending-rate-at-each-year-end-2000-to-2026",
+   "path": "data/economy-and-rates/sarb-repo-rate-history__prime-lending-rate-at-each-year-end-2000-to-2026.csv",
+   "title": "SARB Repo Rate History: Prime lending rate at each year end, 2000 to 2026",
+   "description": "SARB repo rate and prime lending rate history: every change, the date it took effect and the current rates, with prime 3.5 points above repo since 2001.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "SARB Repo Rate History",
+     "path": "https://www.tradeanswers.co.za/sarb-repo-rate-history.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/sarb-repo-rate-history.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Year",
+      "type": "string"
+     },
+     {
+      "name": "Prime",
+      "type": "string"
+     },
+     {
+      "name": "Repo",
+      "type": "string"
+     },
+     {
+      "name": "Spread",
+      "type": "number"
+     },
+     {
+      "name": "Monthly cost of R1m over 20 years",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "sars-income-tax-tables-2026-27-brackets-1-march-2026-to-28-february-2027",
    "path": "data/tax/sars-income-tax-tables__2026-27-brackets-1-march-2026-to-28-february-2027.csv",
    "title": "SARS Income Tax Tables: 2026/27 brackets, 1 March 2026 to 28 February 2027",
@@ -5194,6 +6097,39 @@
      },
      {
       "name": "Amount",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "sars-income-tax-tables-medical-scheme-fees-tax-credit",
+   "path": "data/tax/sars-income-tax-tables__medical-scheme-fees-tax-credit.csv",
+   "title": "SARS Income Tax Tables: Medical scheme fees tax credit",
+   "description": "The personal income tax brackets, rebates and thresholds SARS applies for the 2026/27 year of assessment, with the two years before it for comparison.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "SARS Income Tax Tables",
+     "path": "https://www.tradeanswers.co.za/sars-income-tax-tables.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/sars-income-tax-tables.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Who",
+      "type": "string"
+     },
+     {
+      "name": "2026/27, a month",
+      "type": "string"
+     },
+     {
+      "name": "2025/26, a month",
       "type": "string"
      }
     ]
@@ -5352,9 +6288,9 @@
    }
   },
   {
-   "name": "sars-income-tax-tables-medical-scheme-fees-tax-credit",
-   "path": "data/tax/sars-income-tax-tables__medical-scheme-fees-tax-credit.csv",
-   "title": "SARS Income Tax Tables: Medical scheme fees tax credit",
+   "name": "sars-income-tax-tables-tax-for-three-people-2026-27",
+   "path": "data/tax/sars-income-tax-tables__tax-for-three-people-2026-27.csv",
+   "title": "SARS Income Tax Tables: Tax for three people, 2026/27",
    "description": "The personal income tax brackets, rebates and thresholds SARS applies for the 2026/27 year of assessment, with the two years before it for comparison.",
    "format": "csv",
    "mediatype": "text/csv",
@@ -5370,15 +6306,23 @@
    "schema": {
     "fields": [
      {
-      "name": "Who",
+      "name": "Person",
       "type": "string"
      },
      {
-      "name": "2026/27, a month",
+      "name": "Taxable income",
       "type": "string"
      },
      {
-      "name": "2025/26, a month",
+      "name": "Tax for the year",
+      "type": "string"
+     },
+     {
+      "name": "Effective rate",
+      "type": "string"
+     },
+     {
+      "name": "Marginal rate",
       "type": "string"
      }
     ]
@@ -5577,6 +6521,134 @@
      },
      {
       "name": "What happens",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "sars-tax-season-dates-the-provisional-tax-cycle",
+   "path": "data/tax/sars-tax-season-dates__the-provisional-tax-cycle.csv",
+   "title": "SARS Tax Season Dates: The provisional tax cycle",
+   "description": "SARS tax season dates for individuals and provisional taxpayers, including filing deadlines and provisional tax payment dates.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "SARS Tax Season Dates",
+     "path": "https://www.tradeanswers.co.za/sars-tax-season-dates.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/sars-tax-season-dates.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Return",
+      "type": "string"
+     },
+     {
+      "name": "Period covered",
+      "type": "string"
+     },
+     {
+      "name": "Due",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "sars-tax-season-dates-penalties",
+   "path": "data/tax/sars-tax-season-dates__penalties.csv",
+   "title": "SARS Tax Season Dates: Penalties",
+   "description": "SARS tax season dates for individuals and provisional taxpayers, including filing deadlines and provisional tax payment dates.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "SARS Tax Season Dates",
+     "path": "https://www.tradeanswers.co.za/sars-tax-season-dates.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/sars-tax-season-dates.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Situation",
+      "type": "string"
+     },
+     {
+      "name": "Charge",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "sars-tax-season-dates-what-each-irp6-payment-comes-to-by-expected-annual-income",
+   "path": "data/tax/sars-tax-season-dates__what-each-irp6-payment-comes-to-by-expected-annual-income.csv",
+   "title": "SARS Tax Season Dates: What each IRP6 payment comes to, by expected annual income",
+   "description": "SARS tax season dates for individuals and provisional taxpayers, including filing deadlines and provisional tax payment dates.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "SARS Tax Season Dates",
+     "path": "https://www.tradeanswers.co.za/sars-tax-season-dates.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/sars-tax-season-dates.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Expected taxable income",
+      "type": "string"
+     },
+     {
+      "name": "Tax for the year",
+      "type": "string"
+     },
+     {
+      "name": "First IRP6, August",
+      "type": "string"
+     },
+     {
+      "name": "Second IRP6, February",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "sars-tax-season-dates-sars-dates-january-to-september-2027",
+   "path": "data/tax/sars-tax-season-dates__sars-dates-january-to-september-2027.csv",
+   "title": "SARS Tax Season Dates: SARS dates, January to September 2027",
+   "description": "SARS tax season dates for individuals and provisional taxpayers, including filing deadlines and provisional tax payment dates.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "SARS Tax Season Dates",
+     "path": "https://www.tradeanswers.co.za/sars-tax-season-dates.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/sars-tax-season-dates.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Date",
+      "type": "string"
+     },
+     {
+      "name": "What is due",
       "type": "string"
      }
     ]
@@ -5981,6 +7053,39 @@
      },
      {
       "name": "Why",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "south-african-broker-account-types-monthly-saving-on-a-raw-account-against-a-standard-one",
+   "path": "data/regulation/south-african-broker-account-types__monthly-saving-on-a-raw-account-against-a-standard-one.csv",
+   "title": "South African Broker Account Types: Monthly saving on a raw account against a standard one",
+   "description": "Standard, raw spread, Islamic and demo accounts compared on spread, commission, minimum deposit and who each one actually suits.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "South African Broker Account Types",
+     "path": "https://www.tradeanswers.co.za/south-african-broker-account-types.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/south-african-broker-account-types.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Volume",
+      "type": "string"
+     },
+     {
+      "name": "Saving",
+      "type": "string"
+     },
+     {
+      "name": "In rand at R16.93",
       "type": "string"
      }
     ]
@@ -6867,7 +7972,7 @@
    "schema": {
     "fields": [
      {
-      "name": "column_1",
+      "name": "Item",
       "type": "string"
      },
      {
@@ -6973,6 +8078,93 @@
    }
   },
   {
+   "name": "south-african-ombudsman-schemes-how-it-works",
+   "path": "data/regulation/south-african-ombudsman-schemes__how-it-works.csv",
+   "title": "South African Ombudsman Schemes: How it works",
+   "description": "South Africa’s financial ombudsman schemes, what each covers and its limits, with the FAIS Ombud complaint process step by step.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "South African Ombudsman Schemes",
+     "path": "https://www.tradeanswers.co.za/south-african-ombudsman-schemes.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/south-african-ombudsman-schemes.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Step",
+      "type": "string"
+     },
+     {
+      "name": "Detail",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "south-african-ombudsman-schemes-scope-and-limits",
+   "path": "data/regulation/south-african-ombudsman-schemes__scope-and-limits.csv",
+   "title": "South African Ombudsman Schemes: Scope and limits",
+   "description": "South Africa’s financial ombudsman schemes, what each covers and its limits, with the FAIS Ombud complaint process step by step.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "South African Ombudsman Schemes",
+     "path": "https://www.tradeanswers.co.za/south-african-ombudsman-schemes.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/south-african-ombudsman-schemes.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Item",
+      "type": "string"
+     },
+     {
+      "name": "Detail",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "south-african-ombudsman-schemes-what-the-ombud-can-and-cannot-do",
+   "path": "data/regulation/south-african-ombudsman-schemes__what-the-ombud-can-and-cannot-do.csv",
+   "title": "South African Ombudsman Schemes: What the Ombud can and cannot do",
+   "description": "South Africa’s financial ombudsman schemes, what each covers and its limits, with the FAIS Ombud complaint process step by step.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "South African Ombudsman Schemes",
+     "path": "https://www.tradeanswers.co.za/south-african-ombudsman-schemes.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/south-african-ombudsman-schemes.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Situation",
+      "type": "string"
+     },
+     {
+      "name": "In scope",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "south-african-payment-methods-the-rails",
    "path": "data/banking-and-payments/south-african-payment-methods__the-rails.csv",
    "title": "South African Payment Methods: The rails",
@@ -7066,6 +8258,39 @@
      },
      {
       "name": "Why",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "south-african-payment-methods-r20-000-to-a-broker-at-15-30-on-a-friday",
+   "path": "data/banking-and-payments/south-african-payment-methods__r20-000-to-a-broker-at-15-30-on-a-friday.csv",
+   "title": "South African Payment Methods: R20,000 to a broker at 15:30 on a Friday",
+   "description": "Every domestic payment rail in South Africa compared on speed, cost and limits, including PayShap, RTC and ordinary EFT.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "South African Payment Methods",
+     "path": "https://www.tradeanswers.co.za/south-african-payment-methods.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/south-african-payment-methods.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Route",
+      "type": "string"
+     },
+     {
+      "name": "Cost",
+      "type": "string"
+     },
+     {
+      "name": "When it arrives",
       "type": "string"
      }
     ]
@@ -7808,10 +9033,199 @@
    }
   },
   {
+   "name": "transfer-duty-and-property-taxes-transfer-costs-for-a-cash-purchase-buyer-s-costs-excluding-sundries",
+   "path": "data/tax/transfer-duty-and-property-taxes__transfer-costs-for-a-cash-purchase-buyer-s-costs-excluding-sundries.csv",
+   "title": "Transfer Duty and Property Taxes: Transfer costs for a cash purchase (buyer's costs, excluding sundries)",
+   "description": "Transfer duty brackets, property taxes and the total transfer costs on common purchase prices in South Africa for 2026.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Transfer Duty and Property Taxes",
+     "path": "https://www.tradeanswers.co.za/transfer-duty-and-property-taxes.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/transfer-duty-and-property-taxes.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Purchase price",
+      "type": "string"
+     },
+     {
+      "name": "Transfer duty (SARS)",
+      "type": "string"
+     },
+     {
+      "name": "Conveyancing fee incl VAT (LSSA guideline)",
+      "type": "string"
+     },
+     {
+      "name": "Deeds Office transfer fee",
+      "type": "string"
+     },
+     {
+      "name": "Total transfer costs",
+      "type": "string"
+     },
+     {
+      "name": "As % of price",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "transfer-duty-and-property-taxes-bond-registration-costs-on-a-90-percent-bond-and-the-all-in-total-with-transfer-costs",
+   "path": "data/tax/transfer-duty-and-property-taxes__bond-registration-costs-on-a-90-percent-bond-and-the-all-in-total-with-transfer-costs.csv",
+   "title": "Transfer Duty and Property Taxes: Bond registration costs on a 90% bond, and the all-in total with transfer costs",
+   "description": "Transfer duty brackets, property taxes and the total transfer costs on common purchase prices in South Africa for 2026.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Transfer Duty and Property Taxes",
+     "path": "https://www.tradeanswers.co.za/transfer-duty-and-property-taxes.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/transfer-duty-and-property-taxes.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Purchase price",
+      "type": "string"
+     },
+     {
+      "name": "Bond amount (90%)",
+      "type": "string"
+     },
+     {
+      "name": "Bond attorney fee incl VAT",
+      "type": "string"
+     },
+     {
+      "name": "Deeds Office bond fee",
+      "type": "string"
+     },
+     {
+      "name": "Bank initiation fee (typical)",
+      "type": "string"
+     },
+     {
+      "name": "Bond registration total",
+      "type": "string"
+     },
+     {
+      "name": "Transfer + bond total",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "transfer-duty-and-property-taxes-deeds-office-fees-from-1-april-2026-government-notice-7180",
+   "path": "data/tax/transfer-duty-and-property-taxes__deeds-office-fees-from-1-april-2026-government-notice-7180.csv",
+   "title": "Transfer Duty and Property Taxes: Deeds Office fees from 1 April 2026 (Government Notice 7180)",
+   "description": "Transfer duty brackets, property taxes and the total transfer costs on common purchase prices in South Africa for 2026.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Transfer Duty and Property Taxes",
+     "path": "https://www.tradeanswers.co.za/transfer-duty-and-property-taxes.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/transfer-duty-and-property-taxes.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Value band",
+      "type": "string"
+     },
+     {
+      "name": "Transfer registration",
+      "type": "string"
+     },
+     {
+      "name": "Bond registration",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "transfer-duty-and-property-taxes-lssa-conveyancing-fee-guideline-2026-excluding-vat-applied-to-the-property-value-or-the-bond-amount",
+   "path": "data/tax/transfer-duty-and-property-taxes__lssa-conveyancing-fee-guideline-2026-excluding-vat-applied-to-the-property-value-or-the-bond-amount.csv",
+   "title": "Transfer Duty and Property Taxes: LSSA conveyancing fee guideline 2026 (excluding VAT), applied to the property value or the bond amount",
+   "description": "Transfer duty brackets, property taxes and the total transfer costs on common purchase prices in South Africa for 2026.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Transfer Duty and Property Taxes",
+     "path": "https://www.tradeanswers.co.za/transfer-duty-and-property-taxes.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/transfer-duty-and-property-taxes.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Value",
+      "type": "string"
+     },
+     {
+      "name": "Recommended fee",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "transfer-duty-and-property-taxes-transfer-duty-at-three-prices",
+   "path": "data/tax/transfer-duty-and-property-taxes__transfer-duty-at-three-prices.csv",
+   "title": "Transfer Duty and Property Taxes: Transfer duty at three prices",
+   "description": "Transfer duty brackets, property taxes and the total transfer costs on common purchase prices in South Africa for 2026.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Transfer Duty and Property Taxes",
+     "path": "https://www.tradeanswers.co.za/transfer-duty-and-property-taxes.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/transfer-duty-and-property-taxes.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Buyer",
+      "type": "string"
+     },
+     {
+      "name": "Price",
+      "type": "string"
+     },
+     {
+      "name": "Transfer duty",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "travel-and-subsistence-allowance-rates-prescribed-rates",
    "path": "data/tax/travel-and-subsistence-allowance-rates__prescribed-rates.csv",
    "title": "Travel and Subsistence Allowance Rates: Prescribed rates",
-   "description": "The per-kilometre rate, the deemed cost tables and the daily subsistence amounts SARS accepts without receipts.",
+   "description": "How a travel allowance is taxed in South Africa: PAYE on 80% or 20%, the deduction for business kilometres from the SARS cost table, and the refund.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -7844,7 +9258,7 @@
    "name": "travel-and-subsistence-allowance-rates-deemed-cost-table-by-vehicle-value-2026-27",
    "path": "data/tax/travel-and-subsistence-allowance-rates__deemed-cost-table-by-vehicle-value-2026-27.csv",
    "title": "Travel and Subsistence Allowance Rates: Deemed cost table, by vehicle value, 2026/27",
-   "description": "The per-kilometre rate, the deemed cost tables and the daily subsistence amounts SARS accepts without receipts.",
+   "description": "How a travel allowance is taxed in South Africa: PAYE on 80% or 20%, the deduction for business kilometres from the SARS cost table, and the refund.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -7881,7 +9295,7 @@
    "name": "travel-and-subsistence-allowance-rates-what-a-logbook-has-to-record",
    "path": "data/tax/travel-and-subsistence-allowance-rates__what-a-logbook-has-to-record.csv",
    "title": "Travel and Subsistence Allowance Rates: What a logbook has to record",
-   "description": "The per-kilometre rate, the deemed cost tables and the daily subsistence amounts SARS accepts without receipts.",
+   "description": "How a travel allowance is taxed in South Africa: PAYE on 80% or 20%, the deduction for business kilometres from the SARS cost table, and the refund.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -8325,6 +9739,39 @@
      },
      {
       "name": "VAT treatment",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "vat-rates-and-registration-thresholds-registering-or-not-on-r2-16-million-of-course-sales-a-year",
+   "path": "data/tax/vat-rates-and-registration-thresholds__registering-or-not-on-r2-16-million-of-course-sales-a-year.csv",
+   "title": "VAT Rates and Registration Thresholds: Registering or not, on R2.16 million of course sales a year",
+   "description": "The VAT rate, the compulsory and voluntary registration thresholds after the 2026 increase, what is zero-rated and what is exempt.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "VAT Rates and Registration Thresholds",
+     "path": "https://www.tradeanswers.co.za/vat-rates-and-registration-thresholds.html"
+    }
+   ],
+   "x-figures-current-at": "2026-11-19",
+   "x-api-url": "https://www.tradeanswers.co.za/api/v1/vat-rates-and-registration-thresholds.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "Item",
+      "type": "string"
+     },
+     {
+      "name": "Not registered",
+      "type": "string"
+     },
+     {
+      "name": "Registered",
       "type": "string"
      }
     ]

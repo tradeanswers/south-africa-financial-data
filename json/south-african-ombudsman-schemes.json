@@ -109,6 +109,104 @@
      "The ombud will not run a parallel process"
     ]
    ]
+  },
+  {
+   "title": "How it works",
+   "file": "data/regulation/south-african-ombudsman-schemes__how-it-works.csv",
+   "columns": [
+    "Step",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "1. Complain to the provider first",
+     "The office expects you to have tried"
+    ],
+    [
+     "2. Allow six weeks",
+     "The provider has that long to resolve it"
+    ],
+    [
+     "3. Submit to the Ombud",
+     "In writing, with the documents"
+    ],
+    [
+     "4. Investigation",
+     "The provider must respond"
+    ],
+    [
+     "5. Determination",
+     "Binding on the provider, with a right of appeal"
+    ]
+   ]
+  },
+  {
+   "title": "Scope and limits",
+   "file": "data/regulation/south-african-ombudsman-schemes__scope-and-limits.csv",
+   "columns": [
+    "Item",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Who may complain",
+     "A client of a licensed FSP"
+    ],
+    [
+     "Cost",
+     "Free"
+    ],
+    [
+     "Maximum award",
+     "R3.5 million per complaint (complaints received from 1 July 2024)"
+    ],
+    [
+     "Time bar",
+     "Three years from when you became aware"
+    ],
+    [
+     "Outside its reach",
+     "Unlicensed and foreign providers"
+    ],
+    [
+     "Also outside",
+     "Losses that are simply the result of market movement"
+    ]
+   ]
+  },
+  {
+   "title": "What the Ombud can and cannot do",
+   "file": "data/regulation/south-african-ombudsman-schemes__what-the-ombud-can-and-cannot-do.csv",
+   "columns": [
+    "Situation",
+    "In scope"
+   ],
+   "rows": [
+    [
+     "Advice given without a suitability assessment",
+     "Yes"
+    ],
+    [
+     "Disclosure that was missing or misleading",
+     "Yes"
+    ],
+    [
+     "An instruction executed incorrectly",
+     "Yes"
+    ],
+    [
+     "A trade you instructed that lost money",
+     "No"
+    ],
+    [
+     "A complaint against an unlicensed broker",
+     "No"
+    ],
+    [
+     "A claim above R3.5 million",
+     "No, goes to court"
+    ]
+   ]
   }
  ],
  "api_url": "https://www.tradeanswers.co.za/api/v1/south-african-ombudsman-schemes.json"

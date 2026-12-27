@@ -2,7 +2,9 @@ Date,Time (SAST),Category,Event,Status,Source
 2026-12-09,21:00,US Fed,US Federal Reserve rate decision (FOMC),confirmed,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 2026-12-15,10:00,Stats SA,CPI inflation for November 2026,confirmed,https://statssa.gov.za/?PPN=P0141&SCH=73994&page_id=2643
 2026-12-16,,Holiday,"Public holiday, JSE closed: Day of Reconciliation",confirmed,https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html
+2026-12-24,12:00,JSE early close,"JSE shortened session, expected close 12:00: Christmas Eve",tentative (usual date),https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html
 2026-12-25,,Holiday,"Public holiday, JSE closed: Christmas Day",confirmed,https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html
+2026-12-31,12:00,JSE early close,"JSE shortened session, expected close 12:00: New Year’s Eve",tentative (usual date),https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html
 2027-01-01,,Holiday,"Public holiday, JSE closed: New Year’s Day",confirmed,https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html
 2027-01-06,,Fuel,Fuel price adjustment (usual date),tentative (usual date),https://www.tradeanswers.co.za/south-african-fuel-price-levies.html
 2027-01-20,10:00,Stats SA,CPI inflation for December 2026,confirmed,https://statssa.gov.za/?PPN=P0141&SCH=73994&page_id=2643

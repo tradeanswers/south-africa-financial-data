@@ -1,0 +1,5 @@
+Situation,Charge
+Late payment,10% of the amount not paid on time
+"Underestimation, taxable income above R1 million",20% of the shortfall where the estimate is below 80% of the actual
+"Underestimation, taxable income R1 million or below",20% where the estimate is below 90% of the actual and below the basic amount
+Interest on underpayment,Charged at the prescribed rate until settled

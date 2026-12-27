@@ -51,11 +51,27 @@
      "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
     ],
     [
+     "2026-12-24",
+     "12:00",
+     "JSE early close",
+     "JSE shortened session, expected close 12:00: Christmas Eve",
+     "tentative (usual date)",
+     "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
+    ],
+    [
      "2026-12-25",
      "",
      "Holiday",
      "Public holiday, JSE closed: Christmas Day",
      "confirmed",
+     "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
+    ],
+    [
+     "2026-12-31",
+     "12:00",
+     "JSE early close",
+     "JSE shortened session, expected close 12:00: New Year’s Eve",
+     "tentative (usual date)",
      "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
     ],
     [

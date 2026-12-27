@@ -1,0 +1,6 @@
+Session,Opens,Closes,Character
+Sydney,23:00 or 00:00,08:00 or 09:00,"Thin, AUD and NZD pairs"
+Tokyo,02:00,11:00,"JPY pairs, moderate"
+London,10:00 or 09:00,19:00 or 18:00,Deepest liquidity of the day
+New York,15:00 or 14:00,00:00 or 23:00,"High volume, US data"
+London and New York overlap,15:00 or 14:00,19:00 or 18:00,"Tightest spreads, largest moves"

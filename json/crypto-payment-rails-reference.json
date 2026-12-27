@@ -115,6 +115,42 @@
      "Every conversion is a disposal to SARS"
     ]
    ]
+  },
+  {
+   "title": "Moving $1,000 offshore",
+   "file": "data/banking-and-payments/crypto-payment-rails-reference__moving-1-000-offshore.csv",
+   "columns": [
+    "Step",
+    "Bank SWIFT transfer",
+    "Stablecoin route"
+   ],
+   "rows": [
+    [
+     "Conversion margin",
+     "1.5% to 3%, $15 to $30",
+     "Buy spread of about 0.5%, $5"
+    ],
+    [
+     "Fixed and network fees",
+     "Bank and intermediary fees",
+     "Network fee under $1, plus a withdrawal fee of a few dollars"
+    ],
+    [
+     "Conversion at the other end",
+     "Usually none",
+     "Sell spread of about 0.5%, $5"
+    ],
+    [
+     "Approximate total",
+     "$15 to $30, plus fees",
+     "About $11 to $15"
+    ],
+    [
+     "Other effects",
+     "Counts against the allowance",
+     "Counts against the allowance, and each conversion is a disposal for tax"
+    ]
+   ]
   }
  ],
  "api_url": "https://www.tradeanswers.co.za/api/v1/crypto-payment-rails-reference.json"
