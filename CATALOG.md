@@ -388,7 +388,7 @@ Figures last checked: 2026-11-19 · JSON: [`json/jse-settlement-cycle.json`](jso
 | [`jse-settlement-cycle__what-the-gap-affects.csv`](data/jse/jse-settlement-cycle__what-the-gap-affects.csv) | What the gap affects | 4 |
 | [`jse-settlement-cycle__trade-on-a-monday-with-no-holidays.csv`](data/jse/jse-settlement-cycle__trade-on-a-monday-with-no-holidays.csv) | Trade on a Monday, with no holidays | 5 |
 
-### [JSE Share Liquidity and Trading Volume](https://www.tradeanswers.co.za/most-actively-traded-jse-shares.html)
+### [JSE Share Liquidity and Trading Volume](https://www.tradeanswers.co.za/jse-share-liquidity.html)
 
 Which kinds of JSE shares carry the most trading volume, what liquidity does to the spread you actually pay, and how to read volume before taking a position.
 
