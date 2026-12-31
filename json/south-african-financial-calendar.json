@@ -55,7 +55,7 @@
      "12:00",
      "JSE early close",
      "JSE shortened session, expected close 12:00: Christmas Eve",
-     "tentative (usual date)",
+     "expected (usual date)",
      "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
     ],
     [
@@ -71,7 +71,7 @@
      "12:00",
      "JSE early close",
      "JSE shortened session, expected close 12:00: New Year’s Eve",
-     "tentative (usual date)",
+     "expected (usual date)",
      "https://www.tradeanswers.co.za/jse-trading-hours-and-holidays.html"
     ],
     [
@@ -87,7 +87,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "tentative (usual date)",
+     "expected (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -111,7 +111,7 @@
      "21:00",
      "US Fed",
      "US Federal Reserve rate decision (FOMC)",
-     "confirmed",
+     "tentative (issuer schedule)",
      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
     ],
     [
@@ -127,7 +127,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "tentative (usual date)",
+     "expected (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -167,7 +167,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "tentative (usual date)",
+     "expected (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -183,7 +183,7 @@
      "20:00",
      "US Fed",
      "US Federal Reserve rate decision (FOMC)",
-     "confirmed",
+     "tentative (issuer schedule)",
      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
     ],
     [
@@ -231,7 +231,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "tentative (usual date)",
+     "expected (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -247,7 +247,7 @@
      "20:00",
      "US Fed",
      "US Federal Reserve rate decision (FOMC)",
-     "confirmed",
+     "tentative (issuer schedule)",
      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
     ],
     [
@@ -255,7 +255,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "tentative (usual date)",
+     "expected (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -271,7 +271,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "tentative (usual date)",
+     "expected (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -287,7 +287,7 @@
      "20:00",
      "US Fed",
      "US Federal Reserve rate decision (FOMC)",
-     "confirmed",
+     "tentative (issuer schedule)",
      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
     ],
     [
@@ -303,7 +303,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "tentative (usual date)",
+     "expected (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -319,7 +319,7 @@
      "20:00",
      "US Fed",
      "US Federal Reserve rate decision (FOMC)",
-     "confirmed",
+     "tentative (issuer schedule)",
      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
     ],
     [
@@ -327,7 +327,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "tentative (usual date)",
+     "expected (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -351,7 +351,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "tentative (usual date)",
+     "expected (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -359,7 +359,7 @@
      "20:00",
      "US Fed",
      "US Federal Reserve rate decision (FOMC)",
-     "confirmed",
+     "tentative (issuer schedule)",
      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
     ],
     [
@@ -383,15 +383,23 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "tentative (usual date)",
+     "expected (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
+    ],
+    [
+     "2027-10-27",
+     "",
+     "US Fed",
+     "US Federal Reserve strategy meeting (26 to 27 October), no rate decision",
+     "tentative (issuer schedule)",
+     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
     ],
     [
      "2027-11-03",
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "tentative (usual date)",
+     "expected (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [
@@ -399,7 +407,7 @@
      "21:00",
      "US Fed",
      "US Federal Reserve rate decision (FOMC)",
-     "confirmed",
+     "tentative (issuer schedule)",
      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
     ],
     [
@@ -415,7 +423,7 @@
      "",
      "Fuel",
      "Fuel price adjustment (usual date)",
-     "tentative (usual date)",
+     "expected (usual date)",
      "https://www.tradeanswers.co.za/south-african-fuel-price-levies.html"
     ],
     [

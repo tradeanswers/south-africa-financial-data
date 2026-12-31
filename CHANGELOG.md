@@ -2,6 +2,10 @@
 
 Data updates, newest first. Each line names the dataset and the page that explains the change. From version 1.1 this file is written automatically by the nightly sync.
 
+## 2026-12-31
+
+- Updated: [south-african-financial-calendar](https://www.tradeanswers.co.za/south-african-financial-calendar.html) (figures checked n/a)
+
 ## 2026-12-27
 
 - Updated: [Capital Gains Tax Rates and Exclusions](https://www.tradeanswers.co.za/capital-gains-tax-rates-and-exclusions.html) (figures checked 2026-11-19)

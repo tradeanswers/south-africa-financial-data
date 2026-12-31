@@ -510,7 +510,7 @@ Figures last checked: n/a · JSON: [`json/south-african-financial-calendar.json`
 
 | File | Table | Rows |
 |---|---|---|
-| [`south-african-financial-calendar__date-time-sast.csv`](data/other/south-african-financial-calendar__date-time-sast.csv) | Table | 51 |
+| [`south-african-financial-calendar__date-time-sast.csv`](data/other/south-african-financial-calendar__date-time-sast.csv) | Table | 52 |
 
 ## Regulation
 
